@@ -1,0 +1,20 @@
+/* Hero accents follow the same inset as the text within each panel. */
+html body #app .inner-hero .inner-hero-panel>.hero-pin-accent{top:var(--hero-inset-top,clamp(32px,4vw,64px))!important;right:var(--hero-inset-right,clamp(32px,4vw,64px))!important;width:20px!important;height:26px!important;transform:none!important;background:var(--yellow)!important;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 30'%3E%3Cpath d='M12 0C5.4 0 0 5.4 0 12c0 8 12 18 12 18s12-10 12-18C24 5.4 18.6 0 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat!important;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 30'%3E%3Cpath d='M12 0C5.4 0 0 5.4 0 12c0 8 12 18 12 18s12-10 12-18C24 5.4 18.6 0 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat!important}
+html body #app .inner-hero-panel>.eyebrow{padding-right:36px!important}
+html body #app main#main-content .offset-photo-panel>.geo-copy{box-shadow:8px 8px 0 var(--yellow)!important;background:var(--emerald)!important;color:#fff!important}
+html body #app main#main-content .event-stay-panel{display:flex!important;align-items:center!important;min-height:500px!important;padding:64px 5vw!important;background:linear-gradient(90deg,rgba(0,47,55,.75),rgba(0,47,55,.3)),var(--event-stay-photo) center/cover!important}
+html body #app main#main-content .event-stay-panel>.geo-copy{width:min(100%,650px)!important;max-width:650px!important;padding:clamp(28px,4vw,52px)!important}
+html body #app main#main-content .event-stay-panel h2{color:var(--yellow)!important}
+html body #app main#main-content .event-stay-panel p{color:#fff!important}
+html body #app main#main-content .event-mosaic-sections>.round-two-mosaic{background:#fff!important}
+html body #app main#main-content .event-mosaic-sections>.wedding-grey{background:#f2f0e7!important}
+html body[data-page="events"] #app main#main-content>.section-booking-actions{grid-template-columns:minmax(0,1fr)!important}
+html body[data-page="contact"] #app main#main-content>.contact-faq-aligned{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:5vw!important;align-items:start!important;padding:64px 5vw!important;background:#fff!important}
+html body[data-page="contact"] #app .contact-faq-aligned>.faq-heading{display:grid!important;gap:28px!important;align-content:start!important;justify-items:start!important}
+html body[data-page="contact"] #app .contact-faq-aligned>.faq-heading>*{margin:0!important}
+html body[data-page="contact"] #app .contact-faq-aligned>.faq-heading h2{font-size:clamp(28px,2.85vw,44px)!important;line-height:1.1!important}
+html body[data-page="contact"] #app .contact-faq-aligned>.faq-section{padding:0!important;margin:44px 0 0!important;width:100%!important;max-width:none!important}
+html body[data-page="contact"] #app .contact-faq-aligned details{margin:0!important;border-top:1px solid #c8d6d8!important;border-bottom:1px solid #c8d6d8!important}
+html body[data-page="contact"] #app .contact-faq-aligned summary{padding:28px 0!important}
+html body[data-page="contact"] #app .contact-faq-aligned summary h3{font-size:20px!important;margin:0!important;line-height:1.2!important}
+@media(max-width:850px){html body[data-page="contact"] #app main#main-content>.contact-faq-aligned{grid-template-columns:minmax(0,1fr)!important;gap:32px!important;padding:48px 5vw!important}html body[data-page="contact"] #app .contact-faq-aligned>.faq-section{margin:0!important}html body #app main#main-content .event-stay-panel{padding:48px 5vw!important;min-height:430px!important}}

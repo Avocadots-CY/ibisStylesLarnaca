@@ -1,0 +1,39 @@
+:root {
+  --hero-heading-size: var(--homepage-heading-size);
+  --section-heading-size: calc(var(--hero-heading-size) - 6px);
+  --body-size: 20px;
+  --note-size: 17px;
+}
+html body :is(#app, .menu-panel) :is(h1, h2, h3) {
+  font-style: normal !important;
+}
+html body :is(#app, .menu-panel) :is(h1, h2, h3) em {
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  font-style: italic !important;
+}
+html body :is(#app, .menu-panel) h2 {
+  font-size: var(--section-heading-size) !important;
+  line-height: 1.05 !important;
+}
+html body :is(#app, .menu-panel) :is(p, .prose, .reading, .large-copy, .home-close-copy) {
+  font-size: var(--body-size) !important;
+  line-height: 1.3 !important;
+}
+html body :is(#app, .menu-panel) :is(.footer-contact a, .footer-links a, .footer-social, .socials, .menu-end > a:not(.button), .faq-section summary, .home-faq-list summary, .field input, .field textarea, .field select, .newsletter input) {
+  font-size: var(--body-size) !important;
+  line-height: 1.3 !important;
+}
+html body :is(#app, .menu-panel) :is(.eyebrow, .hero-panel-kicker, .hero-meta, .hero-caption, .room-meta, figcaption, .location-stats p, .beach-highlights p, .room-amenities li, .gallery-counter, .breadcrumb-row, .breadcrumb, .query-note, .sister-note, .sister-caption, .offsite-label, .small, .menu-note, .form-status, .check-row, .field span, .content-pending, .content-pending p, .footer-bottom, .footer-bottom a:not(.wordmark), .newsletter label) {
+  font-size: var(--note-size) !important;
+  line-height: 1.3 !important;
+}
+html body #app .event-choice h3 {
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+html body #app h1 {
+  font-size: var(--hero-heading-size) !important;
+  line-height: 1.05 !important;
+}

@@ -1,0 +1,33 @@
+/* Restore the footer's full-width layout and internal spacing. */
+html,body{max-width:100%;overflow-x:clip}
+html body .footer{width:100%;padding:0!important;box-sizing:border-box}
+html body #app .footer-main{width:100%!important;max-width:none!important;box-sizing:border-box;padding:64px 5vw 32px!important;margin:0!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:0!important;align-items:stretch!important}
+html body #app .footer-contact{min-width:0;padding:28px 20px!important;box-sizing:border-box;border:1px solid rgba(255,255,255,.22);margin:0!important}
+html body #app .footer-lower{grid-column:1/-1;display:grid!important;grid-template-columns:1fr 1fr 1fr 2fr!important;gap:4vw!important;padding:0!important;margin:64px 0 16px!important;min-width:0}
+html body #app .footer-links,html body #app .footer-newsletter{min-width:0;padding:0!important;margin:0!important}
+html body #app .footer-links .eyebrow{margin-bottom:24px!important}
+html body #app .footer-links a{margin-bottom:14px!important}
+html body #app .footer-newsletter h3{margin:0 0 24px!important}
+html body #app .footer-newsletter p{margin-bottom:24px!important}
+html body #app .footer-newsletter form{width:100%!important;max-width:100%;box-sizing:border-box;min-width:0;gap:16px}
+html body #app .footer-newsletter input{min-width:0;width:0;flex:1}
+html body #app .footer-newsletter button{flex:none}
+html body #app .footer-bottom{box-sizing:border-box;width:90%;max-width:none;margin:0 5vw!important;padding:28px 0 80px!important;gap:24px!important;flex-wrap:wrap}
+/* Half-height water-focused crop, directly above the orange band. */
+html body .footer-photo,html body .footer-photo img{height:clamp(120px,15vw,210px)!important;min-height:0!important}
+html body .footer-photo img{object-fit:cover!important;object-position:center 22%!important;max-width:100%}
+html body .footer-pattern{margin:0!important;padding:0!important;max-width:100%;box-sizing:border-box}
+/* CTA headings use one capitalisation rule. */
+html body #app .bottom-cta-content h2,html body #app .closing-panel h2,html body #app .plan-card h2{text-transform:uppercase!important}
+html body.inner-page #app .about-resort-feature{background:linear-gradient(90deg,rgba(0,24,29,.8),rgba(0,24,29,.3)),var(--section-photo) center/cover!important;min-height:560px}
+html body.inner-page #app .about-resort-feature .geo-copy{background:transparent!important;box-shadow:none!important;width:min(850px,80%);max-width:none;margin:0!important;color:white}
+html body.inner-page #app .about-resort-feature h2{color:var(--yellow)!important}
+html body.inner-page #app .about-resort-feature p{color:white}
+/* Use each pattern as one large image rather than repeated collage tiles. */
+html body #app .section-brand-art,html body #app .section-pattern{background-size:cover!important;background-repeat:no-repeat!important;background-position:center!important}
+html body #app .design-brand+.design-brand .section-brand-art{background-image:none!important;background:var(--emerald)!important}
+html body #app .section-guide-card,html body #app .section-guide-grid,html body #app .bottom-cta-card,html body #app .geo-section{min-width:0;box-sizing:border-box}
+html body #app .room-gallery-thumbs{max-width:100%;min-width:0}
+@media(max-width:1000px){html body #app .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body #app .footer-lower{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:36px!important}}
+@media(max-width:600px){html body #app .footer-main{grid-template-columns:1fr!important;padding-block:40px 24px!important}html body #app .footer-lower{grid-template-columns:1fr!important;margin-top:40px!important}html body.inner-page #app .about-resort-feature .geo-copy{width:100%}}
+html body #app>.footer-photo{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;left:auto!important;right:auto!important;transform:none!important}html body #app>.footer-photo img{width:100%!important;max-width:100%!important;box-sizing:border-box!important}

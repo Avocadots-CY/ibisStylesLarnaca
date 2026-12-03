@@ -1,0 +1,36 @@
+/* Let FAQ category backgrounds span the page, retaining content padding. */
+html body[data-page="faqs"] #app main#main-content>.faq-page,
+html body[data-page="faqs"] #app main#main-content>.faq-page>div{width:100%!important;max-width:none!important;padding:0!important;margin:0!important}
+html body[data-page="faqs"] #app main#main-content .faq-topic-row{width:100%!important;max-width:none!important;margin:0!important;padding:64px 10vw!important;box-sizing:border-box!important}
+/* A shorter composition for the local products imagery. */
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic{grid-template-rows:auto 220px!important;align-items:stretch!important}
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-small,
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-small img{height:220px!important;min-height:0!important;aspect-ratio:auto!important}
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-main{min-height:460px!important;height:auto!important;aspect-ratio:auto!important}
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic .mosaic-brand span{font-size:clamp(24px,2.4vw,42px)!important;line-height:1.08!important}
+/* Keep the room brand card within its patterned column. */
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand{grid-template-columns:minmax(0,1fr) minmax(0,2fr)!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand>.section-brand-art{position:relative!important;min-width:0!important;box-sizing:border-box!important;padding:32px!important;align-items:stretch!important;overflow:hidden!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand .section-brand-card{position:relative!important;inset:auto!important;box-sizing:border-box!important;min-width:0!important;max-width:100%!important;width:100%!important;margin:0!important;flex:1!important;overflow-wrap:anywhere!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand>.geo-copy{box-sizing:border-box!important;min-width:0!important}
+@media(max-width:850px){
+ html body[data-page="faqs"] #app main#main-content .faq-topic-row{padding:48px 5vw!important}
+ html body[data-page="local-products"] #app main#main-content>.sweets-mosaic{grid-template-rows:auto 180px auto!important}
+ html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-small,
+ html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-small img{height:180px!important;min-height:0!important}
+ html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-main{min-height:360px!important}
+ html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand{grid-template-columns:minmax(0,1fr)!important}
+ html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand>.section-brand-art{padding:24px!important}
+}
+/* Local Products spacing and alignment refinements. */
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic{grid-template-rows:min-content 220px!important;align-content:start!important;row-gap:24px!important}
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.geo-copy>p:last-child{margin-bottom:0!important}
+html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-main{min-height:0!important;height:100%!important}
+html body[data-page="local-products"] #app main#main-content .handmade-photo-cards .local-product-grid article{border:0!important;outline:0!important;box-shadow:none!important;padding:0!important;background:transparent!important}
+html body[data-page="local-products"] #app main#main-content .handmade-photo-cards .local-product-grid article>img{margin:0!important;border:0!important;outline:0!important;display:block!important}
+html body[data-page="local-products"] #app main#main-content>.faq-layout>.faq-section{align-self:center!important;margin-block:0!important;padding-block:0!important}
+@media(max-width:850px){html body[data-page="local-products"] #app main#main-content>.sweets-mosaic{grid-template-rows:min-content 180px 340px!important}html body[data-page="local-products"] #app main#main-content>.sweets-mosaic>.mosaic-main{min-height:0!important;height:340px!important}}
+/* Square craft cards, with the caption flush against the image edge. */
+html body[data-page="local-products"] #app main#main-content .handmade-photo-cards .local-product-grid article{display:block!important;position:relative!important;aspect-ratio:1/1!important;width:100%!important;height:auto!important;min-height:0!important;overflow:hidden!important}
+html body[data-page="local-products"] #app main#main-content .handmade-photo-cards .local-product-grid article>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;margin:0!important}
+html body[data-page="local-products"] #app main#main-content .handmade-photo-cards .local-product-grid article>h3{position:absolute!important;left:0!important;right:0!important;bottom:0!important;margin:0!important;z-index:1!important}

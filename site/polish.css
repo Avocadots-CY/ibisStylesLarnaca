@@ -1,0 +1,52 @@
+html body [data-cta-variant],html body button{text-transform:uppercase}
+html body #site-menu.menu-panel .menu-end>a[href="#/contact"]{margin-top:40px!important;text-transform:uppercase!important;display:inline-block}
+html body #site-menu.menu-panel a[aria-current=page]{text-decoration:underline!important;text-underline-offset:7px;text-decoration-thickness:2px}
+/* Gallery arrows keep their position; only the dark teal surface changes to purple. */
+html body #app .gallery-controls button{background:var(--emerald)!important;color:var(--yellow)!important;box-shadow:none!important;transform:none!important;filter:none!important;transition:background-color .2s!important}
+html body #app .gallery-controls button:hover{background:var(--purple)!important;transform:none!important;filter:none!important}
+html body #app .plan-card h2{text-transform:none!important}
+.hero-pin-accent,.section-pin-accent{display:block;width:88px;height:88px;background:var(--yellow);mask:url('/https://static.wixstatic.com/shapes/cba4eb_0cb8080cfde440508dd8323d01815f75.svg') center/contain no-repeat;-webkit-mask:url('/https://static.wixstatic.com/shapes/cba4eb_0cb8080cfde440508dd8323d01815f75.svg') center/contain no-repeat;pointer-events:none}
+html body #app .inner-hero{position:relative}
+.hero-pin-accent{position:absolute;right:5vw;top:28px;z-index:3;width:72px;height:72px}
+.about-location-extra{position:relative}
+.section-pin-accent{position:absolute;right:7vw;bottom:30px;width:64px;height:64px}
+/* Compact, left-aligned comparison with one shared icon per feature. */
+html body #app .comparison-intro,html body #app .comparison-intro>p{width:100%;max-width:none!important}
+html body #app .comparison-line,html body #app .comparison-labels{grid-template-columns:minmax(180px,1fr) minmax(0,1.2fr) minmax(0,1.2fr);text-align:left;gap:28px}
+html body #app .comparison-line{padding:14px 20px;border:0;min-height:64px;color:var(--emerald)}
+html body #app .comparison-line:nth-of-type(even){background:var(--yellow)}
+html body #app .comparison-line:nth-of-type(odd){background:white}
+html body #app .comparison-middle{flex-direction:row;justify-content:flex-start;gap:12px}
+html body #app .comparison-middle strong{font-size:16px}
+html body #app .comparison-labels{padding:20px}
+/* Event detail galleries replace three simultaneous photographs. */
+html body.inner-page #app .event-photo-gallery.event-slider{display:block!important;padding:64px 5vw;background:white}
+html body #app .event-slider-stage img{display:block;width:100%;height:clamp(340px,46vw,580px)!important;object-fit:cover}
+.event-slider-controls{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:24px;color:var(--emerald);font-weight:800}
+body[data-page^="events/"] .design-brand{background:white!important;color:var(--emerald)!important}
+body[data-page^="events/"] .design-brand .geo-copy,body[data-page^="events/"] .design-brand h2{background:white!important;color:var(--emerald)!important}
+/* Colored copy panels occupy half the image section and use dark teal. */
+html body.inner-page #app .design-photo-panel:not(.about-resort-feature) .geo-copy{width:50%;max-width:none!important;padding:40px;background:var(--emerald)!important;box-sizing:border-box}
+html body #app .bottom-cta-content{background:var(--emerald);padding:36px;box-sizing:border-box;max-width:100%;width:100%}
+html body #app .single-cta .bottom-cta-content{width:50%;max-width:650px}
+/* Contact form and its surrounding section stay white. */
+body[data-page=contact] .design-wide,body[data-page=contact] .design-wide .geo-copy,body[data-page=contact] .contact-form{background:white!important;color:var(--emerald)!important}
+body[data-page=contact] .design-wide h2{color:var(--emerald)!important}
+html body #app .contact-form .check-row{margin-bottom:36px!important}
+html body #app .contact-form button[type=submit]{margin-top:8px!important}
+html body .footer-photo img{object-position:center 85%!important}
+/* Footer cell typography and individual icon proportions. */
+html body #app .footer-contact{padding:30px 20px!important}
+html body #app .footer-contact :is(p:not(.eyebrow),a){font-size:16px!important;line-height:1.45!important}
+html body #app .footer-contact p{margin-top:18px!important;margin-bottom:20px!important}
+html body #app .footer-contact>a{display:inline-flex;gap:6px;align-items:center;margin-top:8px!important}
+html body #app .footer-contact>a>span:last-child{flex:none}
+html body #app .footer-contact:nth-child(2) .contact-icon svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html body #app .footer-contact:first-child .location-pin-icon{width:20px!important;height:20px!important}
+html body #app .footer-contact:nth-child(3) .contact-icon,html body #app .footer-contact:nth-child(4) .contact-icon{font-size:34px!important}
+html body #app .footer-social-contact .contact-icon svg{width:22px!important;height:22px!important}
+html body #app .social-links a,html body #app .social-links a span{color:white!important}
+html body #app .footer-newsletter button{background:transparent!important;color:white!important;box-shadow:none!important;border:0!important;border-bottom:1px solid white!important;padding:10px 0!important;font-weight:800;min-height:0!important}
+@media(max-width:850px){html body.inner-page #app .design-photo-panel:not(.about-resort-feature) .geo-copy,html body #app .single-cta .bottom-cta-content{width:100%}.hero-pin-accent{width:48px;height:48px;right:20px;top:20px}.comparison-line,.comparison-labels{gap:12px!important;grid-template-columns:1fr 1fr 1fr!important}.comparison-middle{flex-direction:column!important;align-items:flex-start!important}.comparison-line p{font-size:14px!important}}
+html body #app .footer .footer-contact :is(p:not(.eyebrow),a){font-size:18px!important;line-height:1.45!important}
+html body #app .footer .footer-contact p:not(.eyebrow){margin-top:14px!important;margin-bottom:16px!important}

@@ -1,0 +1,41 @@
+html body #app .inner-hero .inner-hero-panel>.hero-pin-accent{width:24px!important;height:24px!important;mask:url('https://static.wixstatic.com/shapes/cba4eb_c715b7e7d03941819e7d9a8a16549fcf.svg') center/contain no-repeat!important;-webkit-mask:url('https://static.wixstatic.com/shapes/cba4eb_c715b7e7d03941819e7d9a8a16549fcf.svg') center/contain no-repeat!important}
+html body #app .home-hero .hero-panel-body{font-size:var(--body-size,20px)!important;line-height:1.55!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-details-panel .room-facts p{gap:4px!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-details-panel .room-facts p>span{margin-top:0!important}
+html body[data-page="accommodation/premium"] #app main#main-content>.room-details-panel .geo-copy{background:var(--purple)!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand{display:grid!important;grid-template-columns:1fr 2fr!important;padding:0!important;gap:0!important;background:var(--emerald)!important;align-items:stretch!important;min-height:400px!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand>.section-brand-art{display:flex!important;padding:32px!important;background-size:cover!important;background-position:center!important;min-height:400px!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand .section-brand-card{display:flex!important;flex-direction:column!important;justify-content:space-between!important;background:var(--emerald)!important;color:var(--yellow)!important;padding:28px!important;width:100%!important;gap:72px!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand .section-brand-card>span{font-weight:800;font-style:italic;font-size:16px;line-height:1.3}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand .section-brand-card>strong{font-size:clamp(28px,3vw,48px);font-weight:800;font-style:italic;line-height:1.04}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand>.geo-copy{background:var(--emerald)!important;color:#fff!important;padding:clamp(32px,5vw,76px)!important;width:100%!important;max-width:none!important;margin:0!important;align-self:stretch!important;display:flex!important;flex-direction:column!important;justify-content:center!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand h2{color:var(--yellow)!important}
+html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand p{color:#fff!important}
+html body[data-page="events"] #app main#main-content .event-mosaic-sections>.round-two-mosaic{grid-template-rows:auto 180px!important;gap:22px!important;padding-block:48px!important}
+html body[data-page="events"] #app main#main-content .event-mosaic-sections .mosaic-small,html body[data-page="events"] #app main#main-content .event-mosaic-sections .mosaic-small img{height:180px!important;min-height:0!important}
+html body[data-page="events"] #app main#main-content .event-mosaic-sections .mosaic-main{min-height:460px!important}
+html body[data-page="events"] #app main#main-content .event-mosaic-sections .mosaic-brand span{font-size:clamp(24px,2.4vw,42px)!important;line-height:1.08!important}
+html body[data-page="events"] #app main#main-content .wedding-teal-card .mosaic-brand{background:var(--emerald)!important}
+html body[data-page="events"] #app main#main-content .christening-purple-card .mosaic-brand{background:var(--purple)!important}
+html body[data-page^="events/"] #app main#main-content>.event-intro-grey,html body[data-page^="events/"] #app main#main-content>.event-intro-grey>.geo-copy{background:#f2f0e7!important;color:var(--emerald)!important}
+html body[data-page^="events/"] #app main#main-content>.event-intro-grey h2,html body[data-page^="events/"] #app main#main-content>.event-intro-grey .geo-copy>p{color:var(--emerald)!important}
+html body[data-page^="events/"] #app main#main-content>.event-enquiry-photo{display:flex!important;align-items:center!important;min-height:500px!important;padding:64px 5vw!important;background:linear-gradient(90deg,#003d48bb,#003d4844),var(--section-photo) center/cover!important}
+html body[data-page^="events/"] #app main#main-content>.event-enquiry-photo>.geo-copy{background:var(--emerald)!important;box-shadow:8px 8px 0 var(--yellow)!important;padding:clamp(28px,4vw,52px)!important;width:min(100%,650px)!important;max-width:650px!important;margin:0!important}
+html body[data-page^="events/"] #app .event-enquiry-photo h2{color:var(--yellow)!important}
+html body[data-page^="events/"] #app .event-enquiry-photo p{color:#fff!important}
+html body[data-page^="events/"] #app main#main-content .event-enquiry-card{display:flex!important;align-items:center!important;justify-content:flex-start!important;padding:48px 5vw!important;min-height:500px!important}
+html body[data-page^="events/"] #app main#main-content .event-enquiry-card>.bottom-cta-content{background:var(--emerald)!important;box-shadow:8px 8px 0 var(--yellow)!important;padding:clamp(28px,4vw,52px)!important;width:min(100%,650px)!important;max-width:650px!important}
+html body #app .dining-selector figure{overflow:hidden!important}
+html body #app .dining-selector .dining-outgoing{z-index:1!important;pointer-events:none}
+html body #app .dining-selector figcaption{z-index:2}
+@media(max-width:850px){html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand{grid-template-columns:1fr!important}html body[data-page^="accommodation/"] #app main#main-content>.room-close-brand>.section-brand-art{min-height:300px!important}html body[data-page="events"] #app main#main-content .event-mosaic-sections>.round-two-mosaic{grid-template-rows:auto 160px auto!important}html body[data-page="events"] #app main#main-content .event-mosaic-sections .mosaic-small,html body[data-page="events"] #app main#main-content .event-mosaic-sections .mosaic-small img{height:160px!important}html body[data-page="events"] #app main#main-content .event-mosaic-sections .mosaic-main{min-height:360px!important}}
+
+html body[data-page="discoveries"] #app main#main-content>.contact-faq-aligned{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:5vw!important;align-items:start!important;padding:64px 5vw!important;background:#fff!important}
+html body[data-page="discoveries"] #app .contact-faq-aligned>.faq-heading{display:grid!important;gap:28px!important;align-content:start!important;justify-items:start!important}
+html body[data-page="discoveries"] #app .contact-faq-aligned>.faq-heading>*{margin:0!important}
+html body[data-page="discoveries"] #app .contact-faq-aligned>.faq-heading h2{font-size:clamp(28px,2.85vw,44px)!important;line-height:1.1!important}
+html body[data-page="discoveries"] #app .contact-faq-aligned>.faq-section{padding:0!important;margin:44px 0 0!important;width:100%!important;max-width:none!important}
+html body[data-page="discoveries"] #app .contact-faq-aligned details{margin:0!important;border-top:1px solid #c8d6d8!important;border-bottom:1px solid #c8d6d8!important}
+html body[data-page="discoveries"] #app .contact-faq-aligned summary{padding:28px 0!important}
+html body[data-page="discoveries"] #app .contact-faq-aligned summary h3{font-size:20px!important;margin:0!important;line-height:1.2!important}
+@media(max-width:850px){html body[data-page="discoveries"] #app main#main-content>.contact-faq-aligned{grid-template-columns:minmax(0,1fr)!important;gap:32px!important;padding:48px 5vw!important}html body[data-page="discoveries"] #app .contact-faq-aligned>.faq-section{margin:0!important}html body #app main#main-content .event-stay-panel{padding:48px 5vw!important;min-height:430px!important}}

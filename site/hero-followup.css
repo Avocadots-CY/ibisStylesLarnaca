@@ -1,0 +1,13 @@
+html body #app .home-hero{min-height:calc(100svh - 76px)!important;height:auto!important;padding:28px 10vw 120px!important;align-items:center!important;justify-content:flex-end!important;box-sizing:border-box!important}
+html body #app .home-hero .hero-copy-stack{align-self:center!important;z-index:2!important}
+html body #app .home-hero .hero-hotel-photo{position:absolute!important;left:7.2vw!important;top:54%!important;transform:translateY(-50%)!important;width:min(32vw,600px)!important;height:auto!important;aspect-ratio:1.5!important;object-fit:cover!important;z-index:2!important;box-shadow:8px 8px 0 var(--emerald)!important}
+@media(max-width:850px){html body #app .home-hero{display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:28px!important;padding:225px 6vw 130px!important;min-height:calc(100svh - 68px)!important}html body #app .home-hero .hero-hotel-photo{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:min(100%,460px)!important;flex-shrink:0!important;margin:0!important}html body #app .home-hero .hero-copy-stack{width:min(100%,460px)!important;margin:0!important}html body #app .home-hero .hero-sticker{top:46px!important}}
+@media(min-width:851px) and (max-height:650px){html body #app .home-hero{padding-top:20px!important;padding-bottom:110px!important}html body #app .home-hero .hero-purple-panel{padding-block:24px!important}html body #app .home-hero .hero-panel-kicker{margin-bottom:18px!important}html body #app .home-hero .hero-panel-body{margin-bottom:20px!important}}
+@media(max-width:850px){html body.home-hero-visible .pinned-booking{visibility:hidden!important;pointer-events:none!important}}
+
+/* Extra breathing room above the lobby photo in the home hero. */
+@media (min-width: 851px) { html body #app .home-hero .hero-hotel-photo { top: 58% !important; } }
+@media (max-width: 850px) { html body #app .home-hero .hero-hotel-photo { margin-top: 24px !important; } }
+
+/* Keep the lobby image clear of the yellow beach-distance sticker on laptop screens. */
+@media (min-width: 851px) { html body #app .home-hero .hero-hotel-photo { top: 66% !important; } }

@@ -1,0 +1,210 @@
+/* Inner pages inherit the approved homepage section language. */
+body.inner-page{--section-space:clamp(56px,7vw,100px);--section-content-gap:32px}
+body.inner-page main{overflow-x:clip}
+html body.inner-page #app .geo-hero{min-height:660px;padding:64px 5vw;background-color:var(--emerald)}
+html body.inner-page #app .geo-hero.pattern-hero{background:var(--emerald) url('/https://static.wixstatic.com/media/cba4eb_6fecb6afbc974ac280867c7222aa7752~mv2.png') center/520px;min-height:610px}
+html body.inner-page #app .geo-hero .inner-hero-panel{width:min(820px,70%);max-width:none;box-shadow:none;padding:clamp(32px,4vw,64px);margin:0 0 0 auto}
+html body.inner-page #app .geo-hero h1{font-size:clamp(40px,4.8vw,72px);line-height:1.04;letter-spacing:-.045em;font-style:normal;text-transform:none}
+html body.inner-page #app .geo-hero-intro{color:#fff}
+html body.inner-page #app .breadcrumb-row{background:#fff}
+html body.inner-page #app .designed-section{padding:var(--section-space) 5vw;display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end;max-width:none}
+html body.inner-page #app .designed-section .geo-copy{max-width:none;min-width:0}
+html body.inner-page #app :is(.designed-section,.designed-room,.designed-location) h2{font-size:clamp(36px,4.2vw,64px);line-height:1.06;letter-spacing:-.04em;margin:0 0 var(--section-content-gap)!important;font-style:normal;text-transform:none}
+html body.inner-page #app .designed-section .geo-copy>p{font-size:var(--body-size);line-height:1.55;margin-bottom:var(--section-content-gap)!important;max-width:760px}
+html body.inner-page #app .designed-section .geo-copy>:last-child{margin-bottom:0!important}
+html body.inner-page #app .section-media{margin:0;min-width:0;align-self:stretch;min-height:440px;position:relative;background:var(--emerald)}
+html body.inner-page #app .section-media img{width:100%;height:100%;min-height:440px;max-height:680px;object-fit:cover}
+html body.inner-page #app .design-image{background:#fff}
+html body.inner-page #app .design-image.design-reverse .section-media{grid-column:2;grid-row:1}
+html body.inner-page #app .design-image.design-reverse .geo-copy{grid-column:1;grid-row:1}
+/* Homepage location pattern on one side; purple copy panel on the other. */
+html body.inner-page #app .design-pattern{padding:0;gap:0;align-items:stretch;background:var(--purple)}
+html body.inner-page #app .design-pattern .section-pattern{min-height:460px;background:var(--emerald) url('/https://static.wixstatic.com/media/cba4eb_6fecb6afbc974ac280867c7222aa7752~mv2.png') center/440px;display:flex;align-items:flex-end;justify-content:flex-start;padding:44px}
+html body.inner-page #app .section-pattern img{width:92px;height:92px;object-fit:contain;background:var(--yellow);padding:12px;box-sizing:content-box}
+html body.inner-page #app .design-pattern .geo-copy{padding:clamp(36px,5vw,76px);align-self:end;color:#fff}
+html body.inner-page #app .design-pattern h2{color:var(--yellow)}
+html body.inner-page #app .design-pattern.design-reverse .section-pattern{grid-column:2;grid-row:1}
+html body.inner-page #app .design-pattern.design-reverse .geo-copy{grid-column:1;grid-row:1}
+/* Homepage closing card: a compact coloured content block with breathing room. */
+html body.inner-page #app .design-panel{display:block;background:var(--emerald);padding:var(--section-space) 5vw}
+html body.inner-page #app .design-panel .geo-copy{max-width:1100px;margin:0 auto;padding:clamp(32px,5vw,64px);background:var(--purple);color:white}
+html body.inner-page #app .design-panel h2{color:var(--yellow)}
+html body.inner-page #app .design-wide{display:block;background:var(--purple);color:#fff}
+html body.inner-page #app .design-wide .geo-copy{width:100%;max-width:1280px;margin:auto}
+html body.inner-page #app .design-wide h2{color:var(--yellow);max-width:850px}
+/* Room rows echo the homepage image cards, with the copy on a solid colour. */
+html body.inner-page #app .designed-room{padding:0;gap:0;align-items:stretch;background:var(--purple);color:white}
+html body.inner-page #app .designed-room .geo-copy{padding:clamp(36px,5vw,76px);align-self:end;max-width:none}
+html body.inner-page #app .designed-room h2{color:var(--yellow)}
+html body.inner-page #app .designed-room>img{height:100%;min-height:460px;max-height:680px;object-fit:cover}
+html body.inner-page #app .designed-room:nth-of-type(even){background:var(--emerald)}
+html body.inner-page #app .designed-room:nth-of-type(even) .geo-copy{grid-column:2;grid-row:1}
+html body.inner-page #app .designed-room:nth-of-type(even)>:last-child{grid-column:1;grid-row:1}
+html body.inner-page #app .designed-room>.content-placeholder{margin:36px;align-self:center}
+html body.inner-page #app .designed-location{background:var(--emerald);color:white;padding:var(--section-space) 5vw;gap:5vw}
+html body.inner-page #app .designed-location h2{color:var(--yellow)}
+/* Guide cards share the homepage grid rhythm, equal gaps and lower title edge. */
+html body.inner-page #app .provider-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:var(--section-content-gap) 0 0;align-items:stretch}
+html body.inner-page #app .provider-grid article{display:flex;flex-direction:column;min-width:0;min-height:360px;padding:28px;border:0;background:var(--emerald);color:white;position:relative}
+html body.inner-page #app .provider-grid article:before{content:'';height:100px;display:block;background:url('/https://static.wixstatic.com/media/cba4eb_6fecb6afbc974ac280867c7222aa7752~mv2.png') center/300px;margin:-28px -28px 24px;opacity:.85}
+html body.inner-page #app .provider-grid article>h3{order:2;margin:auto 0 0;padding-top:24px;font-size:22px!important;line-height:1.2;font-style:normal!important;color:var(--yellow)}
+html body.inner-page #app .provider-grid .content-placeholder{margin:0;background:transparent;color:white;border-color:var(--turquoise);padding:16px}
+html body.inner-page #app .provider-grid .content-placeholder>span{color:var(--yellow)}
+html body.inner-page #app .provider-grid .content-placeholder>strong{display:none}
+html body.inner-page #app .provider-grid .content-placeholder>p{font-size:16px!important;line-height:1.45!important}
+html body.inner-page #app .room-comparison{background:white;color:var(--emerald);padding:24px}
+html body.inner-page #app .section-booking-actions{background:var(--emerald);padding:40px 5vw 64px;justify-content:flex-end;gap:24px}
+html body.inner-page #app .hotel-contact-links{flex-direction:column;align-items:flex-start;gap:18px}
+html body.inner-page #app .hotel-contact-links>a{font-size:22px;font-weight:700}
+html body.inner-page #app .contact-form{margin-top:32px;background:var(--emerald);color:#fff;padding:36px;max-width:100%}
+html body.inner-page #app .contact-form input,html body.inner-page #app .contact-form select,html body.inner-page #app .contact-form textarea{background:white;color:var(--emerald);border:1px solid var(--turquoise)}
+html body.inner-page #app .legal-layout{background:#fff;padding:var(--section-space) 5vw}
+@media(max-width:1000px){html body.inner-page #app .provider-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){
+html body.inner-page #app .geo-hero{min-height:0;padding:48px 5vw}
+html body.inner-page #app .geo-hero.pattern-hero{min-height:0}
+html body.inner-page #app .geo-hero .inner-hero-panel{width:100%;padding:32px;margin:0}
+html body.inner-page #app .geo-hero h1{font-size:clamp(36px,8vw,56px)}
+html body.inner-page #app .designed-section,html body.inner-page #app .designed-room,html body.inner-page #app .designed-location{grid-template-columns:1fr;gap:32px}
+html body.inner-page #app .designed-section{padding:48px 5vw}
+html body.inner-page #app .design-pattern,html body.inner-page #app .designed-room{padding:0;gap:0}
+html body.inner-page #app .design-pattern .section-pattern{min-height:250px;padding:28px}
+html body.inner-page #app .design-pattern .geo-copy,html body.inner-page #app .designed-room .geo-copy{padding:36px 5vw}
+html body.inner-page #app .designed-section .section-media,html body.inner-page #app .designed-section .geo-copy,html body.inner-page #app .design-pattern .section-pattern,html body.inner-page #app .designed-room .geo-copy,html body.inner-page #app .designed-room>:last-child{grid-column:auto!important;grid-row:auto!important}
+html body.inner-page #app .section-media,html body.inner-page #app .section-media img{min-height:300px;max-height:440px}
+html body.inner-page #app .designed-room>img{min-height:320px;max-height:440px;grid-row:1!important}
+html body.inner-page #app .design-panel .geo-copy{padding:32px}
+html body.inner-page #app .provider-grid{grid-template-columns:1fr}
+html body.inner-page #app .contact-form{padding:24px 18px}
+html body.inner-page #app .room-comparison{padding:16px}
+}
+html body.inner-page #app .section-guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:var(--section-space) 5vw;background:var(--purple);align-items:stretch}
+.section-guide-card{display:flex;flex-direction:column;min-width:0;background:var(--emerald);color:#fff}
+.section-guide-card .guide-pattern{height:200px;background:url('/https://static.wixstatic.com/media/cba4eb_6fecb6afbc974ac280867c7222aa7752~mv2.png') center/360px}
+.section-guide-card:nth-child(2) .guide-pattern{background-position:60px 40px}
+.section-guide-card:nth-child(3) .guide-pattern{background-position:120px 80px}
+html body.inner-page #app .guide-card-copy{padding:32px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+html body.inner-page #app .guide-card-copy h2{font-size:30px!important;line-height:1.1!important;min-height:2.2em;display:flex;align-items:flex-end;letter-spacing:-.025em;color:var(--yellow);margin:0 0 32px!important}
+html body.inner-page #app .guide-card-copy>p{margin:0 0 32px!important;font-size:var(--body-size)!important;line-height:1.5!important}
+html body.inner-page #app .guide-card-copy>.button{margin-top:auto}
+@media(max-width:1000px){html body.inner-page #app .section-guide-grid{grid-template-columns:1fr}.section-guide-card{display:grid;grid-template-columns:1fr 1fr}.section-guide-card .guide-pattern{height:100%;min-height:280px}html body.inner-page #app .guide-card-copy h2{min-height:0}}
+@media(max-width:650px){.section-guide-card{display:flex}.section-guide-card .guide-pattern{height:200px;min-height:0}html body.inner-page #app .section-guide-grid{padding:48px 5vw}}
+/* Homepage patterned introduction, including its inset brand card. */
+html body.inner-page #app .design-brand{padding:0;grid-template-columns:1fr 2fr;gap:0;align-items:stretch;background:var(--emerald);color:#fff}
+.section-brand-art{padding:40px;display:flex;align-items:center;background-color:var(--turquoise);background-image:linear-gradient(135deg,var(--yellow) 25%,transparent 25%),linear-gradient(225deg,var(--yellow) 25%,transparent 25%),linear-gradient(315deg,var(--yellow) 25%,transparent 25%),linear-gradient(45deg,var(--yellow) 25%,transparent 25%);background-position:-42px 0,-42px 0,0 0,0 0;background-size:84px 84px}
+.section-brand-card{width:100%;min-height:330px;background:var(--emerald);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:70px}
+.section-brand-card>span{font-size:16px;font-weight:800;font-style:italic;line-height:1.3}
+.section-brand-card>strong{font-size:clamp(24px,2.6vw,42px);line-height:1.05;font-style:italic;font-weight:900;color:var(--yellow)}
+html body.inner-page #app .design-brand .geo-copy{padding:clamp(36px,5vw,76px);align-self:end}
+html body.inner-page #app .design-brand h2{color:white}
+/* Purple copy panel over photography, with or without feature bullets. */
+html body.inner-page #app .design-photo-panel{display:block;padding:64px 5vw;background:var(--emerald) var(--section-photo) center/cover}
+html body.inner-page #app .design-photo-panel .geo-copy{padding:clamp(32px,5vw,76px);background:var(--purple);color:#fff;max-width:none;margin:0}
+html body.inner-page #app .design-photo-panel h2{color:var(--yellow);max-width:950px}
+html body.inner-page #app .design-photo-panel .geo-copy>p{max-width:1100px}
+/* Breakfast composition: copy above two small images, a larger image at right. */
+html body.inner-page #app .design-mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;gap:32px 24px;align-items:end;background:var(--paper)}
+html body.inner-page #app .design-mosaic .geo-copy{grid-column:1/span 2;grid-row:1}
+html body.inner-page #app .design-mosaic .mosaic-small{grid-column:1/span 2;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
+html body.inner-page #app .mosaic-small img{aspect-ratio:1.05;height:auto;width:100%;object-fit:cover}
+html body.inner-page #app .mosaic-main{grid-column:3/span 2;grid-row:1/span 2;position:relative;align-self:stretch;min-height:540px}
+html body.inner-page #app .mosaic-main>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mosaic-brand{position:absolute;inset:12%;background:var(--pink);padding:32px;color:white;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:60px}
+.mosaic-brand>span{font-size:clamp(28px,3vw,42px);font-weight:900;font-style:italic;line-height:1.04}
+.mosaic-brand>img{width:75px;height:75px;object-fit:contain;align-self:flex-end}
+html body.inner-page #app .category-design-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:64px 5vw;background:var(--purple)}
+.category-design-card{background:var(--emerald);color:white;min-width:0;display:flex;flex-direction:column}
+.category-design-photo{position:relative;height:360px;display:grid;place-items:center}
+.category-design-photo>img{width:100%;height:100%;object-fit:cover}
+.category-design-photo>.button{position:absolute;top:20px;right:20px}
+.category-design-photo>.content-placeholder{margin:70px 20px 20px;align-self:center}
+.category-design-copy{padding:28px}
+html body.inner-page #app .category-design-copy h2{font-size:26px!important;color:white;margin:0 0 24px!important;line-height:1.1!important}
+html body.inner-page #app .category-design-copy p{font-size:18px!important;line-height:1.4!important;margin:0!important}
+@media(max-width:1000px){html body.inner-page #app .design-brand{grid-template-columns:1fr 1.5fr}.section-brand-art{padding:28px}.section-brand-card{padding:24px}.category-design-photo{height:290px}}
+@media(max-width:850px){html body.inner-page #app .design-brand{grid-template-columns:1fr;gap:0}.section-brand-art{padding:32px;min-height:340px}.section-brand-card{min-height:280px;max-width:400px;margin:auto}.section-brand-card>strong{font-size:32px}html body.inner-page #app .design-brand .geo-copy{padding:40px 5vw}html body.inner-page #app .design-photo-panel{padding:40px 5vw}html body.inner-page #app .design-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;gap:24px}html body.inner-page #app .design-mosaic .geo-copy{grid-column:1/-1;grid-row:1}html body.inner-page #app .design-mosaic .mosaic-small{grid-column:1/-1;grid-row:2}html body.inner-page #app .design-mosaic .mosaic-main{grid-column:1/-1;grid-row:3;min-height:400px}html body.inner-page #app .category-design-grid{grid-template-columns:1fr}.category-design-photo{height:360px}}
+/* Paired media follows the written content's height, never its intrinsic size. */
+@media(min-width:851px){
+html body.inner-page #app .design-image{align-items:stretch}
+html body.inner-page #app .design-image .section-media{position:relative;min-height:0;max-height:none;height:auto;align-self:stretch}
+html body.inner-page #app .design-image .section-media>img{position:absolute;inset:0;width:100%;height:100%;min-height:0;max-height:none;object-fit:cover}
+html body.inner-page #app .design-image .geo-copy{align-self:start}
+html body.inner-page #app .design-mosaic{align-items:start}
+html body.inner-page #app .design-mosaic .mosaic-main{min-height:0;height:auto;align-self:stretch}
+html body.inner-page #app .design-mosaic .geo-copy{align-self:start}
+html body.inner-page #app .design-brand .section-brand-art{position:relative;min-height:0;padding:0}
+html body.inner-page #app .design-brand .section-brand-card{position:absolute;inset:32px;width:auto;min-height:0;gap:24px;overflow:hidden}
+html body.inner-page #app .designed-location{align-items:stretch}
+html body.inner-page #app .designed-location .location-map{min-height:0;position:relative}
+html body.inner-page #app .designed-location .location-map iframe{position:absolute;inset:0;height:100%;width:100%}
+html body.inner-page #app .designed-room>img{height:100%;min-height:0;max-height:none;object-fit:cover}
+html body #app .home-breakfast .breakfast-visual{aspect-ratio:auto!important;min-height:0!important;height:auto!important;align-self:stretch!important}
+}
+/* Once stacked, give photographs a compact crop instead of a tall minimum. */
+@media(max-width:850px){
+html body.inner-page #app .design-image .section-media{min-height:0;height:auto;aspect-ratio:4/3;max-height:none}
+html body.inner-page #app .design-image .section-media>img{position:absolute;inset:0;min-height:0;max-height:none;height:100%;width:100%;object-fit:cover}
+html body.inner-page #app .design-mosaic .mosaic-main{min-height:0;aspect-ratio:4/3}
+}
+/* Event imagery is grouped by celebration; supporting photos belong to each detail page. */
+html body.inner-page #app .section-guide-card .guide-card-photo{height:200px;overflow:hidden}
+html body.inner-page #app .section-guide-card .guide-card-photo img{width:100%;height:100%;object-fit:cover}
+html body.inner-page #app .section-guide-card .guide-card-copy{min-height:260px}
+html body.inner-page #app .event-photo-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:48px 5vw;background:var(--paper)}
+html body.inner-page #app .event-photo-gallery img{width:100%;height:clamp(210px,26vw,360px);object-fit:cover}
+html body.inner-page #app .local-product-feature{margin:24px 0 0;max-width:720px}
+html body.inner-page #app .local-product-feature img{width:100%;max-height:300px;aspect-ratio:16/7;object-fit:cover}
+html body.inner-page #app .local-product-grid article:before{display:none}
+html body.inner-page #app .local-product-grid article>img{width:calc(100% + 56px);height:200px;object-fit:cover;margin:-28px -28px 18px}
+html body.inner-page #app .local-product-grid article>h3{margin:0 0 18px;padding:0}
+@media(max-width:850px){html body.inner-page #app .event-photo-gallery{grid-template-columns:1fr;gap:12px;padding:36px 5vw}html body.inner-page #app .event-photo-gallery img{height:260px}.section-guide-card .guide-card-photo{height:200px}}
+/* Filled actions use three distinct colors: fill, label, and offset shadow. */
+html body :is(#app,.menu-panel) :is(.button,.map-directions,.gallery-controls button,.footer-newsletter button,.contact-form button,.panel-submit,.home-room-cards i,.home-guide-grid i){box-shadow:4px 4px 0 var(--button-shadow,#2db5b3)!important}
+html body.inner-page #app .local-product-grid article>h3{order:0}
+/* The fixed booking action sits outside #app, so include it in the same three-color rule. */
+html body :is(#app,.menu-panel) :is(.button,.map-directions,.gallery-controls button,.footer-newsletter button,.contact-form button,.panel-submit,.home-room-cards i,.home-guide-grid i),html body .pinned-booking{box-shadow:4px 4px 0 var(--button-shadow,#2db5b3)!important}
+html body #app .home-introduction-panel>.button{box-shadow:4px 4px 0 var(--button-shadow,#2db5b3)!important}
+
+/* Compact room photographs with permanently visible quick information. */
+html body.inner-page #app .category-design-photo{height:240px;min-height:0;overflow:hidden}
+html body.inner-page #app .category-design-copy{padding:28px}
+html body.inner-page #app .category-design-copy h2{margin-bottom:16px!important}
+html body.inner-page #app .category-design-copy .room-amenities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;list-style:none;margin:24px 0 0;padding:24px 0 0;border-top:1px solid #ffffff45}
+html body.inner-page #app .category-design-copy .room-amenities li{display:flex;align-items:center;gap:12px;min-width:0;font-size:16px;line-height:1.4;color:white}
+html body.inner-page #app .category-design-copy .amenity-icon{display:flex;flex:0 0 24px;color:var(--yellow)}
+html body.inner-page #app .accommodation-comparison{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px;padding:64px 5vw;background:#8ed9da;color:var(--emerald)}
+html body.inner-page #app .comparison-content{min-width:0}
+html body.inner-page #app .comparison-content h2{margin:0 0 24px!important}
+html body.inner-page #app .comparison-content>p{font-size:18px;line-height:1.5;max-width:none}
+html body.inner-page #app .comparison-pattern{background:#2db5b3 url('/https://static.wixstatic.com/media/cba4eb_e15bd3f20a544575bba89d289db520d9~mv2.webp') center/auto 520px;min-height:380px}
+html body.inner-page #app .accommodation-comparison .room-comparison{min-width:0;overflow:visible;padding:20px;margin-top:28px}
+html body.inner-page #app .accommodation-comparison table{table-layout:fixed;min-width:0;width:100%;font-size:16px}
+html body.inner-page #app .accommodation-comparison :is(th,td){white-space:normal;overflow-wrap:anywhere;padding:14px 10px;line-height:1.4}
+html body.inner-page #app .accommodation-comparison th:first-child{width:32%}
+@media(max-width:1000px){html body.inner-page #app .accommodation-comparison{grid-template-columns:1fr;gap:28px}html body.inner-page #app .comparison-pattern{min-height:160px;background-size:520px auto}}
+@media(max-width:520px){html body.inner-page #app .category-design-photo{height:210px}html body.inner-page #app .category-design-copy{padding:24px 20px}html body.inner-page #app .category-design-copy .room-amenities{gap:16px 12px}html body.inner-page #app .accommodation-comparison{padding:44px 5vw}html body.inner-page #app .accommodation-comparison .room-comparison{padding:10px}html body.inner-page #app .accommodation-comparison :is(th,td){padding:12px 6px;font-size:14px}}
+
+/* Accommodation: warm room section, airy white comparison. */
+html body.inner-page #app .category-design-grid{background:#F2EFE5}
+html body.inner-page #app .accommodation-comparison{background:#fff;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:56px;padding-block:80px;align-items:start}
+html body.inner-page #app .comparison-intro h2{margin:0 0 24px!important;font-size:clamp(32px,3.2vw,48px)!important;line-height:1.1!important}
+html body.inner-page #app .comparison-intro>p{font-size:18px;line-height:1.6;margin:0;max-width:36ch}
+html body.inner-page #app .accommodation-comparison .modern-room-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;background:transparent;padding:0;margin:0;overflow:visible}
+.comparison-room{min-width:0;border-top:4px solid var(--purple);padding-top:24px}
+.comparison-room:nth-child(2){border-top-color:var(--turquoise)}
+html body.inner-page #app .comparison-room-heading .eyebrow{color:var(--purple);margin:0 0 12px}
+html body.inner-page #app .comparison-room-heading h3{font-size:32px!important;line-height:1.1!important;margin:0 0 32px!important;color:var(--emerald)}
+.comparison-room dl{margin:0 0 28px}
+.comparison-room dl>div{padding:14px 0;border-bottom:1px solid #003d481a}
+.comparison-room dt{font-size:14px;font-weight:700;color:#466168;line-height:1.4}
+.comparison-room dd{margin:5px 0 0;font-size:16px;line-height:1.4;color:var(--emerald)}
+.comparison-room .button{margin:0}
+@media(max-width:1000px){html body.inner-page #app .accommodation-comparison{grid-template-columns:1fr;gap:36px}html body.inner-page #app .comparison-intro>p{max-width:70ch}}
+@media(max-width:520px){html body.inner-page #app .accommodation-comparison{padding-block:48px}html body.inner-page #app .accommodation-comparison .modern-room-comparison{gap:20px}html body.inner-page #app .comparison-room-heading h3{font-size:26px!important}.comparison-room .button{padding:14px 10px;min-width:0;font-size:12px!important}.comparison-room dd{font-size:14px}}
+
+.comparison-room dl>div{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:12px;align-items:center}
+.comparison-feature-icon{grid-column:1;grid-row:1/3;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--emerald);color:var(--yellow)}
+.comparison-feature-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.comparison-room dt,.comparison-room dd{grid-column:2;min-width:0}
+@media(min-width:1001px){html body.inner-page #app .comparison-intro{position:sticky;top:120px;align-self:start}}
+@media(max-width:520px){.comparison-room dl>div{grid-template-columns:30px minmax(0,1fr);column-gap:8px}.comparison-feature-icon{width:30px;height:30px}.comparison-feature-icon svg{width:20px;height:20px}}

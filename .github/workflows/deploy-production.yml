@@ -1,0 +1,72 @@
+name: Publish approved website to Wix
+on:
+  workflow_dispatch:
+    inputs:
+      commit_sha:
+        description: Full 40-character main commit SHA approved for publication
+        required: true
+        type: string
+      confirmation:
+        description: Type PUBLISH followed by a space and that exact commit SHA
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: wix-production
+  cancel-in-progress: false
+env:
+  RELEASE_SHA: ${{ inputs.commit_sha }}
+  RELEASE_CONFIRMATION: ${{ inputs.confirmation }}
+jobs:
+  verify-approval-setup:
+    name: Verify production approval setup
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: node scripts/deployment-gate.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+  publish:
+    name: Approve and publish to existing Wix site
+    needs: verify-approval-setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: production
+      url: https://ibis-styles-larnaca-avocadots-1309.wix-site-host.com/
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run check
+      - run: npm test
+      - run: npm run build
+      - name: Publish only after environment approval
+        run: node scripts/release.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+      - name: Release summary
+        if: success()
+        run: |
+          echo "Released commit $RELEASE_SHA to the existing ibis Styles Wix site." >> "$GITHUB_STEP_SUMMARY"
+          echo 'https://ibis-styles-larnaca-avocadots-1309.wix-site-host.com/' >> "$GITHUB_STEP_SUMMARY"
+      - name: Failure summary
+        if: failure()
+        run: |
+          echo 'Publication did not complete successfully. Check the failed step and verify the live site before retrying.' >> "$GITHUB_STEP_SUMMARY"
