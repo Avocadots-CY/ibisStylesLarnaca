@@ -1,15 +1,13 @@
-name: Publish approved website to Wix
+name: Push live to Wix
+run-name: ${{ inputs.publish && 'Push live to Wix' || 'Check Wix publishing setup' }}
 on:
   workflow_dispatch:
     inputs:
-      commit_sha:
-        description: Full 40-character main commit SHA approved for publication
+      publish:
+        description: Publish the latest saved main version to the live Wix website
         required: true
-        type: string
-      confirmation:
-        description: Type PUBLISH followed by a space and that exact commit SHA
-        required: true
-        type: string
+        type: boolean
+        default: false
 permissions:
   contents: read
   actions: read
@@ -17,8 +15,8 @@ concurrency:
   group: wix-production
   cancel-in-progress: false
 env:
-  RELEASE_SHA: ${{ inputs.commit_sha }}
-  RELEASE_CONFIRMATION: ${{ inputs.confirmation }}
+  RELEASE_SHA: ${{ github.sha }}
+  RELEASE_CONFIRMATION: PUBLISH ${{ github.sha }}
 jobs:
   verify-approval-setup:
     name: Verify production approval setup
@@ -39,6 +37,7 @@ jobs:
   publish:
     name: Approve and publish to existing Wix site
     needs: verify-approval-setup
+    if: inputs.publish == true
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment:
@@ -52,6 +51,14 @@ jobs:
         with:
           node-version-file: .nvmrc
           package-manager-cache: false
+      - name: Verify Wix publishing credential
+        env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+        run: |
+          if [ -z "$WIX_API_KEY" ]; then
+            echo 'Add WIX_API_KEY to the production environment secrets before publishing.'
+            exit 1
+          fi
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run check
       - run: npm test

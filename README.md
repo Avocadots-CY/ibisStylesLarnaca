@@ -25,6 +25,14 @@ Open http://127.0.0.1:4173. The build copies `site/` to `dist/` without transfor
 
 All development uses the single `main` branch. Check changes, commit and push to `main`; GitHub validates each push. Pushing does not publish. See the separate production approval procedure in [DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
+## Push live
+
+Code is saved in this GitHub repository; the website is hosted on the existing Wix site. Open **Actions → Push live to Wix → Run workflow**, select `main`, tick **Publish the latest saved main version to the live Wix website**, then approve the pending production deployment. Leave the checkbox unticked to check the publishing setup without changing the live site.
+
+One-time setup: add the Wix publishing API key as `WIX_API_KEY` in the GitHub `production` environment secrets. The workflow cannot publish until this credential is present. The GitHub environment reviewer is `AnnaAvocadots`, the account connected during setup.
+
+Website code changes must be saved here before publishing. Changes made independently through Wix or another tool do not automatically update GitHub; reconcile them into `site/` before the next release. Wix Forms submissions and other Wix-managed business data remain in Wix.
+
 The website's public client ID and form IDs are intentionally preserved. Credentials must never be committed. Add the Wix publishing key only to the protected GitHub production environment.
 
 Until the production reviewer, branch protections and secret are configured, production deployment fails closed. No site is created by this repository.

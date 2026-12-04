@@ -1,55 +1,64 @@
-# Approved production publication
+# GitHub code and Wix hosting
 
-## Owner setup before the first release
+All website development uses the single `main` branch of `Avocadots-CY/ibisStylesLarnaca`. Wix hosts the existing website at https://ibis-styles-larnaca-avocadots-1309.wix-site-host.com/.
 
-1. In GitHub repository **Settings → Rules / Branches**, protect `main` while allowing the owner's requested single-branch workflow: allow normal development pushes, block force pushes and deletion, and require the `Validate static website` check where compatible with direct pushes. Do not require a separate pull-request branch.
-2. In **Settings → Environments**, create `production`. Add the owner as a required deployment reviewer; select **Protected branches only** and disallow administrator bypass where available. If the owner both dispatches and approves deployments, leave prevention of self-review off; otherwise a second authorized person must initiate the run.
-3. Add **one environment secret** named `WIX_API_KEY` under `production`. Generate a Wix API key through the owner's Wix account with access to publishing this existing project; follow Wix's current API-key permissions screen and apply the narrowest sufficient permissions. The documentation confirms API-key CLI login, but a successful release with this site's permissions has not yet been tested. Do not add a broad account key to the repository, workflow YAML, chat or source. No GitHub PAT is needed by these workflows.
-4. Review the main-branch validation results before approving any publication. The initial workflow needs to exist on `main` for GitHub's manual Run workflow control.
+Site ID: `2df3a31b-63cf-4b73-a2b5-175281e909e2`. Client ID: `3be39ef7-db9c-45c8-98fd-d7312810f86b`.
 
-The connector used for code and PRs does not expose administration writes. If the above settings were not completed separately in GitHub, they remain owner actions; a workflow `environment:` declaration does not configure required reviewers by itself. The deployment script checks the actual environment through GitHub's read API and stops if reviewer protection or protected main is missing.
+## One-time credential setup
 
-## Normal updates
+The production environment and main-branch protection were configured on 4 December 2026. Main accepts normal development pushes, blocks force pushes and deletion, and does not require another branch. The production environment allows protected branches only, requires approval by the connected account `AnnaAvocadots`, and disables administrator bypass. Self-review is allowed so the same owner can request and approve a release.
 
-1. Agent edits `site/` on the single `main` branch, checks the diff, runs checks and commits and pushes the change.
-2. `Validate website` checks syntax/resources, runs approval-gate tests, creates a static build and stores an artifact tied to the commit. It never uses Wix credentials or publishes. Fork PRs use the ordinary `pull_request` trigger, not `pull_request_target`.
-3. Each push to `main` runs validation but does not publish. Owner reviews the resulting commit and checks before approving publication.
-4. Owner opens **Actions → Publish approved website to Wix → Run workflow**, selects `main`, enters the full current main commit SHA, and types `PUBLISH ` followed by that exact SHA. Do not have the agent start this without explicit permission.
-5. Preflight verifies the dispatch is from `main`, the commit is current, main is protected, and the `production` environment has a required reviewer and protected-branch restriction. The publishing job then waits for the configured environment reviewer.
-6. Owner reviews the pending deployment and approves it. Only then is `WIX_API_KEY` available. Checks/build run again on that immutable workflow commit. Approval protections and current main are rechecked immediately before the CLI is invoked.
-7. The workflow logs in with the protected API key and runs the documented `wix release --comment ...`, using pinned `@wix/cli@1.1.258` from the installed Wix headless kit's version pins. Node is pinned to 24.22.3; GitHub actions are pinned to verified release commit SHAs. The CLI uploads only `dist/`, then publishes to the existing site.
-8. Check the workflow result and summary, then verify the affected live pages and Wix Forms. A failed command is not reported as a successful publication. Record commit SHA, site URL and smoke-check result in the release notes.
+The remaining credential is a Wix API key:
 
-GitHub environment protection is the actual human approval gate. Typed confirmation and a manual dispatch are additional checks, not a substitute. An authorized administrator can still change repository controls; no repository workflow can prevent its administrator from rewriting those controls.
+1. Open https://manage.wix.com/account/api-keys and create or select a key scoped to ibis Styles Larnaca with the permissions needed to publish this project. Use the narrowest site access and permissions Wix offers for this operation.
+2. Open https://github.com/Avocadots-CY/ibisStylesLarnaca/settings/environments and select `production`.
+3. Add an environment secret named `WIX_API_KEY` containing that key. Do not put the key in chat, repository files, frontend code or logs.
 
-## Credentials and environment variables
+The Wix connector's sign-in does not supply a reusable credential to GitHub Actions. Secret names and protection settings can be checked without reading secret values. The workflow checks for the key before installing or releasing anything.
 
-| Name | Location | Purpose |
-| --- | --- | --- |
-| `WIX_API_KEY` | `production` environment secret | CLI login and release after approval |
-| `GH_TOKEN` | Passed from automatic `github.token` in the workflow | Read branch and environment protections; no manually stored token |
-| `RELEASE_SHA`, `RELEASE_CONFIRMATION` | Manual workflow inputs mapped to environment variables | Exact commit and explicit intent |
-| `GITHUB_SHA`, `GITHUB_REF`, `GITHUB_EVENT_NAME`, `GITHUB_REPOSITORY` | Provided automatically by GitHub | Verify execution context |
+## Save changes
 
-There are no frontend environment secrets or npm dependencies. Wix public client/form IDs remain in source. No secrets are placed in `dist/` or the review artifact. The published frontend still relies on runtime Google Fonts, Leaflet/CDN/tiles, Wix Media, Wix Forms and Accor links already present in the site.
+Edit `site/`, run the project checks, review the diff, then commit and push to `main`. Every push runs `Validate website`, including syntax/resource checks, production-gate tests and static packaging. The build preserves the website bytes and stores a review artifact. Saving to GitHub does not publish.
 
-## Preview and rollback
+## Push live
 
-`npm run dev` provides a local preview; validation artifacts provide the exact static output and manifest. There is no newly created staging Wix site and no claim that a private deployment preview was provisioned.
+1. Open https://github.com/Avocadots-CY/ibisStylesLarnaca/actions/workflows/deploy-production.yml.
+2. Click **Run workflow** and select `main`.
+3. Tick **Publish the latest saved main version to the live Wix website**, then click **Run workflow**. Leave it unticked for a settings-only check that cannot publish.
+4. Open the run, review the commit and approve the pending `production` deployment using `AnnaAvocadots`.
+5. The workflow checks and builds that exact saved commit, checks the Wix credential and approval settings, then releases `dist/` to the existing Wix site using the pinned Wix CLI.
+6. Wait for success, then verify the affected live pages and Forms. Do not submit test enquiries without an explicit request. A failed workflow is not a successful publication.
 
-Do not roll back by force-pushing main or dispatching an arbitrary old SHA. Revert the affected change on `main`, run checks, commit and push, then obtain publication approval and deploy that new main commit through the same gate. Preserve the deployment manifest and original baseline for comparison.
+The workflow chooses the dispatch commit automatically; no copying of commit IDs is needed. It rejects a release if main moves while approval is pending. Re-run Push live to publish the newer version. Only a manual dispatch from main can publish; push and pull-request events cannot trigger production.
 
-If the CLI route is incompatible with the existing site, stop and inspect the error. After separate owner approval, the supported alternative is to publish the reviewed `dist/` files through Wix's connected upload tool to the same site. Before a full replacement, compare the live inventory against the approved baseline/last release and reconcile any out-of-band edits. After switching to CLI releases, do not patch old static snapshots over newer releases.
+An instruction to edit or save the website does not authorize publication. An explicit Push live request authorizes requesting the workflow; the configured GitHub production approval remains the final release step.
 
-## Official references consulted on 3 December 2026
+## Source of truth and synchronization
 
-- https://wix.com/headless/skill.md
-- https://www.wix.com/skills/wix-manage/references/sites/upload-static-site.md
-- https://dev.wix.com/docs/go-headless/wix-managed-headless/other-frameworks/the-wix-config-json-file
-- https://dev.wix.com/docs/go-headless/wix-managed-headless/other-frameworks/your-own-frontend/deploy-your-own-frontend-with-the-cli
+GitHub is the source of truth for HTML, CSS, JavaScript and checked-in assets. Wix serves the released output and continues to own Forms submissions and other business data. This is GitHub-to-Wix publication, not two-way synchronization with a visual Wix editor.
+
+Do not independently patch the live frontend and then overwrite it from an older checkout. If another tool changes the live code, first import and review those changes in `site/`. Before the first CLI release, compare the live file inventory with the original export or latest approved source. The immutable `docs/live-baseline.json` remains the original 3 December export.
+
+## Credential and build boundaries
+
+- `WIX_API_KEY`: protected GitHub `production` environment secret, available only after approval.
+- `GH_TOKEN`: GitHub's automatic workflow token, used to read production protections.
+- `RELEASE_SHA`: immutable workflow commit, matched against the current main commit and build manifest.
+- `RELEASE_CONFIRMATION`: the exact workflow commit confirmation used by the deployment guard; only the explicit publish checkbox enables the publishing job.
+
+The pinned CLI is `@wix/cli@1.1.258`; Node is 24.22.3. Static build output is declared by `site.outputDirectory` in `wix.config.json`. No Astro conversion, replacement site, OAuth client, or GitHub Pages hosting is involved.
+
+## Rollback and verification limits
+
+Revert the affected change on main, check it, commit and push, then use Push live to publish the new revert commit. Do not force-push or dispatch an arbitrary old commit.
+
+Until `WIX_API_KEY` is added and the first approved release succeeds, the publishing path is configured but not proven end to end. A settings-only run verifies GitHub's protections; it does not authenticate to Wix or release a website. If the Wix CLI rejects this existing site, inspect the error and fix the supported release path rather than creating another site or silently changing deployment methods.
+
+## Official references checked on 4 December 2026
+
+- https://dev.wix.com/docs/go-headless/wix-managed-headless/other-frameworks/build-and-deploy-with-the-cli
 - https://dev.wix.com/docs/wix-cli/cli/command-reference/global-commands/login
 - https://dev.wix.com/docs/wix-cli/cli-for-headless/command-reference/project-commands/release
-- https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments
+- https://dev.wix.com/docs/go-headless/authentication/admin/generate-an-api-key
 - https://docs.github.com/en/rest/deployments/environments
-
-Do not run `npm create @wix/new init`: this repository is already linked to the existing site. Do not create another site as a workaround.
+- https://docs.github.com/en/rest/branches/branch-protection
