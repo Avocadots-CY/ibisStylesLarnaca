@@ -1,0 +1,41 @@
+/* Contextual CTA surfaces and distinct homepage sections. */
+html body #app .home-introduction-panel{background:var(--emerald)!important}
+html body #app .home-new-links{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0;padding:64px 5vw!important;background:var(--paper)!important;margin:0!important}
+html body #app .home-new-links article:first-child{background:var(--emerald)!important}
+html body #app .home-new-links article:last-child{background:var(--purple)!important}
+html body #app .home-new-links article{padding:48px;min-height:330px}
+html body #app .home-destination,html body #app .home-explore{padding-bottom:64px!important}
+html body.inner-page #app :is(h1,h2,h3),html body.inner-page #app :is(h1,h2,h3) em,html body.inner-page #app .mosaic-brand>span{font-style:normal!important}
+/* Two menu columns in reading order, with a separate contact cell. */
+html body #site-menu.menu-panel .menu-grid{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:auto auto!important;gap:36px 4vw!important;padding:24px 39% 0 0!important;position:relative;align-content:start!important;min-height:calc(100dvh - 180px)!important}
+html body #site-menu.menu-panel .menu-grid>section:nth-child(1){grid-column:1;grid-row:1}html body #site-menu.menu-panel .menu-grid>section:nth-child(2){grid-column:2;grid-row:1}html body #site-menu.menu-panel .menu-grid>section:nth-child(3){grid-column:1;grid-row:2}html body #site-menu.menu-panel .menu-grid>section:nth-child(4){grid-column:2;grid-row:2}
+html body #site-menu.menu-panel .menu-end{position:absolute!important;right:0!important;top:24px!important;width:33%!important;height:auto!important;padding:0 0 0 28px!important;border-left:1px solid #bbc8c8!important;border-top:0!important;display:flex!important}
+html body #site-menu.menu-panel .menu-end:after{display:none!important;content:none!important}
+.menu-home-link{margin-bottom:16px!important}
+/* One icon per comparison row, between the values. */
+html body.inner-page #app .accommodation-comparison{display:block!important;padding:64px 5vw!important}
+html body #app .comparison-intro{position:static!important;max-width:850px;margin-bottom:40px}
+html body #app .comparison-content{max-width:none;width:100%}
+.clean-comparison{width:100%;background:white;color:var(--emerald);padding:32px}
+.comparison-labels,.comparison-line{display:grid;grid-template-columns:minmax(0,1fr) 140px minmax(0,1fr);gap:24px;align-items:center;text-align:center}
+.comparison-labels{padding:22px 0}.comparison-labels h3{margin:0;font-size:28px}
+.comparison-line{padding:24px 0;border-top:1px solid #c5d5d5}.comparison-line p{margin:0;font-size:18px;line-height:1.45}.comparison-middle{display:flex;flex-direction:column;align-items:center;gap:8px}.comparison-middle strong{font-size:14px}.comparison-feature-icon{background:var(--emerald);color:var(--yellow)}
+.comparison-source{font-size:14px!important;text-align:center;margin-top:30px}.comparison-source a{text-decoration:underline}
+.room-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}.room-facts>div{display:flex;align-items:center;gap:14px}.room-facts p{display:flex;flex-direction:column;margin:0!important;font-size:16px!important}.room-facts p span{margin-top:5px}
+.room-photo-gallery{padding:64px 5vw;background:var(--emerald);color:white}.room-gallery-heading h2{color:var(--yellow);margin:0 0 32px!important}.room-gallery-stage{display:block;width:100%;height:clamp(340px,52vw,620px);object-fit:cover}.room-gallery-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}.room-gallery-thumbs button{padding:0;border:3px solid transparent;background:none;cursor:pointer}.room-gallery-thumbs button[aria-pressed=true]{border-color:var(--yellow)}.room-gallery-thumbs img{height:130px;width:100%;object-fit:cover}
+/* Pattern is outside the footer, flush to the boat image. */
+html body .footer-photo{width:100%;margin:0!important;padding:0!important;max-width:none}.footer-photo img{display:block;width:100%}
+html body .footer-pattern{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;height:60px!important}
+html body .footer{padding:0!important;margin:0!important}
+html body .footer-main{padding-top:48px!important;margin-top:0!important}
+/* Events use a plain split row with imagery on the left. */
+html body.inner-page #app .section-guide-grid{display:block!important;background:white!important;padding:0!important}
+html body.inner-page #app .section-guide-card{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0;min-height:420px;background:white!important;color:var(--emerald)!important;border-bottom:1px solid #d8e1e1}
+html body.inner-page #app .section-guide-card .guide-card-photo{margin:0;min-height:420px;height:100%}
+html body.inner-page #app .section-guide-card .guide-card-photo img{width:100%;height:100%;min-height:420px;max-height:580px;object-fit:cover}
+html body.inner-page #app .section-guide-card .guide-card-copy{padding:64px 5vw;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:white;color:var(--emerald)}
+html body.inner-page #app .section-guide-card h2{color:var(--emerald)!important;font-size:clamp(32px,3.5vw,52px)!important;margin:0 0 28px!important;min-height:0!important}
+@media(max-width:850px){html body #site-menu.menu-panel .menu-grid{padding:0!important;min-height:0!important;gap:28px!important}html body #site-menu.menu-panel .menu-end{position:static!important;grid-column:1/-1!important;width:100%!important;border-left:0!important;border-top:1px solid #bbc8c8!important;padding:24px 0 0!important}html body #app .home-new-links,html body.inner-page #app .section-guide-card{grid-template-columns:1fr!important}.comparison-line,.comparison-labels{grid-template-columns:1fr 90px 1fr;gap:10px}.clean-comparison{padding:16px}.comparison-line p{font-size:15px}.room-facts{grid-template-columns:1fr}.room-gallery-thumbs img{height:85px}}
+.supplied-amenity-icon{width:42px;height:42px;object-fit:contain;flex:none}html body .dining-name-list button[aria-selected=true]{background:var(--emerald)!important;color:var(--yellow)!important}
+html body.inner-page #app .section-guide-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}html body.inner-page #app .section-guide-card>*{min-width:0}html body.inner-page #app .section-guide-card .guide-card-photo{width:100%;overflow:hidden}@media(max-width:850px){html body.inner-page #app .section-guide-card{grid-template-columns:minmax(0,1fr)!important}}
+.room-gallery-thumbs{display:flex;overflow-x:auto;gap:16px}.room-gallery-thumbs button{flex:0 0 180px}.room-gallery-thumbs img{display:block;width:100%;height:120px}

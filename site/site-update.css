@@ -1,0 +1,200 @@
+/* Shared finishing pass for the published site. */
+.hero-pin-accent,.section-pin-accent{background:#ffe500!important;mask:url('/location-pin.svg') center/contain no-repeat!important;-webkit-mask:url('/location-pin.svg') center/contain no-repeat!important}
+html body.inner-page #app .about-resort-feature{padding:64px max(5vw,calc((100vw - 1440px)/2))!important;display:flex!important;align-items:center!important;min-height:560px!important;background:linear-gradient(90deg,rgba(0,30,36,.76),rgba(0,30,36,.22)),var(--section-photo) center/cover!important}
+html body.inner-page #app .about-resort-feature .geo-copy{width:min(100%,720px)!important;max-width:720px!important;padding:clamp(30px,4vw,60px)!important;background:rgba(0,57,66,.94)!important;box-sizing:border-box!important}
+html body.inner-page #app .about-resort-feature .geo-copy .inline-actions{display:flex;flex-wrap:wrap;gap:16px}
+html body #app .accommodation-comparison{padding-inline:max(5vw,calc((100vw - 1440px)/2))!important}
+html body #app .comparison-content{width:100%!important;max-width:none!important}
+html body #app .clean-comparison{padding:0!important;background:transparent!important}
+html body #app .comparison-labels,html body #app .comparison-line{display:grid!important;grid-template-columns:minmax(170px,.65fr) minmax(0,1fr) minmax(0,1fr)!important;gap:0!important;text-align:left!important;align-items:stretch!important}
+html body #app .comparison-labels>*{padding:14px 20px!important;margin:0!important}
+html body #app .comparison-labels>*:nth-child(2){background:#e6f2f2!important;color:#003d48!important}
+html body #app .comparison-labels>*:nth-child(3){background:#f2e8f9!important;color:#7900b5!important}
+html body #app .comparison-line{padding:0!important;min-height:0!important;border:0!important;border-top:1px solid #c7d0d0!important;background:transparent!important}
+html body #app .comparison-line>*{padding:16px 20px!important;margin:0!important;min-width:0}
+html body #app .comparison-line>*:nth-child(2){background:#e6f2f2!important;color:#003d48!important}
+html body #app .comparison-line>*:nth-child(3){background:#f2e8f9!important;color:#6500a0!important}
+html body #app .comparison-middle{display:flex!important;align-items:center!important;flex-direction:row!important;gap:12px!important}
+html body #app .comparison-feature-icon{background:transparent!important;color:#003d48!important}
+html body #app .comparison-labels .button{justify-self:start!important;align-self:center!important;margin:14px 20px!important;min-height:42px!important;padding:10px 14px!important;font-size:12px!important}
+body[data-page="accommodation/standard"]{--room-accent:#003d48;--room-soft:#e6f2f2}
+body[data-page="accommodation/premium"]{--room-accent:#7900b5;--room-soft:#f2e8f9}
+body[data-page^="accommodation/"] #app .room-photo-gallery,body[data-page^="accommodation/"] #app .room-facts{background:var(--room-accent)!important}
+body[data-page^="accommodation/"] #app .room-photo-gallery .gallery-current-title,body[data-page^="accommodation/"] #app .room-photo-gallery h2{color:#ffe500!important}
+body[data-page^="accommodation/"] #app .geo-section:not(.design-photo-panel){background:var(--room-soft)!important}
+body[data-page^="accommodation/"] #app .geo-section:not(.design-photo-panel) h2{color:var(--room-accent)!important}
+body[data-page^="accommodation/"] #app .section-brand-card{background:var(--room-accent)!important}
+html body #app .category-design-card:first-child{background:#003d48!important}
+html body #app .category-design-card:last-child{background:#7900b5!important}
+html body #app .gallery-layout.shared-gallery-layout{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(110px,180px)!important;gap:14px!important;max-width:1440px;margin-inline:auto}
+html body #app .shared-gallery-layout .gallery-stage{position:relative!important;min-height:420px!important;overflow:hidden!important}
+html body #app .shared-gallery-layout .gallery-main-image{width:100%!important;height:100%!important;min-height:420px!important;max-height:620px!important;object-fit:cover!important}
+html body #app .shared-gallery-layout .gallery-stage-bottom{position:absolute;bottom:0;left:0;right:0;display:flex;align-items:center;gap:15px;padding:14px;background:#ffe500;color:#7900b5}
+html body #app .shared-gallery-layout .gallery-controls{margin-left:auto;display:flex;gap:5px}
+html body #app .shared-gallery-layout .gallery-controls button{width:42px;height:42px;border:0;background:#003d48;color:#ffe500;cursor:pointer}
+html body #app .shared-gallery-layout .gallery-controls button:hover{background:#7900b5}
+html body #app .shared-gallery-layout .gallery-thumbnails{display:flex!important;flex-direction:column;gap:8px;max-height:620px;overflow-y:auto}
+html body #app .shared-gallery-layout .gallery-thumb{display:block;width:100%;padding:0;border:3px solid transparent;background:transparent;cursor:pointer}
+html body #app .shared-gallery-layout .gallery-thumb.is-active{border-color:#ffe500}
+html body #app .shared-gallery-layout .gallery-thumb img{display:block;width:100%;height:88px;object-fit:cover}
+html body #app .footer-contact:first-child .contact-icon{display:inline-block;width:23px;height:23px;background:#fff;mask:url('/location-pin.svg') center/contain no-repeat;-webkit-mask:url('/location-pin.svg') center/contain no-repeat;font-size:0!important}
+html body #app .footer-social-contact .social-links a{display:inline-flex;align-items:center;gap:8px;color:#fff!important}
+html body #app .footer-social-contact .social-links svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8}
+html body #app .footer-newsletter form{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:0 16px!important;align-items:end!important}
+html body #app .footer-newsletter .newsletter-input-row{grid-column:1!important;grid-row:1!important;border-bottom:1px solid rgba(255,255,255,.85)!important}
+html body #app .footer-newsletter .newsletter-input-row input{border:0!important;background:transparent!important;box-shadow:none!important;color:#fff!important;padding:12px 0!important}
+html body #app .footer-newsletter .wix-form-actions{grid-column:2!important;grid-row:1!important}
+html body #app .footer-newsletter .wix-form-actions button{background:none!important;color:#fff!important;border:0!important;border-bottom:1px solid #fff!important;box-shadow:none!important;min-height:0!important;padding:12px 0!important;white-space:nowrap!important}
+html body #app .footer-newsletter .newsletter-consent{grid-column:1/-1!important;grid-row:auto!important;margin-top:12px!important}
+body[data-page="contact"] #app .contact-form button[type="submit"]{box-shadow:4px 4px #7900b5!important}
+body[data-page^="accommodation/"] #app .preferred-layout-compact{display:block!important;min-height:0!important;padding:52px max(5vw,calc((100vw - 1440px)/2))!important;background:var(--room-soft)!important}
+body[data-page^="accommodation/"] #app .preferred-layout-compact .geo-copy{width:100%!important;max-width:100%!important;padding:0!important;background:transparent!important;color:#003d48!important}
+body[data-page^="accommodation/"] #app .preferred-layout-compact .geo-copy p{max-width:850px!important}
+body[data-page^="accommodation/"] #app .room-location-photo{position:relative;background:linear-gradient(90deg,rgba(0,41,48,.83),rgba(0,41,48,.2)),url('https://static.wixstatic.com/media/cba4eb_3315a1b01bc04c4bb49192ad49ee537a~mv2.webp') center/cover!important;min-height:470px!important;display:flex!important;align-items:center!important}
+body[data-page^="accommodation/"] #app .room-location-photo .geo-copy{background:rgba(0,55,64,.92)!important;color:#fff!important;width:min(100%,690px)!important;padding:42px!important}
+body[data-page^="accommodation/"] #app .room-location-photo h2{color:#ffe500!important}
+html body #app .inner-hero-panel,html body #app .section-brand-card,html body #app .bottom-cta-content,html body #app .about-resort-feature .geo-copy{background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px)!important;background-size:19px 19px!important;background-blend-mode:screen!important}
+@media(max-width:850px){html body.inner-page #app .about-resort-feature{padding:50px 5vw!important}html body.inner-page #app .about-resort-feature .geo-copy{width:100%!important}.comparison-labels,.comparison-line{grid-template-columns:minmax(105px,.7fr) repeat(2,minmax(0,1fr))!important}html body #app .comparison-line>*{padding:12px 8px!important}html body #app .shared-gallery-layout .gallery-thumbnails{max-height:450px}}
+
+/* Shared page width and responsive layout */
+html body.inner-page #app main>.designed-section,html body.inner-page #app main>.designed-location,html body.inner-page #app main>.faq-layout,html body.inner-page #app main>.section-booking-actions{width:min(100%,1440px)!important;max-width:1440px!important;margin-inline:auto!important;box-sizing:border-box!important}
+html body #app .footer-photo{display:none!important}
+html body #app .footer{display:block!important}
+html body #app .footer-pattern{display:block!important;width:100%!important;margin:0!important}
+html body #app .footer-main{width:100%!important;max-width:none!important;box-sizing:border-box!important}
+html body #app .footer-bottom a[href="/content-report.html"]{display:none!important}
+
+/* One outlined icon language in the menu and footer */
+html body #app .footer-main>.footer-contact .contact-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:40px!important;height:40px!important;background:#2cb5b9!important;mask:none!important;-webkit-mask:none!important;color:#003d48!important;font-size:0!important}
+html body #app .footer-main>.footer-contact .contact-icon svg{width:25px!important;height:25px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important}
+html body #app .menu-socials .social-icon,html body #app .footer-social-contact .social-icon{display:inline-flex!important;width:20px!important;height:20px!important;align-items:center;justify-content:center}
+html body #app .menu-socials .social-icon svg,html body #app .footer-social-contact .social-icon svg{width:20px!important;height:20px!important;fill:none!important;stroke:currentColor!important}
+html body #app .footer-social-contact .social-links>a>svg{display:none!important}
+html body[data-page="home"] #app .menu-home-link{text-decoration:underline!important;text-underline-offset:6px}
+
+/* The small brand pin belongs to the coloured hero panel. */
+html body #app .inner-hero .hero-pin-accent{position:absolute!important;z-index:4!important;top:0!important;right:0!important;width:38px!important;height:38px!important;transform:translate(-18px,18px)!important}
+html body #app .inner-hero .inner-hero-panel{position:relative!important}
+html body #app .inner-hero .hero-pin-accent{right:calc(50% - min(720px,50vw))!important}
+@media(min-width:851px){html body #app .inner-hero .hero-pin-accent{right:max(5vw,calc((100vw - 1440px)/2 + 24px))!important;top:28px!important;transform:none!important}}
+
+/* A quiet brand pattern behind the first content section on selected pages. */
+html body #app .intro-pattern{background-image:linear-gradient(rgba(248,247,241,.9),rgba(248,247,241,.9)),url('https://static.wixstatic.com/media/cba4eb_96f92ae8a1a4441da38769adb2b3b49e~mv2.webp')!important;background-size:auto,180px!important;background-repeat:repeat!important}
+html body #app .intro-pattern .geo-copy{position:relative;z-index:1}
+
+/* Location: equal columns, image beyond town, restrained teal map tint. */
+html body[data-page="location"] #app .designed-location{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:0!important}
+html body[data-page="location"] #app .designed-location .location-map{width:100%!important;min-width:0!important;height:100%!important;border:0!important}
+html body[data-page="location"] #app .location-map iframe{filter:grayscale(.35) sepia(.12) hue-rotate(132deg) saturate(1.12)!important;opacity:1!important}
+html body[data-page="location"] #app .beyond-photo{background:linear-gradient(90deg,rgba(0,47,55,.86),rgba(0,47,55,.4)),url('https://static.wixstatic.com/media/cba4eb_ab8d95aab49f4159ba2143a06ad84fda~mv2.jpg') center/cover!important;min-height:500px!important;display:flex!important;align-items:center!important}
+html body[data-page="location"] #app .beyond-photo .geo-copy{background:rgba(0,57,66,.85)!important;color:#fff!important;width:min(100%,650px)!important;padding:clamp(28px,4vw,52px)!important}
+html body[data-page="location"] #app .beyond-photo h2{color:#ffe500!important}
+
+/* One clear, editable newsletter line with a separate underlined action. */
+html body #app .footer-newsletter form.newsletter{display:grid!important;position:relative!important;grid-template-columns:minmax(0,1fr) auto!important;gap:0!important;align-items:end!important;width:100%!important;min-width:0!important}
+html body #app .footer-newsletter .newsletter-input-row{grid-column:1/-1!important;grid-row:1!important;width:100%!important;min-width:0!important;border-bottom:1px solid #fff!important}
+html body #app .footer-newsletter .newsletter-input-row .field{display:block!important;width:100%!important;margin:0!important}
+html body #app .footer-newsletter .newsletter-input-row .field>span:first-child{position:absolute!important;width:1px!important;height:1px!important;clip:rect(0,0,0,0)!important;overflow:hidden!important}
+html body #app .footer-newsletter .newsletter-input-row input{display:block!important;width:100%!important;box-sizing:border-box!important;padding:12px 140px 12px 0!important;border:0!important;background:transparent!important;color:#fff!important;caret-color:#ffe500!important;outline:none!important;font-size:18px!important}
+html body #app .footer-newsletter .newsletter-input-row input::placeholder{color:rgba(255,255,255,.8)!important;opacity:1!important}
+html body #app .footer-newsletter .newsletter-input-row input:focus-visible{outline:2px solid #ffe500!important;outline-offset:3px!important}
+html body #app .footer-newsletter .wix-form-actions{grid-column:2!important;grid-row:1!important;z-index:2!important;background:#003d48!important;align-self:end!important}
+html body #app .footer-newsletter .wix-form-actions button[data-wix-submit]{border:0!important;border-bottom:1px solid #fff!important;padding:12px 0!important;background:#003d48!important;color:#fff!important;text-decoration:none!important}
+html body #app .footer-newsletter .newsletter-consent{grid-column:1/-1!important;grid-row:2!important;margin-top:18px!important}
+html body #app .footer-newsletter .wix-form-status:empty,html body #app .footer-newsletter .wix-form-error-summary[hidden]{display:none!important}
+
+/* All page endings use the image-led homepage treatment. */
+html body.inner-page #app .section-booking-actions{display:grid!important;grid-template-columns:repeat(var(--cta-count,1),minmax(0,1fr))!important;gap:0!important;padding:0!important}
+html body.inner-page #app .section-booking-actions .bottom-cta-card{min-height:460px!important;border:0!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;text-align:left!important;padding:clamp(30px,5vw,72px)!important;overflow:hidden!important}
+html body.inner-page #app .section-booking-actions .bottom-cta-card>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important}
+html body.inner-page #app .section-booking-actions .bottom-cta-card::after{background:linear-gradient(90deg,rgba(0,39,47,.83),rgba(0,39,47,.24))!important}
+html body.inner-page #app .section-booking-actions .bottom-cta-content{position:relative!important;z-index:2!important;width:min(100%,620px)!important;max-width:620px!important;align-items:flex-start!important;text-align:left!important;background:transparent!important;background-image:none!important;padding:0!important;gap:18px!important}
+html body.inner-page #app .section-booking-actions .bottom-cta-content h2{text-transform:none!important;font-size:clamp(36px,4vw,62px)!important}
+@media(max-width:850px){html body.inner-page #app .designed-location,html body.inner-page #app .section-booking-actions{grid-template-columns:1fr!important}html body #app .inner-hero .hero-pin-accent{top:20px!important;right:20px!important;transform:none!important;width:30px!important;height:30px!important}html body.inner-page #app .section-booking-actions .bottom-cta-card{min-height:360px!important}html body #app .footer-newsletter .newsletter-input-row input{padding-right:120px!important}}
+
+/* Keep the pin anchored to the coloured panel at every viewport width. */
+html body #app .inner-hero .inner-hero-panel>.hero-pin-accent{position:absolute!important;top:18px!important;right:18px!important;width:36px!important;height:36px!important;transform:none!important}
+@media(max-width:850px){html body #app .inner-hero .inner-hero-panel>.hero-pin-accent{top:14px!important;right:14px!important;width:28px!important;height:28px!important}}
+
+/* The email field has one rule only; the submit text has its own underline. */
+html body #app .footer-newsletter form.newsletter{border:0!important;border-bottom:0!important;box-shadow:none!important}
+html body #app .footer-newsletter .newsletter-consent{border:0!important;box-shadow:none!important;padding:0!important}
+html body #app .footer-newsletter .newsletter-input-row{border-bottom:1px solid #fff!important}
+html body #app .footer-newsletter .newsletter-input-row input:focus-visible{outline:none!important}
+
+/* Wide-screen repair: sections fill the viewport and keep a stable gutter. */
+#wixheadless-banner{display:none!important}
+html body #app main,html body #app .home-content{width:100%!important;max-width:none!important}
+html body #app .wrap{max-width:none!important}
+html body.inner-page #app main>:is(section,div),html body.inner-page #app main>.designed-section,html body.inner-page #app main>.designed-location,html body.inner-page #app main>.faq-layout,html body.inner-page #app main>.section-booking-actions{width:100%!important;max-width:none!important;margin-inline:0!important;box-sizing:border-box!important}
+html body #app .gallery-layout.shared-gallery-layout{max-width:none!important}
+html body.inner-page #app .design-panel .geo-copy,html body.inner-page #app .design-wide .geo-copy{max-width:none!important}
+html body.inner-page #app .about-resort-feature{padding:64px 5vw!important;display:flex!important;align-items:center!important}
+html body.inner-page #app .about-resort-feature .geo-copy{width:min(720px,100%)!important;max-width:none!important;flex:none!important}
+html body.inner-page #app .about-resort-feature h2{font-size:clamp(34px,3.3vw,60px)!important;overflow-wrap:normal!important}
+html body.inner-page #app .about-resort-feature .geo-copy p{overflow-wrap:normal!important}
+
+/* Text panels stay solid; no texture sits behind white lettering. */
+html body #app .inner-hero-panel,html body #app .section-brand-card,html body #app .bottom-cta-content,html body #app .about-resort-feature .geo-copy{background-image:none!important}
+html body.inner-page #app .intro-pattern{background:var(--emerald)!important}
+html body.inner-page #app .intro-pattern .geo-copy{background:none!important;color:#fff!important}
+html body.inner-page #app .intro-pattern .geo-copy h2{color:#fff!important}
+
+/* Use the supplied art as one continuous image on the homepage. */
+html body #app .home-location-photo{background:#2bb3b4 url('/home-location-pattern.png') center center/cover no-repeat!important}
+
+/* Consistent content gutter and the requested plain first section. */
+html body #app .wrap{width:90%!important;margin-inline:5vw!important}
+html body.inner-page #app :is(.editorial,.brand-band,.room-overview,.event-choices,.places-grid,.closing-panel,.faq-page,.legal-layout,.contact-layout,.designed-section,.design-photo-panel,.about-resort-feature,.accommodation-comparison){padding-left:5vw!important;padding-right:5vw!important}
+html body.inner-page #app :is(.breadcrumb-row,.faq-topic-row){padding-left:5vw!important;padding-right:5vw!important}
+html body.inner-page #app .intro-pattern{background:#fff!important;background-image:none!important}
+html body.inner-page #app .intro-pattern .geo-copy{background:transparent!important;color:var(--emerald)!important}
+html body.inner-page #app .intro-pattern .geo-copy h2{background:none!important;color:var(--emerald)!important}
+html body.inner-page #app .intro-pattern .section-brand-card{background:var(--emerald)!important}
+html body.inner-page #app .intro-pattern .section-brand-card *{color:var(--yellow)!important}
+html body.inner-page #app .intro-pattern.design-brand .geo-copy{background:var(--emerald)!important;color:#fff!important}
+html body.inner-page #app .intro-pattern.design-brand .geo-copy h2{background:transparent!important;color:var(--yellow)!important}
+html body #app .section-pin-accent{display:none!important}
+
+/* The home gallery's stage, title label, controls, and vertical thumbnails on every gallery. */
+html body #app .gallery-layout.shared-gallery-layout{display:grid!important;grid-template-columns:minmax(0,1fr) 110px!important;gap:16px!important;align-items:stretch!important;margin:0!important;width:100%!important}
+html body #app .shared-gallery-layout .gallery-stage{height:clamp(390px,58vh,560px)!important;min-height:0!important;aspect-ratio:auto!important}
+html body #app .shared-gallery-layout .gallery-main-image{width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;object-fit:cover!important}
+html body #app .shared-gallery-layout .gallery-stage-bottom{z-index:2!important;min-height:64px!important;padding:0!important;background:transparent!important;color:inherit!important}
+html body #app .shared-gallery-layout .gallery-current-title{background:var(--yellow)!important;color:var(--purple)!important;padding:18px 22px!important;font-size:1rem!important;font-style:italic!important}
+html body #app .shared-gallery-layout .gallery-counter{background:var(--yellow)!important;color:var(--purple)!important;padding:18px 8px!important;font-size:1rem!important}
+html body #app .shared-gallery-layout .gallery-controls{margin-left:auto!important;display:flex!important;gap:0!important;background:var(--purple)!important}
+html body #app .shared-gallery-layout .gallery-controls button{width:58px!important;height:58px!important;border:0!important;background:transparent!important;color:#fff!important;font-size:1.5rem!important;box-shadow:none!important;transform:none!important}
+html body #app .shared-gallery-layout .gallery-controls button:hover{background:var(--yellow)!important;color:var(--purple)!important;transform:none!important}
+html body #app .shared-gallery-layout .gallery-thumbnails{height:clamp(390px,58vh,560px)!important;max-height:none!important;margin:0!important;display:flex!important;flex-direction:column!important;gap:8px!important;overflow-y:auto!important}
+html body #app .shared-gallery-layout .gallery-thumb{flex:0 0 64px!important;width:100%!important;min-height:0!important;aspect-ratio:auto!important;border:3px solid transparent!important}
+html body #app .shared-gallery-layout .gallery-thumb.is-active{border-color:var(--yellow)!important}
+html body #app .shared-gallery-layout .gallery-thumb img{height:100%!important}
+
+/* Clear contact form and visible, usable newsletter consent. */
+html body[data-page="contact"] #app .contact-form{background:#fff!important;color:var(--emerald)!important;border:0!important;outline:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+html body[data-page="contact"] #app .contact-form>h3{display:none!important}
+html body[data-page="contact"] #app .contact-form :is(input:not([type="checkbox"]),select,textarea){background:transparent!important;border:0!important;border-bottom:1px solid #84979a!important;border-radius:0!important;outline:0!important;box-shadow:none!important;color:var(--emerald)!important}
+html body[data-page="contact"] #app .contact-form :is(input:not([type="checkbox"]),select,textarea):focus{border-bottom:2px solid var(--purple)!important}
+html body[data-page="contact"] #app .contact-layout{width:100%!important;margin:0!important;gap:5vw!important}
+html body #app .footer-newsletter .newsletter-consent{display:flex!important;align-items:flex-start!important;gap:10px!important}
+html body #app .footer-newsletter .newsletter-consent input[type="checkbox"]{display:block!important;appearance:auto!important;-webkit-appearance:checkbox!important;visibility:visible!important;opacity:1!important;width:18px!important;height:18px!important;min-width:18px!important;flex:0 0 18px!important;margin:2px 0 0!important;accent-color:var(--yellow)!important}
+html body #app .footer-newsletter .newsletter-consent span{display:inline!important;color:#fff!important}
+html body #app .menu-home-link{text-decoration:none!important}
+html body #app .menu-home-link[data-current-home]{text-decoration:underline!important;text-underline-offset:6px!important}
+@media(max-width:700px){html body #app .gallery-layout.shared-gallery-layout{grid-template-columns:minmax(0,1fr) 80px!important}html body #app .shared-gallery-layout .gallery-thumbnails{height:clamp(320px,48vh,460px)!important}html body #app .shared-gallery-layout .gallery-stage{height:clamp(320px,48vh,460px)!important}}
+
+/* Keep the coloured halves full bleed while their text stays on the 5vw grid. */
+html body.inner-page #app .design-brand{padding-left:0!important;padding-right:0!important}
+html body.inner-page #app .design-brand .section-brand-art{padding-left:5vw!important}
+html body.inner-page #app .design-brand .geo-copy{padding-left:5vw!important;padding-right:5vw!important}
+html body.inner-page #app .intro-pattern.design-brand{background:linear-gradient(90deg,var(--turquoise) 0 35%,var(--emerald) 35% 100%)!important}
+html body.inner-page #app .intro-pattern.design-brand .section-brand-art{background:var(--turquoise)!important}
+html body.inner-page #app .intro-pattern.design-brand .geo-copy{background:var(--emerald)!important}
+html body #app .inner-hero .inner-hero-panel>.hero-pin-accent{width:18px!important;height:18px!important}
+html body[data-page="contact"] #app .contact-layout{background:#f4f3ee!important}
+html body[data-page="contact"] #app .contact-form{background:transparent!important}
+html body[data-page="contact"] #app .contact-form .field{border:0!important}
+html body[data-page="contact"] #app .contact-form .field:focus-within{border:0!important}
+html body #app .dining-selector img{transition:opacity .28s ease,transform .4s ease!important}
+html body #app .dining-selector img.is-changing{opacity:.2!important;transform:scale(1.015)!important}

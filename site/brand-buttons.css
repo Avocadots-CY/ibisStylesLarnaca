@@ -1,0 +1,12 @@
+/* One shared palette for all CTA buttons. */
+html body .brand-non-yellow-surface{background-color:var(--emerald)!important;color:white!important}
+html body #app .home-new-links article:first-child,html body[data-page=spa] #app .design-image{background:var(--emerald)!important;color:white!important}
+html body #app .home-new-links article:first-child h2,html body[data-page=spa] #app .design-image h2{color:var(--yellow)!important}
+html body #app .home-new-links article:first-child p,html body[data-page=spa] #app .design-image p{color:white!important}
+html body :is(#app,.menu-panel) [data-cta-variant],html body .pinned-booking{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:8px}
+html body :is(#app,.menu-panel) [data-cta-variant]:hover,html body .pinned-booking:hover{filter:brightness(.96);transform:translate(-1px,-1px)}
+html body :is(#app,.menu-panel) [data-cta-variant]:active,html body .pinned-booking:active{transform:translate(2px,2px)}
+html body :is(#app,.menu-panel) [data-cta-variant]:focus-visible,html body .pinned-booking:focus-visible{outline:2px solid var(--turquoise);outline-offset:7px}
+html body .dining-name-list button[aria-selected=true]{background:var(--turquoise);color:var(--yellow)}
+.brand-non-yellow-surface .eyebrow{color:var(--yellow)!important}
+html body main .text-link[data-cta-variant]{padding:14px 22px!important;min-height:48px;text-decoration:none!important}

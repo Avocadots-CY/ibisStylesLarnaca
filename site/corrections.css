@@ -1,0 +1,164 @@
+/* Restore the former two-by-two navigation with its contact sidebar. */
+html body #site-menu.menu-panel{display:block!important;padding:80px 5vw 85px!important;overflow:auto!important;height:100dvh!important}
+html body #site-menu.menu-panel .menu-grid{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:auto auto!important;gap:44px 4vw!important;padding:24px 40% 0 0!important;position:relative;align-content:start!important;min-height:calc(100dvh - 180px)!important}
+html body #site-menu.menu-panel .menu-end{position:absolute!important;right:0!important;top:24px!important;width:34%!important;height:calc(100% - 24px)!important;padding:10px 0 0 30px!important;border-left:1px solid #b9c1bd!important;display:flex!important;justify-content:flex-start!important;gap:20px!important}
+html body #site-menu.menu-panel .menu-end:after{content:'';display:block!important;width:100%;height:160px;flex:none;margin-top:20px;background:url('/https://static.wixstatic.com/media/cba4eb_3315a1b01bc04c4bb49192ad49ee537a~mv2.webp') center/cover}
+html body #site-menu.menu-panel .menu-grid section>a{margin-bottom:12px!important}
+html body #site-menu.menu-panel .menu-grid .eyebrow{margin-bottom:18px!important}
+@media(max-width:760px){
+html body #site-menu.menu-panel{padding:60px 5vw 84px!important}
+html body #site-menu.menu-panel .menu-grid{grid-template-columns:1fr 1fr!important;gap:22px 20px!important;padding:0!important;min-height:0!important}
+html body #site-menu.menu-panel .menu-end{position:static!important;grid-column:1/-1!important;width:auto!important;height:auto!important;border-left:0!important;border-top:1px solid #b9c1bd!important;padding:18px 0 0!important;display:grid!important;grid-template-columns:1fr 1fr;gap:10px 16px!important}
+html body #site-menu.menu-panel .menu-end .eyebrow{grid-column:1/-1;margin-bottom:0!important}
+html body #site-menu.menu-panel .menu-end:after{display:none!important}
+html body #site-menu.menu-panel .menu-grid section>a{margin-bottom:7px!important}
+html body #site-menu.menu-panel .menu-grid .eyebrow{margin-bottom:10px!important}
+}
+/* Restore breathing room inside the original square hero card. */
+html body #app .home-hero .hero-purple-panel{aspect-ratio:1/1!important;height:auto!important;min-height:0!important;justify-content:space-between!important}
+html body #app .home-hero .hero-purple-panel h1{margin-top:24px!important;margin-bottom:auto!important}
+html body #app .home-hero .hero-sticker .eyebrow,html body #app .location-brand-card .eyebrow{font-size:11px!important;line-height:1.3!important;letter-spacing:.03em!important}
+/* A common image grid establishes equal gaps and an identical bottom edge. */
+@media(min-width:851px){
+html body #app .home-breakfast{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:auto auto!important;gap:24px!important;padding:64px 5vw 100px!important;align-items:end!important;overflow:visible!important}
+html body #app .home-breakfast .breakfast-copy,html body #app .home-breakfast .breakfast-cards{display:contents!important}
+html body #app .home-breakfast .breakfast-copy-top{grid-column:1/span 2!important;grid-row:1!important;padding:0!important;align-self:start!important}
+html body #app .home-breakfast .breakfast-cards figure{position:relative!important;grid-row:2!important;align-self:end!important;margin:0!important;padding:0!important;width:100%!important}
+html body #app .home-breakfast .breakfast-cards figure:first-child{grid-column:1!important}
+html body #app .home-breakfast .breakfast-cards figure:nth-child(2){grid-column:2!important}
+html body #app .home-breakfast .breakfast-cards img{display:block!important;width:100%!important;height:auto!important;aspect-ratio:1.05/1!important;object-fit:cover!important}
+html body #app .home-breakfast .breakfast-cards figcaption{position:absolute!important;top:100%!important;margin:12px 0 0!important}
+html body #app .home-breakfast .breakfast-visual{position:relative!important;grid-column:3/span 2!important;grid-row:1/span 2!important;align-self:end!important;aspect-ratio:1/1!important;min-height:0!important;height:auto!important;width:100%!important;margin:0!important;inset:auto!important;transform:none!important}
+html body #app .home-breakfast .breakfast-main-image{inset:0!important;width:100%!important;height:100%!important}
+}
+.footer-contact .contact-icon>svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8}
+.footer-contact:first-child .contact-icon>svg{width:32px;height:32px}
+html body #app .footer .footer-contact :is(p:not(.eyebrow),a){font-size:var(--body-size)!important;line-height:1.3!important;font-weight:500!important}
+/* Every headline retains its own paragraph, in reading order. */
+body.inner-page .geo-hero{height:auto;min-height:650px;padding:70px 5vw;align-items:center}
+body.inner-page .geo-hero .inner-hero-panel{width:min(860px,70%);margin:0 0 0 auto;padding:44px}
+html body #app .geo-hero h1{margin:0 0 28px!important}
+html body #app .geo-hero-intro{margin:0!important;font-size:var(--body-size)!important;line-height:1.4!important}
+html body #app .geo-section{display:block;padding:64px 5vw;max-width:none;width:100%;box-sizing:border-box}
+html body #app .geo-section .geo-copy{max-width:900px}
+html body #app .geo-section h2{margin:0 0 32px!important}
+html body #app .geo-section p{margin:0 0 28px!important}
+html body #app .geo-section p:last-child{margin-bottom:0!important}
+html body #app .geo-room,html body #app .location-split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end}
+.geo-room>img{width:100%;height:420px;object-fit:cover}
+.location-map{position:relative;min-height:460px;background:var(--turquoise);border:8px solid var(--purple);overflow:hidden}
+.location-map iframe{display:block;border:0;width:100%;height:460px;filter:grayscale(1) contrast(.9);mix-blend-mode:luminosity}
+.map-directions{position:absolute;bottom:20px;left:20px;background:var(--yellow);color:var(--purple);padding:14px 18px;font-weight:800;font-size:16px;box-shadow:4px 4px var(--purple)}
+.geo-actions{padding:20px 5vw 80px;display:flex;flex-wrap:wrap;gap:24px}
+.hotel-contact-links{display:flex;flex-wrap:wrap;gap:24px;margin-top:28px}
+/* Both FAQ columns share the same lower edge, including the action link. */
+html body #app :is(.home-faq,.faq-layout){display:grid;grid-template-columns:1fr 1fr;align-items:end!important;gap:5vw}
+html body #app .faq-layout{padding:64px 5vw}
+html body #app :is(.home-faq,.faq-layout) .faq-heading{display:flex;flex-direction:column;align-items:flex-start;align-self:stretch;justify-content:space-between;gap:28px}
+html body #app :is(.home-faq,.faq-layout) .faq-heading>:last-child{margin-bottom:0!important}
+html body #app :is(.home-faq,.faq-layout) .faq-section{margin-bottom:0!important}
+html body #app .faq-layout .faq-section details:last-child{margin-bottom:0!important}
+html body #app :is(.home-faq-list,.faq-section) summary h3,html body #app :is(.home-faq-list,.faq-section) summary h3 em{font-size:var(--body-size)!important;font-style:normal!important;font-weight:700;line-height:1.3;margin:0!important}
+body.inner-page .faq-page{align-items:end}
+body.inner-page .faq-index{position:static;align-self:end}
+.gallery-main-image{will-change:opacity,transform}
+.gallery-outgoing{pointer-events:none;z-index:1}
+.gallery-stage-bottom{z-index:3}
+.gallery-stage{touch-action:pan-y}
+.gallery-thumbnails{scroll-behavior:smooth}
+.gallery-thumb img{transition:filter 400ms ease,transform 550ms ease!important}
+.gallery-in-view .gallery-stage{animation:gallery-arrive 750ms cubic-bezier(.22,1,.36,1) both}
+@keyframes gallery-arrive{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){body.inner-page .geo-hero{min-height:0;padding:50px 5vw}body.inner-page .geo-hero .inner-hero-panel{width:100%;margin:0;padding:32px}html body #app .geo-room,html body #app .location-split{grid-template-columns:1fr;gap:32px}html body #app :is(.home-faq,.faq-layout){grid-template-columns:1fr;gap:32px}html body #app .geo-section{padding:48px 5vw}}
+@media(prefers-reduced-motion:reduce){.gallery-in-view .gallery-stage{animation:none!important}.gallery-thumbnails{scroll-behavior:auto}.gallery-thumb img{transition:none!important}}
+@media(max-width:1023px){html body #app .home-hero .hero-panel-logo{display:block;width:64px!important;height:64px!important;object-fit:contain;flex:none;align-self:flex-end;margin-top:20px}}
+/* Numbered placeholders are deliberately visible in the private review. */
+.content-placeholder{border:1px dashed var(--purple);border-left:4px solid var(--purple);background:#f6effb;color:var(--emerald);padding:22px;margin:24px 0;box-sizing:border-box}
+.content-placeholder>span{display:block;color:var(--purple);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.content-placeholder>strong{display:block;font-size:18px;line-height:1.3;margin-bottom:10px}
+html body #app .content-placeholder>p{font-size:18px!important;line-height:1.4!important;margin:0!important}
+.footer .content-placeholder{background:transparent;border-color:var(--turquoise);color:white;padding:12px;margin-top:4px}
+.footer .content-placeholder>span{color:var(--yellow)}
+.footer .content-placeholder>strong{font-size:16px}
+html body #app .footer .content-placeholder>p{font-size:15px!important}
+html body #app .footer .inline-placeholder{font-size:15px!important;line-height:1.4!important;color:var(--yellow)}
+.image-content-note{padding:16px 5vw;background:#f6effb;color:var(--purple);font-size:15px}
+html body #app .home-room-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+html body #app .home-room-cards .room-card{position:relative;min-height:420px;aspect-ratio:1.25;overflow:hidden}
+html body #app .home-room-cards .room-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.room-image-pending{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:30px;background:var(--purple);color:var(--yellow);text-align:center}
+.room-image-pending>span{border:1px dashed currentColor;padding:22px;font-size:17px;font-weight:700}
+.home-new-links{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0 5vw 80px;background:var(--purple)}
+.home-new-links article{padding:40px;background:var(--yellow);color:var(--purple);display:flex;flex-direction:column;align-items:flex-start}
+.home-new-links article:nth-child(2){background:var(--emerald);color:white}
+.home-new-links article:nth-child(2) h2{color:var(--yellow)}
+.home-new-links article .button{margin-top:auto}
+.room-comparison{overflow:auto;margin-top:32px}
+.room-comparison table{border-collapse:collapse;width:100%;min-width:640px;font-size:17px}
+.room-comparison caption{text-align:left;font-size:16px;font-weight:700;padding-bottom:16px}
+.room-comparison th,.room-comparison td{text-align:left;padding:16px;border-bottom:1px solid #003d4830}
+.room-comparison thead{background:var(--purple);color:white}
+.provider-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.provider-grid article{min-width:0;border-top:3px solid var(--turquoise);padding-top:24px}
+.provider-grid article>h3{font-size:26px;line-height:1.2;margin:0 0 20px}
+.provider-grid article .content-placeholder{margin:0}
+.inline-actions{display:flex;flex-wrap:wrap;gap:20px;margin-top:28px}
+@media(max-width:1100px){html body #app .home-room-cards .room-front{flex-direction:column;align-items:flex-start;gap:18px}}
+@media(max-width:850px){html body #app .home-room-cards{grid-template-columns:1fr}.home-new-links{grid-template-columns:1fr;padding:0 5vw 50px}.home-new-links article{padding:32px}.provider-grid{grid-template-columns:1fr}}
+
+/* Supplied brand artwork, kept in its original colours and proportions. */
+.social-icon:has(img){width:32px;height:32px}
+.menu-socials .social-icon:has(img){width:42px;height:42px}
+.social-icon img{width:100%;height:100%;object-fit:contain}
+html body #app .brand-eyebrow{display:flex;align-items:center;gap:14px}
+html body #app .brand-eyebrow>img{width:62px;height:48px;object-fit:contain;flex:none}
+html body #app .brand-room-amenities{display:flex;gap:24px;list-style:none;padding:0;margin:16px 0 0}
+html body #app .brand-room-amenities li{display:flex;flex-direction:column;gap:8px;font-size:16px;line-height:1.3}
+.brand-room-amenities img{width:58px;height:44px;object-fit:contain}
+html body #app .footer-newsletter form button{display:inline-flex;align-items:center;justify-content:center;gap:12px}
+.footer-newsletter form button img{width:24px;height:24px;object-fit:contain;flex:none}
+@media(max-width:520px){html body #app .brand-room-amenities{gap:18px}html body #app .brand-room-amenities li{font-size:14px}}
+html body #app .home-room-cards .room-card .brand-room-amenities img{position:static!important;inset:auto!important;width:58px!important;height:44px!important;object-fit:contain!important;transform:none!important;filter:none!important;opacity:1!important}
+/* Match the FAQ heading/action spacing to the gallery heading/content gap. */
+html body #app .home-faq .faq-heading{align-self:end;justify-content:flex-start;gap:var(--section-content-gap)}
+html body #app .home-faq .faq-heading>h2{margin:0!important}
+
+/* Never let a filled action blend into its surrounding surface. */
+html body :is(#app,.menu-panel) [data-contrast-adjusted="true"]{background:var(--button-fill)!important;color:var(--button-text)!important;border-color:transparent!important}
+@media(hover:hover) and (pointer:fine){html body :is(#app,.menu-panel) :is(.button,.map-directions,.gallery-controls button,.footer-newsletter button,.contact-form button):hover{background:var(--button-hover-fill,var(--pink))!important;color:var(--button-hover-text,#fff)!important}}
+/* FAQ heading and action stay together at the top of their column. */
+html body #app :is(.home-faq,.faq-layout){align-items:start!important}
+html body #app :is(.home-faq,.faq-layout) .faq-heading{align-self:start!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start!important;gap:var(--section-content-gap,32px);height:auto}
+html body #app :is(.home-faq,.faq-layout) .faq-heading>:is(h2,.text-link,.eyebrow){margin:0!important}
+/* Supplied pictograms match the scale of neighbouring site icons. */
+html body #app .brand-eyebrow>img{width:40px;height:31px}
+html body #app .home-room-cards .room-card .brand-room-amenities img{width:32px!important;height:25px!important}
+.social-icon:has(img){width:24px;height:24px}
+.menu-socials .social-icon:has(img){width:32px;height:32px}
+.location-pin-icon{width:28px;height:28px;object-fit:contain;flex:none}
+.map-directions{display:inline-flex;align-items:center;gap:12px}
+.footer-contact .contact-icon>.location-pin-icon{width:32px;height:32px}
+
+html body.inner-page #app .destination-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:64px 5vw}html body.inner-page #app .destination-photo-grid .place-item{padding:0;overflow:hidden}html body.inner-page #app .destination-photo-grid img{width:100%;height:260px;object-fit:cover}html body.inner-page #app .destination-photo-grid .place-item>div{padding:24px}@media(max-width:850px){html body.inner-page #app .destination-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){html body.inner-page #app .destination-photo-grid{grid-template-columns:1fr}}
+
+/* Room card height follows the six-amenity content, without a tall aspect ratio. */
+html body #app .home-room-cards .room-card{min-height:360px;aspect-ratio:auto;height:360px}
+html body #app .home-room-cards .room-hover-content{padding:32px 28px 92px!important;justify-content:center}
+html body #app .home-room-cards .room-amenities{margin:0!important;gap:16px 20px!important}
+html body #app :is(.breadcrumb,.breadcrumb-row){display:none!important}
+@media(max-width:1100px){html body #app .home-room-cards .room-card{height:390px;min-height:390px}}
+@media(max-width:850px){html body #app .home-room-cards .room-card{height:350px;min-height:350px}}
+@media(max-width:520px){html body #app .home-room-cards .room-card{height:370px;min-height:370px}html body #app .home-room-cards .room-hover-content{padding:32px 20px 105px!important}}
+
+/* Requested Sites refinements */
+html body #app .home-new-links h2,html body #app .home-new-links h2 em{font-style:normal!important}
+html body #app .footer-contact:first-child .location-pin-icon{width:24px!important;height:24px!important;object-fit:contain}
+html body #app .footer-newsletter form button{background:transparent!important;color:var(--yellow)!important;box-shadow:none!important;border:0!important;border-bottom:1px solid var(--yellow)!important;padding:8px 0!important;min-height:0!important;align-self:center}
+html body #app .section-booking-actions{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding:64px 5vw!important;align-items:stretch}
+.bottom-cta-card{position:relative;min-height:300px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding:28px;isolation:isolate}
+.bottom-cta-card::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,40,48,.7));z-index:-1}
+html body #app .bottom-cta-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+html body #app .bottom-cta-card .button{margin:0!important}
+html body #app .home-introduction-panel .button{color:var(--button-shadow,var(--turquoise))!important} html body #app .home-new-links article:first-child .button{background:var(--purple)!important;color:var(--yellow)!important} html body #app .home-new-links article:last-child .button{color:var(--purple)!important;box-shadow:4px 4px 0 var(--purple)!important}
+
+html body #app .home-introduction .button,html body #app .home-introduction-action .button{color:var(--button-shadow,var(--emerald))!important}

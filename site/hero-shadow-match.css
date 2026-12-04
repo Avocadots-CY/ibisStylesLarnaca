@@ -1,0 +1,9 @@
+html body #app main#main-content .home-hero {
+  --hero-shadow-offset: 8px;
+}
+html body #app main#main-content .home-hero .hero-hotel-photo {
+  box-shadow: var(--hero-shadow-offset) var(--hero-shadow-offset) 0 0 var(--emerald) !important;
+}
+html body #app main#main-content .home-hero .hero-purple-panel {
+  box-shadow: var(--hero-shadow-offset) var(--hero-shadow-offset) 0 0 var(--yellow) !important;
+}

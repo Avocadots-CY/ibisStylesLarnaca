@@ -1,0 +1,11 @@
+html body #app main#main-content .inner-hero .inner-hero-panel {
+  box-shadow: 8px 8px 0 0 var(--yellow) !important;
+}
+html body[data-page="accommodation/premium"] #app main#main-content .faq-layout {
+  align-items: center !important;
+}
+html body[data-page="accommodation/premium"] #app main#main-content .faq-layout > .faq-section {
+  align-self: center !important;
+  margin-block: 0 !important;
+  padding-block: 0 !important;
+}

@@ -1,0 +1,396 @@
+{
+  "capturedAt": "2026-12-03",
+  "siteId": "2df3a31b-63cf-4b73-a2b5-175281e909e2",
+  "files": [
+    {
+      "path": "about/index.html",
+      "bytes": 287,
+      "sha256": "c8d687f558cd65614c732a82f1a733480ce0bdc3e136d7e40124a5dcd684f4b4"
+    },
+    {
+      "path": "accommodation/index.html",
+      "bytes": 303,
+      "sha256": "36e2917b153ab0871ead26fd1c644c3df254e1a4a237857c4a6d41ae45de563d"
+    },
+    {
+      "path": "assets/brand/logo-footer.svg",
+      "bytes": 3789,
+      "sha256": "4178da67924b42d71deda61c38e41e4822eb7d55680cdfd76ffe031ba4052bb7"
+    },
+    {
+      "path": "assets/brand/logo-header.svg",
+      "bytes": 4095,
+      "sha256": "a7f5a70c3f3f29e2d7cb86b0ddfb6af254ef4a750d3fa6c2d364f2b2b32a9042"
+    },
+    {
+      "path": "aura-spa/index.html",
+      "bytes": 293,
+      "sha256": "fad1b7bfa696bc07af32fa953e45f66d2aa8c9fe7a2fa453026bd75563349920"
+    },
+    {
+      "path": "brand-buttons.css",
+      "bytes": 1439,
+      "sha256": "7a554e6561d8390df49ce53847940bb241753e123b39cb49114bcdccec918008"
+    },
+    {
+      "path": "brand-buttons.js",
+      "bytes": 3704,
+      "sha256": "7b04c1314fa15086ae2658cf79c56bfb08daeadd4b998a59943e1a6f110a343b"
+    },
+    {
+      "path": "breakfast/index.html",
+      "bytes": 295,
+      "sha256": "41998fa13a0deb8095e06ea4e289489260de1f83b27fb9925cfe45ab1855c2d0"
+    },
+    {
+      "path": "contact/index.html",
+      "bytes": 291,
+      "sha256": "4a9dd8e99bfe8469a563095d5b1393561ac2dcdc5769eab7a9d691cf48b654e0"
+    },
+    {
+      "path": "cookies/index.html",
+      "bytes": 291,
+      "sha256": "792099c8e87b024e49d0a7dd01ee29608330faf910bc1ecf08eb859424c07294"
+    },
+    {
+      "path": "corrections.css",
+      "bytes": 18143,
+      "sha256": "4fc90586093acd752211eaee306b0916aa65a8b89b557c08e96c9c788e6580cd"
+    },
+    {
+      "path": "design-refinements.css",
+      "bytes": 6781,
+      "sha256": "abab1f5d6c4310b2915cbee7065dcafb0c1d44f93b7066572e8420ccba43823e"
+    },
+    {
+      "path": "design-refinements.js",
+      "bytes": 2360,
+      "sha256": "957dea16ae2c2f738d628dd081b640c0010d71cd55cabb40fe28bd979e2e2111"
+    },
+    {
+      "path": "design.css",
+      "bytes": 20258,
+      "sha256": "0ec57d9e2aa608b28c7fc614b2ef45e8591092776381c69f916c16a727f5065f"
+    },
+    {
+      "path": "design.js",
+      "bytes": 4185,
+      "sha256": "e4d2460662c929ab66ebfff04e38d1145504bd5a307e74de27b43dd5814bf4d2"
+    },
+    {
+      "path": "discoveries/index.html",
+      "bytes": 299,
+      "sha256": "4d0d04c15bbe8d64967e7cc1e78591198a44f5aa5444cab96dd749c99564ca17"
+    },
+    {
+      "path": "events/christenings/index.html",
+      "bytes": 315,
+      "sha256": "f21b772281f9f9527634729f726451f71bb180d750132f11edf2a993eb224251"
+    },
+    {
+      "path": "events/conferences/index.html",
+      "bytes": 313,
+      "sha256": "09968c369aedeaf7b3e5e3d25e49d573cbe6507b505b1e3ff19f0e76644de209"
+    },
+    {
+      "path": "events/index.html",
+      "bytes": 289,
+      "sha256": "a79117253ec8ac433b4c18bc311610fa3e407ed722c36899b1164385c2af7fa2"
+    },
+    {
+      "path": "events/weddings/index.html",
+      "bytes": 307,
+      "sha256": "64adae350d8fb540abc6f02167c318e06cad0888e9ab77a5ab782620639f9416"
+    },
+    {
+      "path": "faqs/index.html",
+      "bytes": 285,
+      "sha256": "01dab8b9d6618b4083898f97c70061cdce17174261a5e25fa1f8630d879f1780"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 718,
+      "sha256": "3e8863288c2d43dd33d2a71de317dcf9198f09932ea8d61e0def1b846a865435"
+    },
+    {
+      "path": "footer-repair.css",
+      "bytes": 4091,
+      "sha256": "c607ebd33d7b78e27c486907c1a31183e69f9d3b8a97877a8acc834f42bbb173"
+    },
+    {
+      "path": "hero-actions.css",
+      "bytes": 1490,
+      "sha256": "3df635d86d8f0d10fc6ef62b4a237dd235dc0fa1557ec029e5dfc8184efde5bb"
+    },
+    {
+      "path": "hero-card-spacing.js",
+      "bytes": 1545,
+      "sha256": "ccf4fb1fd553ee39298aaa4fdc5c91106a7a5eaf842a74469733add7f0495af5"
+    },
+    {
+      "path": "hero-faq-polish.css",
+      "bytes": 429,
+      "sha256": "1141639a3e8b307d92be1f68178b208e3f3b36ab46af26e389398b4b28289f83"
+    },
+    {
+      "path": "hero-followup.css",
+      "bytes": 2206,
+      "sha256": "e5bd6d9e0f9fe75a90ed31948d6b1959771c8a10179312ec3cab0d7a5cdd3bd8"
+    },
+    {
+      "path": "hero-followup.js",
+      "bytes": 1011,
+      "sha256": "199c4779d106a22c1b04fa74e76ce930e50b9de28ec67697b5388bb79a05108c"
+    },
+    {
+      "path": "hero-shadow-match.css",
+      "bytes": 402,
+      "sha256": "96067cfc61ee3c0332407c6b451528462c222f0287960e5f482fbfd998492817"
+    },
+    {
+      "path": "home-location-pattern.png",
+      "bytes": 1661689,
+      "sha256": "8b47f7ae64e24685e772762fd923011a5af7b185b50da8f86c7f301bf1ec1182"
+    },
+    {
+      "path": "hotel-map.html",
+      "bytes": 2773,
+      "sha256": "6a263b059b1c3b5f4212696b1135fabc47ce57f80c3841128842730426b057af"
+    },
+    {
+      "path": "index.html",
+      "bytes": 276917,
+      "sha256": "8022e69ccf9f7235a409e10bfa72aad1433b82ea08afb7424ecf72e93fe6b342"
+    },
+    {
+      "path": "js/wix/address-templates.generated.js",
+      "bytes": 48621,
+      "sha256": "e31aa9d4db40133d912c637a71942e7e56328e7a9cb4050f2d2c1bbee069987c"
+    },
+    {
+      "path": "js/wix/client.js",
+      "bytes": 7870,
+      "sha256": "c288a236798aa52a62589a9fe72ff30204a3146565d7d0f1ef79ab7559456488"
+    },
+    {
+      "path": "js/wix/config.js",
+      "bytes": 69,
+      "sha256": "84f201c10d8abb79a134763bf3d6c2d2a17c7a2b4a1e4cd9ca25b7eee6f87e51"
+    },
+    {
+      "path": "js/wix/form-store.js",
+      "bytes": 25660,
+      "sha256": "0fafe8610354df24566dcca752506deb483e9cedd5a334340ee4cbcfc2a26bdb"
+    },
+    {
+      "path": "js/wix/forms-address-core.js",
+      "bytes": 7472,
+      "sha256": "0f6ccaae8e969cd5a125d1309b4b48f55c2b6a29a277b205f3a2080b41187217"
+    },
+    {
+      "path": "js/wix/forms-core.js",
+      "bytes": 31704,
+      "sha256": "3181d90d79994fe53f9e2723955b1b94bc8d480c5cf931c3935dc85366a3b56a"
+    },
+    {
+      "path": "js/wix/forms-types.js",
+      "bytes": 13405,
+      "sha256": "12fdfef170e7a6315e5a8851b08c58fc5e580b15e966a50e3780024c9919a573"
+    },
+    {
+      "path": "js/wix/forms.js",
+      "bytes": 2635,
+      "sha256": "352bf422e77938918af97c5a3cd8ba6d9b639cc6503c6177eaa5a38d2b1abf39"
+    },
+    {
+      "path": "js/wix/media.js",
+      "bytes": 5421,
+      "sha256": "5b17ef47c1e5879d71050ac341d13a6b41801ea300572d529d7e794f918b481a"
+    },
+    {
+      "path": "js/wix/rich-content.js",
+      "bytes": 8537,
+      "sha256": "957e7bd684f4dc72b9bd70aa0ac14324072cab8c5a4b4fb1d82147432c31c47a"
+    },
+    {
+      "path": "js/wix/submissions-core.js",
+      "bytes": 24700,
+      "sha256": "7206d5a9dedb93bb9dda87f1fe3c7e9a5080f5b09284461072ba21a5b76b1f0e"
+    },
+    {
+      "path": "js/wix/submissions.js",
+      "bytes": 4865,
+      "sha256": "b51ba6c42235cf0c79648ccc5869b4dbb321a181af9e1e29c86b938ee776b932"
+    },
+    {
+      "path": "legal-pages.css",
+      "bytes": 1838,
+      "sha256": "1ad155dc29914d227738b2504692fb9f9b087e8d4419fd07d3d3aec75f64a372"
+    },
+    {
+      "path": "local-products/index.html",
+      "bytes": 305,
+      "sha256": "4459f1d1c0f2336cba56d8433f1611ee32487093a47f78bd724564822e5a93a4"
+    },
+    {
+      "path": "location-pin.svg",
+      "bytes": 1367,
+      "sha256": "2b753ed8aea77960998ddca6261a21ca8a4ba002cc5261fe3480e5f3982e1aa5"
+    },
+    {
+      "path": "location/index.html",
+      "bytes": 293,
+      "sha256": "138643b1785773fa4a5340ed17f3a31f5f07f3f17fa2368af03587c1a0b9de0e"
+    },
+    {
+      "path": "page-updates.css",
+      "bytes": 5513,
+      "sha256": "92d9a3d2c3b9366809bedeeff0bc6e3875fbe7045670281a0ce279d87ea518bb"
+    },
+    {
+      "path": "page-updates.js",
+      "bytes": 2735,
+      "sha256": "87dda2c0445ece6ee2411716786eba7ccb7b40cfc514eb036b8b21a87caa4b18"
+    },
+    {
+      "path": "polish.css",
+      "bytes": 5986,
+      "sha256": "25b327faf267e771a13f8e84b3be5b3df71b3054fee5988f0f335546508863ed"
+    },
+    {
+      "path": "polish.js",
+      "bytes": 2973,
+      "sha256": "3052c72f3e0ed386a3ec3731e91a28c89f2c47f5bc16433fca018c67c3d7d9e5"
+    },
+    {
+      "path": "privacy/index.html",
+      "bytes": 291,
+      "sha256": "e62d443352cef090929c6e1db6ad1b63e8b96ac002003fbe1013675851fc3e3e"
+    },
+    {
+      "path": "reference.css",
+      "bytes": 89788,
+      "sha256": "0b4aa8bc4a8cffb0e364025601b0e75afca97eab70fd4c77f2714f1b95e9965e"
+    },
+    {
+      "path": "refinements.css",
+      "bytes": 7970,
+      "sha256": "0d8237898e1a615978aec8dc507348e04763dd23fefc3cfe268034ca318a48c7"
+    },
+    {
+      "path": "refinements.js",
+      "bytes": 6951,
+      "sha256": "c6baa009b76f03a9d043d56dc7fd3afb79f238ef8187d4ac5e7552daa2fb0670"
+    },
+    {
+      "path": "request-edits.css",
+      "bytes": 7676,
+      "sha256": "7cf1147e7c55ca4f2113cb0d61a167b517f6fa5316f23989faad6ae026fa6d22"
+    },
+    {
+      "path": "request-edits.js",
+      "bytes": 3538,
+      "sha256": "de0d93186af6c75cc8f2524b8fb7039ab4cd52a9df278449d55160819ea892ad"
+    },
+    {
+      "path": "rooms/premium/index.html",
+      "bytes": 319,
+      "sha256": "61b9d89fa5fc06cd6ddf49c0f5a5eec4662bd19c0149ad599b9fbf4b9a364ebd"
+    },
+    {
+      "path": "rooms/standard/index.html",
+      "bytes": 159,
+      "sha256": "d6aa66d7e483685b8dee00c070b7932fd95c63e2389a8c210d8e3b2bedde8289"
+    },
+    {
+      "path": "round-five.css",
+      "bytes": 6318,
+      "sha256": "69c873109e9abf88bde3f342502a6f8dce6f3465d228f65be09317172d2fd292"
+    },
+    {
+      "path": "round-five.js",
+      "bytes": 5228,
+      "sha256": "0b9cdc0368d016f7259eca7a755ae586f92d58a4bac278765a26666b259bb075"
+    },
+    {
+      "path": "round-four.css",
+      "bytes": 7827,
+      "sha256": "c164b134bfab0531554df56fa5827000fb8a1e4755705c279958bcdeedb0e10c"
+    },
+    {
+      "path": "round-four.js",
+      "bytes": 4865,
+      "sha256": "62f1eb9dc0fe68d165b91a09230087fad515416cf61efaf2f2921b30d221e66d"
+    },
+    {
+      "path": "round-six.css",
+      "bytes": 5277,
+      "sha256": "b1ff01ec027dfac7f636b23f6d7cab0cd814353f09fa0a60b79936807ca3298f"
+    },
+    {
+      "path": "round-six.js",
+      "bytes": 2470,
+      "sha256": "41feb4393ce898ffcd7b8724f80cb7af72fc33d2335535e52de4acb82dc667f5"
+    },
+    {
+      "path": "round-three.css",
+      "bytes": 3587,
+      "sha256": "f44651b5498cfc3f2cba7a50a069c6b3a32f2eadc7d446e6f14827b3256e9eec"
+    },
+    {
+      "path": "round-three.js",
+      "bytes": 3761,
+      "sha256": "cc09b8a8192b9bb8741650abb6d031fced55aee32bb9d70665b68ca0fdff514a"
+    },
+    {
+      "path": "round-two.css",
+      "bytes": 10655,
+      "sha256": "3a6f9d6d41bfb43ef0163623171b6721e2804be889e58f29eb86801244b56997"
+    },
+    {
+      "path": "round-two.js",
+      "bytes": 17459,
+      "sha256": "8a17ed55dc73082b1b3592c8bd04d302734b7c942d7e5a27aeceded5a156030f"
+    },
+    {
+      "path": "section-designs.css",
+      "bytes": 25078,
+      "sha256": "f73bcd8765b855b0c0fd8895f441fbc1ea0b6d5c93cc8c185bb2fb82ad3085d4"
+    },
+    {
+      "path": "site-update.css",
+      "bytes": 26795,
+      "sha256": "08ba3fa4243a206661613144767cddaac4e0b90169a89dfca896e82bd20f0379"
+    },
+    {
+      "path": "site-update.js",
+      "bytes": 9128,
+      "sha256": "570314d869642d4df10601dcadd8c2ec9661eb106bacb98b9c799e46ae11b173"
+    },
+    {
+      "path": "sitemap/index.html",
+      "bytes": 277,
+      "sha256": "5dacd618f015966cd200e76d1943435689e93b1aa3b926c4200a0d78b20936a1"
+    },
+    {
+      "path": "terms/index.html",
+      "bytes": 287,
+      "sha256": "58e23121a014e5b423d8687e6c655742e3f7eb975a73e37dd5d8a433ec94e483"
+    },
+    {
+      "path": "typography.css",
+      "bytes": 1766,
+      "sha256": "3fa7f246fd87205611e0862dfef92f99ecd4751c115835bb4e61cdb04202609c"
+    },
+    {
+      "path": "wix-forms.css",
+      "bytes": 2334,
+      "sha256": "02e66f2d07baff5529c8b3be21497a184efb9dabb74b7285dfaf475db7751dcc"
+    },
+    {
+      "path": "wix-forms.js",
+      "bytes": 13376,
+      "sha256": "1e3e35d9567da46d05b322cd6854782560518400e4d95a403abd791d6b857378"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+html body #app main#main-content .rebuilt-legal-page {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(0, 3fr);
+  align-items: start;
+  gap: clamp(32px, 5vw, 80px);
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 80px) 5vw;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 0;
+  background: transparent;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-nav a {
+  color: var(--emerald);
+  font-style: normal;
+  text-underline-offset: 5px;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-nav a:hover,
+html body #app main#main-content .rebuilt-legal-page .legal-nav a[aria-current="page"] {
+  color: var(--purple);
+  text-decoration: underline;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-copy {
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-copy h2 {
+  font-size: clamp(24px, 2.4vw, 34px) !important;
+  line-height: 1.2 !important;
+  margin: 0 0 18px !important;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-copy > section {
+  margin-block: 36px;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-draft-notice {
+  border-left: 5px solid var(--yellow);
+  padding-left: 20px;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-updated {
+  font-size: 15px;
+}
+html body #app main#main-content .rebuilt-legal-page .legal-contact {
+  font: inherit;
+  margin-top: 40px;
+}
+@media (max-width: 760px) {
+  html body #app main#main-content .rebuilt-legal-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  html body #app main#main-content .rebuilt-legal-page .legal-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
