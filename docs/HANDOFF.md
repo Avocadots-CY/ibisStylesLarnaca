@@ -1,3 +1,5 @@
+> Update — 4 December 2026: GitHub transfer completed using the computer's GitHub sign-in. Both `main` (documentation bootstrap) and `development` (complete website) are now uploaded. The earlier connector write-access failure recorded below is historical. The live Wix site was not changed; production settings and publication remain separate owner actions.
+
 # Setup status — 3 December 2026
 
 ## Completed locally
