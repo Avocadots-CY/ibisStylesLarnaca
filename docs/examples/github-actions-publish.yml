@@ -1,4 +1,4 @@
-name: Push live to Wix
+name: Optional standalone Wix publishing with an API key
 run-name: ${{ inputs.publish && 'Push live to Wix' || 'Check Wix publishing setup' }}
 on:
   workflow_dispatch:
