@@ -4,9 +4,9 @@ The existing website is in `site/`. Preserve its design, copy, responsive behavi
 
 Use the existing Wix site `2df3a31b-63cf-4b73-a2b5-175281e909e2` and client `3be39ef7-db9c-45c8-98fd-d7312810f86b`. Do not create a site, OAuth client or frontend. IDs and form IDs in browser source are public identifiers, not credentials.
 
-Work on `development` or a `codex/*` branch. Run `npm run check`, `npm test` and `npm run build`. Review diffs, then commit and open a PR to `main`. Never force-push or overwrite unrelated work.
+Use the single `main` branch for all development, as requested by the owner on 4 December 2026. Run `npm run check`, `npm test` and `npm run build`. Review diffs, then commit and push to `main`. Do not create additional branches unless the owner requests them. Never force-push or overwrite unrelated work.
 
-Do not merge into `main`, run `wix release`, upload/patch Wix files, or trigger the production workflow without the owner's explicit approval. A request to change the website authorizes preparing and reviewing the change, not publication. This supersedes the earlier chat's direct-publication convention.
+Development commits to `main` are authorized by website change requests. Do not run `wix release`, upload/patch Wix files, or trigger the production workflow without the owner's explicit approval to publish. Committing to `main` does not publish. This supersedes the earlier branch-review convention.
 
 No credentials in source or logs. `WIX_API_KEY` belongs only in GitHub's protected `production` environment. Do not ask for it in chat.
 
