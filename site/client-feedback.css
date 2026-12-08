@@ -1,0 +1,59 @@
+/* Client feedback, 8 December 2026: one hero image, a softer photo menu,
+   and flamingos behind the Location excursion section. */
+html body #app main#main-content .home-hero .hero-sticker {
+  top: clamp(28px, 5vh, 60px) !important;
+}
+html body #app main#main-content .home-hero::before {
+  background-position: center !important;
+}
+
+/* Separate the blurred photo from the sharp navigation text. The overlay
+   keeps white links readable over the pale sky and bright yellow furniture. */
+html body #site-menu.menu-panel {
+  isolation: isolate;
+  overflow-x: hidden !important;
+  background: #003d48 !important;
+  color: #fff !important;
+}
+html body #site-menu.menu-panel::before,
+html body #site-menu.menu-panel::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+html body #site-menu.menu-panel::before {
+  z-index: -2;
+  background: url('https://static.wixstatic.com/media/cba4eb_819f9fa5b64b49b6bf7d3d186a0b6e52~mv2.jpg/v1/fill/w_2400,h_1600,al_c,q_80,enc_auto/8325.jpg') center 62% / cover no-repeat;
+  filter: blur(7px);
+}
+html body #site-menu.menu-panel::after {
+  z-index: -1;
+  background: rgba(0, 0, 0, .58);
+}
+html body #site-menu.menu-panel .eyebrow {
+  color: var(--yellow) !important;
+}
+html body #site-menu.menu-panel :is(.close-menu, .menu-end > p:not(.eyebrow)),
+html body #site-menu.menu-panel a:not(.button):not(.pinned-booking) {
+  color: #fff !important;
+}
+html body #site-menu.menu-panel .menu-end {
+  border-color: rgba(255,255,255,.4) !important;
+}
+html body #site-menu.menu-panel :is(a, button):focus-visible {
+  outline-color: var(--yellow) !important;
+}
+
+html body[data-page="location"] #app main#main-content .beyond-photo {
+  background: linear-gradient(90deg,rgba(0,47,55,.65),rgba(0,47,55,.12)),
+    url('https://static.wixstatic.com/media/cba4eb_481ed6ba982a4232a0c4c4d241b7f12f~mv2.jpg/v1/fill/w_2400,h_1400,al_c,q_80,enc_auto/flamingos-lake-larnaca.jpg') center / cover no-repeat !important;
+}
+@media (max-width: 850px) {
+  html body #app main#main-content .home-hero .hero-sticker {
+    top: 24px !important;
+  }
+  html body #site-menu.menu-panel::before {
+    background-position: 55% center;
+  }
+}
