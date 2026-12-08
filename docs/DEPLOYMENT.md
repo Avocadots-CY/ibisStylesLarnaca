@@ -1,5 +1,17 @@
 # GitHub code and Wix hosting
 
+## Crawlable pages and local checks — 8 December 2026
+
+The root `site/index.html` supplies the shared page shell and homepage source. `site/site-app.js` holds the page definitions and renderer. `site/site-routes.js` maps the existing URLs and legacy hash links. Inner `index.html` documents are generated full pages, with their own content and metadata; they must not be changed back to redirect stubs.
+
+After changing shared page content, scripts, or the root shell, start the local preview with `node scripts/serve.mjs`, then run `python scripts/refresh-pages.py`. This requires Python Playwright and its installed Chromium browser. It regenerates the inner documents and branded `404.html` from the local preview. Run `python scripts/verify-browser.py` for direct-page, responsive, gallery, and map-choice regression checks. Then run the normal check, tests, and build commands. Commit the regenerated documents together with their source changes.
+
+Canonicals currently use the existing Wix host. Replace that origin in `scripts/refresh-pages.py` and `site/qc-fixes.js` and regenerate pages when the final domain is confirmed. `hotel-map.html` is a noindex utility document. The human-readable sitemap remains a separate static page.
+
+The custom 404 document works with the local preview server. Wix's response for an arbitrary missing URL still needs verification after an approved publication; a static 404 file alone does not establish that the managed host will use it with a 404 status.
+
+Privacy controls store the visitor's external-map choice for 180 days and gate the map iframe. They cover that optional map, not unknown future tracking integrations. Any future analytics or advertising must be explicitly connected to the preference system before loading. Existing legal policies remain unapproved drafts. Final domain, additional languages and any agreed studio credit still need the owner's instructions. Live form delivery remains unverified; browser regression checks do not submit enquiries.
+
 The single `main` branch of `Avocadots-CY/ibisStylesLarnaca` holds the website code. Wix hosts the existing site at https://ibis-styles-larnaca-avocadots-1309.wix-site-host.com/.
 
 Site ID: `2df3a31b-63cf-4b73-a2b5-175281e909e2`. Client ID: `3be39ef7-db9c-45c8-98fd-d7312810f86b`.

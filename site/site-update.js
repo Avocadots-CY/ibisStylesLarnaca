@@ -60,7 +60,7 @@
 
   function update() {
     document.querySelectorAll('a[href="#/"]').forEach(link => link.setAttribute('href', '/'));
-    const isHome = !location.hash || location.hash === '#/' || location.hash === '#';
+    const isHome = window.ibisRoute() === '';
     document.querySelectorAll('.menu-home-link').forEach(link => {
       link.toggleAttribute('data-current-home', isHome);
       if (isHome) link.setAttribute('aria-current', 'page');

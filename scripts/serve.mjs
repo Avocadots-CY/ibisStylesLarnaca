@@ -11,5 +11,9 @@ createServer(async (req,res) => {
     if ((await stat(filename)).isDirectory()) filename = resolve(filename, 'index.html');
     res.setHeader('Content-Type', types[extname(filename)] || 'application/octet-stream');
     res.end(await readFile(filename));
-  } catch { res.writeHead(404); res.end('Not found'); }
+  } catch {
+    res.writeHead(404, {'Content-Type':'text/html'});
+    try { res.end(await readFile(resolve(root, '404.html'))); }
+    catch { res.end('Not found'); }
+  }
 }).listen(4173,'127.0.0.1',() => console.log('Local preview: http://127.0.0.1:4173'));

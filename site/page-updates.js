@@ -1,7 +1,7 @@
 (() => {
  const main=document.querySelector('main');
  const enhance=()=>{
-  const path=location.hash.replace(/^#\/?/,'').replace(/\/$/,'');document.body.dataset.page=path||'home';
+  const path=window.ibisRoute();document.body.dataset.page=path||'home';
   document.querySelectorAll('.menu-panel a,.footer-links a').forEach(a=>{if(['#/gallery','#/places-of-interest','#/sports-and-activities'].includes(a.getAttribute('href')))a.remove();else if(a.textContent.trim()==='General FAQs')a.textContent='FAQs';});
   const footer=document.querySelector('.footer'),pattern=document.querySelector('.footer-pattern'),photo=footer?.querySelector('.footer-photo');if(pattern&&photo&&photo.nextElementSibling!==pattern)photo.after(pattern);
   if(path==='breakfast')document.querySelectorAll('.design-mosaic .mosaic-brand span').forEach(e=>e.innerHTML='FOOD IS<br>MOOD.');

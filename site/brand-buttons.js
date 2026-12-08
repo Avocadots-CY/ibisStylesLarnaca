@@ -9,7 +9,7 @@
  }
  function styleButton(el){
   if(el.matches('.gallery-controls button')){el.style.removeProperty('background');el.style.removeProperty('color');el.style.setProperty('box-shadow','none','important');return;}
-  const roomLink = el.getAttribute("href");
+  const roomLink = el.dataset.ibisHref || el.getAttribute("href");
   const roomType = document.body.dataset.page === "accommodation" && (el.closest(".category-design-card,.comparison-labels") || el.closest("[data-room-type-cta]")) && (roomLink?.endsWith("/standard") ? "standard" : roomLink?.endsWith("/premium") ? "premium" : null);
   if (roomType) {
     const fill = roomType === "standard" ? "var(--emerald)" : "var(--yellow)";

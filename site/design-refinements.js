@@ -3,7 +3,7 @@
  const menu=document.querySelector('.menu-panel'),grid=menu?.querySelector('.menu-grid');
  if(grid){const sections=[...grid.querySelectorAll(':scope>section')];const find=word=>sections.find(s=>s.querySelector('.eyebrow')?.textContent.includes(word));const contact=grid.querySelector('.menu-end');grid.replaceChildren(...['ACCOMMODATION','LEISURE','DISCOVER','EVENTS'].map(find).filter(Boolean),contact);if(!grid.querySelector('a[href="#/"]'))find('DISCOVER')?.querySelector('.eyebrow').insertAdjacentHTML('afterend','<a class="menu-home-link" href="#/">Homepage</a>');contact?.querySelectorAll('img').forEach(i=>i.remove());}
  function enhance(){
-  const path=location.hash.replace(/^#\/?/,'').replace(/\/$/,'');
+  const path=window.ibisRoute();
   const footer=document.querySelector('.footer'),photo=document.querySelector('.footer-photo'),pattern=document.querySelector('.footer-pattern');if(footer&&photo&&pattern&&pattern.nextElementSibling!==footer)footer.before(photo,pattern);
   const patterns=['houndstooth-purple-yellow','stripes-orange-purple','grid-pink','stripes-emerald-purple','diamonds-turquoise'];
   const routeIndex=['about','location','accommodation','accommodation/standard','accommodation/premium','breakfast','spa','events','events/weddings','events/christenings','events/conferences','discoveries','local-products'].indexOf(path);

@@ -34,7 +34,7 @@
   if(page==='location'||page==='contact')sections.forEach(s=>pattern(s.querySelector('.section-brand-art'),patterns[page]));
   if(page==='location'){
    const frame=main.querySelector('.location-map iframe');
-   if(frame&&!frame.getAttribute('src').includes('?v=5'))frame.src='/hotel-map.html?v=5';
+   if(frame&&!frame.dataset.mapSrc?.includes('?v=5'))frame.dataset.mapSrc='/hotel-map.html?v=5';
   }
   if(page==='events')main.querySelectorAll('.event-mosaic-sections>.round-two-mosaic').forEach(s=>{
    const title=s.querySelector('h2')?.textContent;
