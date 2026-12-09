@@ -2,6 +2,7 @@
   const widths = [320, 480, 640, 800, 1200, 1600];
   const photoBase = src => String(src).split('/v1/')[0];
   function optimizeImage(img) {
+    if (img.closest('.gallery-viewer')) return;
     const src = img.getAttribute('src');
     if (!src || !src.startsWith('https://static.wixstatic.com/media/')) return;
     if (img.closest('.gallery-thumbnails')) {

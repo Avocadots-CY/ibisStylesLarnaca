@@ -69,3 +69,5 @@ The optional example uses `scripts/release.mjs`, `scripts/deployment-gate.mjs` a
 - https://dev.wix.com/docs/go-headless/wix-managed-headless/other-frameworks/your-own-frontend/upload-a-static-site
 - https://dev.wix.com/docs/wix-cli/cli/command-reference/global-commands/login
 - https://dev.wix.com/docs/go-headless/authentication/admin/generate-an-api-key
+
+Gallery main images open a shared native dialog using gallery-viewer.js and gallery-viewer.css. The viewer uses full-size image sources, a blurred backdrop, keyboard arrows, touch navigation, Escape/close controls and focus restoration. Run scripts/verify-gallery-viewer.py against the local preview to check all gallery pages at desktop and phone widths, along with uppercase CONTACT and both address links.

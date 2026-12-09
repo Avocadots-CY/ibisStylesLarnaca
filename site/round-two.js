@@ -34,7 +34,16 @@
     const stage = layout.querySelector('.gallery-stage');
     const photo = layout.querySelector('.gallery-main-image');
     const thumbs = layout.querySelector('.gallery-thumbnails');
-    let current = 0, generation = 0, animation;
+    let current = 0, generation = 0, animation, ignoreExpandUntil = 0;
+    const expand = document.createElement('button');
+    expand.type = 'button'; expand.className = 'gallery-expand';
+    expand.setAttribute('aria-label', 'View larger gallery image');
+    expand.innerHTML = '<span aria-hidden="true">↗</span>';
+    stage.append(expand);
+    expand.addEventListener('click', () => {
+      if (Date.now() < ignoreExpandUntil) return;
+      window.ibisGalleryViewer.open(sources, current, expand, index => { if (root.isConnected) show(index, false); });
+    });
     sources.forEach((source, index) => {
       const button = document.createElement('button');
       button.type = 'button';
@@ -84,7 +93,7 @@
       lastWheel=Date.now(); show(current+Math.sign(event.deltaX));
     }, {passive:false});
     stage.addEventListener('touchstart', e => { pointerX=e.touches[0].clientX; }, {passive:true});
-    stage.addEventListener('touchend', e => { if(pointerX!==undefined && Math.abs(e.changedTouches[0].clientX-pointerX)>45) show(current+(e.changedTouches[0].clientX<pointerX?1:-1)); pointerX=undefined; }, {passive:true});
+    stage.addEventListener('touchend', e => { if(pointerX!==undefined && Math.abs(e.changedTouches[0].clientX-pointerX)>45) { ignoreExpandUntil=Date.now()+500; show(current+(e.changedTouches[0].clientX<pointerX?1:-1)); } pointerX=undefined; }, {passive:true});
     show(0, false);
     window.applyBrandButtons?.();
   }
