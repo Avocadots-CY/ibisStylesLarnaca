@@ -78,7 +78,10 @@
   .mobile-room-shell { position: relative; min-width: 0; }
   html body #app main#main-content .home-room-cards .room-card { position: relative !important; display: block !important; min-height: var(--mobile-room-height,420px) !important; height: auto !important; overflow: hidden !important; background: var(--emerald) !important; color: white !important; }
   html body #app main#main-content .home-room-cards .room-card::after { content: ''; position: absolute; inset: 30% 0 0; z-index: 1; background: linear-gradient(transparent,rgba(0,28,34,.8)); pointer-events: none; }
-  html body #app main#main-content .home-room-cards .room-meta { top: 82px !important; left: 24px !important; right: 24px !important; }
+  html body #app main#main-content .home-room-cards .room-meta { top: 82px !important; left: 24px !important; right: 24px !important; visibility: hidden !important; opacity: 0 !important; }
+  html body #app main#main-content .home-room-cards .mobile-details-open .room-meta { visibility: visible !important; opacity: 1 !important; }
+  html body #app main#main-content .home-room-cards .room-front h3 { font-size: 30px !important; line-height: 1.15 !important; }
+  html body #app main#main-content .home-room-cards .room-front h3 em { font-size: inherit !important; line-height: inherit !important; }
   html body #app main#main-content .home-room-cards .room-hover-content {
     inset: 148px 24px auto !important; width: auto !important; height: auto !important; padding: 0 !important;
     background: transparent !important; transform: none !important; opacity: 0 !important;
@@ -126,30 +129,41 @@
   html body[data-page] #app .comparison-labels,
   html body[data-page] #app .comparison-line { grid-template-columns: repeat(3,minmax(0,1fr)) !important; height: auto !important; }
   html body[data-page] #app .comparison-labels > *,
-  html body[data-page] #app .comparison-line > * { min-width: 0 !important; max-width: 100% !important; box-sizing: border-box !important; overflow-wrap: anywhere !important; }
+  html body[data-page] #app .comparison-line > * { min-width: 0 !important; max-width: 100% !important; box-sizing: border-box !important; overflow-wrap: normal !important; word-break: normal !important; hyphens: none !important; }
   html body[data-page] #app main#main-content .comparison-labels > h3 { font-size: 18px !important; line-height: 1.25 !important; padding: 12px 6px !important; }
   html body[data-page] #app .comparison-line > .comparison-middle { grid-column: 1 !important; flex-direction: column !important; align-items: flex-start !important; gap: 8px !important; padding: 12px 8px !important; }
-  html body[data-page] #app .comparison-middle strong { max-width: 100% !important; min-width: 0 !important; font-size: 14px !important; line-height: 1.4 !important; }
+  html body[data-page] #app .comparison-middle strong { max-width: 100% !important; min-width: 0 !important; font-size: 14px !important; line-height: 1.4 !important; overflow-wrap: normal !important; word-break: normal !important; hyphens: none !important; }
   html body[data-page] #app .comparison-middle .comparison-feature-icon { flex: none !important; width: 32px !important; height: 32px !important; }
-  html body[data-page] #app .comparison-line > p { padding: 12px 6px !important; align-items: flex-start !important; hyphens: auto; }
+  html body[data-page] #app .comparison-line > p { padding: 12px 4px !important; align-items: flex-start !important; }
   html body[data-page] #app .comparison-line > p:nth-child(2) { grid-column: 2 !important; }
   html body[data-page] #app .comparison-line > p:nth-child(3) { grid-column: 3 !important; }
 
-  html body #app .footer-contact { height: auto !important; min-height: 0 !important; padding: 20px !important; gap: 6px !important; justify-content: flex-start !important; }
+  html body #app .footer .footer-main .footer-contact { display: grid !important; grid-template-columns: 32px minmax(0,1fr) !important; height: auto !important; min-height: 0 !important; padding: 20px !important; gap: 8px 10px !important; align-content: start !important; align-items: center !important; }
   html body #app .footer .footer-main .footer-contact > :is(p,a,span,div) { margin-block: 0 !important; }
-  html body #app .footer .footer-main .footer-contact > .contact-icon { width: 32px !important; height: 32px !important; }
+  html body #app .footer .footer-main .footer-contact > .contact-icon { width: 32px !important; height: 32px !important; grid-column: 1 !important; grid-row: 1 !important; }
+  html body #app .footer .footer-main .footer-contact > .eyebrow { grid-column: 2 !important; grid-row: 1 !important; }
+  html body #app .footer .footer-main .footer-contact > :is(p:not(.eyebrow),a,div) { grid-column: 1 / -1 !important; }
+  html body #app .footer .footer-main .footer-lower { row-gap: 48px !important; column-gap: 24px !important; }
+  html body #app .footer .footer-links { gap: 0 !important; }
+  html body #app .footer .footer-links > .eyebrow { margin-bottom: 12px !important; }
   html body #site-menu.menu-panel .menu-grid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 24px 16px !important; }
   html body #site-menu.menu-panel .menu-grid > section { min-width: 0 !important; }
   html body #site-menu.menu-panel .menu-grid > section > .eyebrow { font-size: 13px !important; line-height: 1.4 !important; white-space: normal !important; overflow-wrap: anywhere !important; max-width: 100% !important; }
-  html body #site-menu.menu-panel .menu-grid > .menu-end { display: grid !important; grid-template-columns: minmax(0,1fr) auto !important; gap: 10px 16px !important; width: 100% !important; min-width: 0 !important; max-width: 100% !important; position: static !important; box-sizing: border-box !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end { display: grid !important; grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 10px 16px !important; width: 100% !important; min-width: 0 !important; max-width: 100% !important; position: static !important; box-sizing: border-box !important; }
   html body #site-menu.menu-panel .menu-grid > .menu-end > .eyebrow { grid-column: 1 / -1 !important; grid-row: 1 !important; }
   html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="mailto:"] { grid-column: 1 !important; grid-row: 2 !important; font-size: 14px !important; min-width: 0 !important; overflow-wrap: anywhere !important; margin: 0 !important; }
-  html body #site-menu.menu-panel .menu-grid > .menu-end > .mobile-menu-contact { grid-column: 2 !important; grid-row: 2 !important; align-self: start !important; text-transform: uppercase !important; font-size: 14px !important; margin: 0 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .mobile-menu-contact { grid-column: 2 !important; grid-row: 2 !important; justify-self: start !important; align-self: start !important; text-transform: uppercase !important; font-size: 14px !important; margin: 0 !important; }
   html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="tel:"] { grid-column: 1 / -1 !important; grid-row: 3 !important; }
   html body #site-menu.menu-panel .menu-grid > .menu-end > p:not(.eyebrow) { grid-column: 1 / -1 !important; grid-row: 4 !important; }
   html body #site-menu.menu-panel > .menu-socials { left: 5vw !important; right: auto !important; justify-content: flex-start !important; margin-left: 0 !important; }
 }
 @media (max-width: 360px) {
+  html body[data-page] #app .comparison-labels,
+  html body[data-page] #app .comparison-line { grid-template-columns: minmax(0,.9fr) repeat(2,minmax(0,1fr)) !important; }
+  html body[data-page] #app main#main-content .accommodation-comparison .comparison-line > p { font-size: 14px !important; }
+  html body[data-page] #app .comparison-line > .comparison-middle { padding-inline: 4px !important; }
+  html body[data-page] #app .comparison-middle strong { font-size: 13px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="mailto:"] { font-size: 13px !important; letter-spacing: normal !important; }
   html body[data-page] #app main#main-content .mosaic-brand[data-mobile-brand].mobile-brand-panel { padding: 12px !important; gap: 12px !important; }
   html body[data-page] #app main#main-content .mosaic-brand[data-mobile-brand].mobile-brand-panel > img { width: 32px !important; height: 32px !important; }
 }

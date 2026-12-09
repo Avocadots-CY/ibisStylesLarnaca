@@ -4,6 +4,7 @@
   const footer = document.querySelector('.footer-bottom');
   const footerOrder = footer ? [...footer.children] : [];
   const faqOrigins = new WeakMap();
+  const comparisonText = new WeakMap();
   function sizeRoom(card) {
     if (!card.classList.contains('mobile-details-open')) { card.style.removeProperty('--mobile-room-height'); return; }
     const details = card.querySelector('.room-hover-content');
@@ -11,6 +12,16 @@
     card.style.setProperty('--mobile-room-height', Math.max(520, Math.ceil(148 + details.scrollHeight + front.offsetHeight + 64)) + 'px');
   }
   function enhance() {
+    main.querySelectorAll('.comparison-line > p').forEach(cell => {
+      const walker = document.createTreeWalker(cell, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        if (!comparisonText.has(node)) comparisonText.set(node, node.nodeValue);
+        const original = comparisonText.get(node);
+        const value = mobile.matches ? original.replace(/([A-Za-z])-(?=[A-Za-z])/g, '$1\u2011') : original;
+        if (node.nodeValue !== value) node.nodeValue = value;
+      }
+    });
     main.querySelectorAll('h2 br:not(.mobile-heading-break)').forEach(br => {
       if (br.closest('[data-mobile-brand]')) return;
       const space = document.createElement('span'); space.className = 'mobile-heading-space'; space.textContent = ' ';

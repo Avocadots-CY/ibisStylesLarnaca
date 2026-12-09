@@ -25,10 +25,14 @@ with sync_playwright() as pw:
             card = page.locator('.room-card').nth(i)
             button = page.locator('.mobile-room-toggle').nth(i)
             assert card.locator('.room-hover-content').get_attribute('aria-hidden') == 'true'
+            assert card.locator('.room-meta').evaluate('e=>getComputedStyle(e).visibility') == 'hidden'
+            assert card.locator('.room-front h3').evaluate('e=>parseFloat(getComputedStyle(e).fontSize)') >= 30
+            assert card.locator('.room-front h3 em').evaluate('e=>parseFloat(getComputedStyle(e).fontSize)') >= 30
             card.hover()
             assert card.locator('.room-hover-content').evaluate('e=>getComputedStyle(e).opacity') == '0'
             button.click()
             assert button.get_attribute('aria-expanded') == 'true'
+            assert card.locator('.room-meta').evaluate('e=>getComputedStyle(e).visibility') == 'visible'
             spacing = card.evaluate('''e => {
               const d=e.querySelector('.room-hover-content').getBoundingClientRect();
               const f=e.querySelector('.room-front').getBoundingClientRect();
@@ -39,6 +43,7 @@ with sync_playwright() as pw:
                 card.locator('..').screenshot(path=str(out / ('room-open-' + str(i) + '.png')))
             button.click()
             assert card.locator('.room-hover-content').get_attribute('aria-hidden') == 'true'
+            assert card.locator('.room-meta').evaluate('e=>getComputedStyle(e).visibility') == 'hidden'
         if width == 390:
             page.locator('.home-hero').screenshot(path=str(out / 'hero.png'))
             page.locator('.home-location-photo').screenshot(path=str(out / 'home-slogan.png'))
