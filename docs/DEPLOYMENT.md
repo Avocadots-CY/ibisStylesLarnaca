@@ -4,6 +4,8 @@
 
 The root `site/index.html` supplies the shared page shell and homepage source. `site/site-app.js` holds the page definitions and renderer. `site/site-routes.js` maps the existing URLs and legacy hash links. Inner `index.html` documents are generated full pages, with their own content and metadata; they must not be changed back to redirect stubs.
 
+`site/mobile-polish.css` and `site/mobile-polish.js` hold the mobile slogan-card sizing, hero spacing, tap-to-reveal room details, gallery labels and footer layout. `python scripts/verify-mobile.py` checks all 19 routes at 320, 390 and 820 pixels and verifies restoration of the desktop room links and gallery labels. The interface labels “Tap for details” and “Hide details” were added with the owner's mobile feedback on 9 December 2026; hotel editorial copy was preserved.
+
 After changing shared page content, scripts, or the root shell, start the local preview with `node scripts/serve.mjs`, then run `python scripts/refresh-pages.py`. This requires Python Playwright and its installed Chromium browser. It regenerates the inner documents and branded `404.html` from the local preview. Run `python scripts/verify-browser.py` for direct-page, responsive, gallery, and map-choice regression checks. Then run the normal check, tests, and build commands. Commit the regenerated documents together with their source changes.
 
 Canonicals currently use the existing Wix host. Replace that origin in `scripts/refresh-pages.py` and `site/qc-fixes.js` and regenerate pages when the final domain is confirmed. `hotel-map.html` is a noindex utility document. The human-readable sitemap remains a separate static page.

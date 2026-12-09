@@ -1,0 +1,63 @@
+@media (max-width: 850px) {
+  body { --mobile-brand-width: min(400px, calc(100vw - 64px)); --mobile-brand-height: 400px; }
+  html body[data-page] #app main#main-content :is(.location-brand-card,.section-brand-card,.mosaic-brand)[data-mobile-brand] {
+    position: absolute !important; inset: auto !important; top: 50% !important; left: 50% !important;
+    transform: translate(-50%, -50%) !important; box-sizing: border-box !important;
+    width: var(--mobile-brand-width) !important; min-width: 0 !important; max-width: none !important;
+    height: var(--mobile-brand-height) !important; min-height: var(--mobile-brand-height) !important;
+    aspect-ratio: auto !important; margin: 0 !important; padding: 26px !important;
+    display: flex !important; flex-direction: column !important; align-items: flex-start !important;
+    justify-content: space-between !important; gap: 32px !important; overflow: visible !important; flex: none !important;
+  }
+  html body[data-page] #app main#main-content [data-mobile-brand].mobile-brand-panel > :is(strong,.mobile-brand-title) {
+    font-size: 34px !important; line-height: 1.08 !important; letter-spacing: -.035em !important;
+    margin: 0 !important; max-width: 100% !important; overflow-wrap: anywhere !important; flex: none !important;
+  }
+  html body[data-page] #app main#main-content [data-mobile-brand].mobile-brand-panel > :is(.eyebrow,.mobile-brand-kicker) {
+    font-size: 12px !important; line-height: 1.5 !important; margin: 0 !important; flex: none !important;
+  }
+  html body[data-page] #app main#main-content [data-mobile-brand].mobile-brand-panel > img { width: 64px !important; height: 64px !important; object-fit: contain !important; }
+  html body[data-page] #app main#main-content :is(.home-location-photo,.section-brand-art,.mosaic-main)[data-mobile-brand-parent] {
+    position: relative !important; height: 480px !important; min-height: 480px !important; max-height: none !important;
+    width: 100% !important; padding: 0 !important;
+  }
+  html body #app main#main-content .home-hero {
+    display: flex !important; flex-direction: column !important; align-items: center !important;
+    justify-content: center !important; gap: 40px !important; padding: 40px 5vw 110px !important;
+    height: auto !important; min-height: calc(100svh - 68px) !important;
+  }
+  html body #app main#main-content .home-hero .hero-sticker {
+    position: relative !important; inset: auto !important; margin: 0 !important;
+    align-self: flex-end !important; flex: none !important;
+  }
+  html body #app main#main-content .home-hero .hero-copy-stack {
+    position: relative !important; inset: auto !important; transform: none !important;
+    width: min(100%,460px) !important; margin: 0 !important; flex: none !important;
+  }
+  html body #app main#main-content .home-hero .hero-panel-kicker { font-size: 11px !important; line-height: 1.5 !important; }
+  html body #app main#main-content .unified-gallery .gallery-stage > .gallery-current-title {
+    position: absolute !important; inset: 12px auto auto 12px !important; z-index: 4 !important;
+    display: block !important; width: max-content !important; max-width: calc(100% - 24px) !important;
+    margin: 0 !important; padding: 12px 14px !important; font-size: 14px !important; line-height: 1.35 !important;
+    white-space: normal !important; overflow: visible !important; text-overflow: clip !important; overflow-wrap: anywhere !important;
+  }
+  html body #app .footer-bottom { display: flex !important; flex-direction: column !important; align-items: flex-start !important; justify-content: flex-start !important; gap: 14px !important; text-align: left !important; }
+  html body #app .footer-bottom > * { margin: 0 !important; text-align: left !important; align-self: flex-start !important; order: 0 !important; }
+  html body #app .footer-bottom .privacy-reopen { padding: 0 !important; }
+  .mobile-room-shell { position: relative; min-width: 0; }
+  html body #app main#main-content .home-room-cards .room-card { position: relative !important; display: block !important; min-height: var(--mobile-room-height,420px) !important; height: auto !important; overflow: hidden !important; background: var(--emerald) !important; color: white !important; }
+  html body #app main#main-content .home-room-cards .room-card::after { content: ''; position: absolute; inset: 30% 0 0; z-index: 1; background: linear-gradient(transparent,rgba(0,28,34,.8)); pointer-events: none; }
+  html body #app main#main-content .home-room-cards .room-meta { top: 82px !important; left: 24px !important; right: 24px !important; }
+  html body #app main#main-content .home-room-cards .room-hover-content {
+    inset: 148px 24px auto !important; width: auto !important; height: auto !important; padding: 0 !important;
+    background: transparent !important; transform: none !important; opacity: 0 !important;
+    visibility: hidden !important; pointer-events: none !important; justify-content: flex-start !important;
+  }
+  html body #app main#main-content .home-room-cards .room-card.mobile-details-open .room-hover-content { opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; }
+  html body #app main#main-content .home-room-cards .room-card.mobile-details-open::after { inset: 0 !important; background: rgba(0,28,34,.92) !important; }
+  html body #app main#main-content .home-room-cards .room-front { z-index: 5 !important; bottom: 24px !important; left: 24px !important; right: 24px !important; }
+  html body #app main#main-content .home-room-cards .room-hover-description { font-size: 15px !important; line-height: 1.5 !important; }
+  html body #app main#main-content .home-room-cards .room-amenities li { font-size: 14px !important; line-height: 1.4 !important; }
+  .mobile-room-toggle { position: absolute; z-index: 6; top: 16px; right: 16px; min-height: 44px; padding: 10px 14px; border: 0; background: var(--yellow); color: var(--purple); font-size: 12px; font-weight: 800; cursor: pointer; }
+  .mobile-room-toggle:active { transform: scale(.97); }
+}
