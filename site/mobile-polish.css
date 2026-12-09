@@ -1,5 +1,36 @@
 @media (max-width: 850px) {
   body { --mobile-brand-width: min(400px, calc(100vw - 64px)); --mobile-brand-height: 400px; }
+  html body[data-page] { --body-size: 16px !important; font-size: 16px !important; }
+  html body[data-page] #app main#main-content :is(p:not(.eyebrow):not(.hero-panel-kicker),li,dd,dt,address,blockquote,td,th),
+  html body[data-page] #app .footer :is(p:not(.eyebrow),li,address),
+  html body[data-page] #app .footer-bottom > span {
+    font-size: 16px !important; line-height: 1.5 !important;
+  }
+  html body[data-page] #app :is(input,textarea,select) { font-size: 16px !important; }
+  html body[data-page] #app main#main-content :is(p,li) a:not(.button) { font-size: inherit !important; }
+  /* Hero height follows its content instead of clipping it to the viewport. */
+  html body[data-page] #app main#main-content .inner-hero {
+    height: auto !important; min-height: calc(100svh - 68px) !important; max-height: none !important;
+    padding: 32px 5vw !important; overflow: visible !important; align-items: center !important;
+  }
+  html body[data-page] #app main#main-content .inner-hero .inner-hero-panel {
+    position: relative !important; inset: auto !important; transform: none !important;
+    height: auto !important; min-height: 0 !important; max-height: none !important;
+    aspect-ratio: auto !important; flex-shrink: 0 !important; overflow: visible !important;
+  }
+  html body[data-page] #app main#main-content .home-hero { max-height: none !important; }
+  html body[data-page] #app main#main-content .bottom-cta-card { height: auto !important; min-height: 420px !important; max-height: none !important; }
+  html body[data-page] #app main#main-content .bottom-cta-card .bottom-cta-content {
+    height: auto !important; min-height: min-content !important; max-height: none !important; flex-shrink: 0 !important;
+  }
+  html body[data-page] #app main#main-content .bottom-cta-content > * { flex-shrink: 0 !important; min-width: 0 !important; max-width: 100% !important; overflow-wrap: anywhere !important; }
+  html body[data-page] #app main#main-content .bottom-cta-content > :is(h2,h3) { line-height: 1.2 !important; }
+  html body[data-page] #app main#main-content summary { padding-inline-end: 14px !important; }
+  html body[data-page] #app main#main-content .location-map { height: auto !important; min-height: 360px !important; max-height: none !important; }
+  html body[data-page] #app main#main-content .location-map iframe[hidden] { display: none !important; }
+  html body[data-page] #app main#main-content .location-map iframe:not([hidden]) { height: 400px !important; }
+  html body[data-page] #app main#main-content .map-privacy-placeholder { height: auto !important; min-height: 360px !important; }
+  html body[data-page] #app main#main-content .comparison-labels > h3 { min-width: 0 !important; font-size: 20px !important; overflow-wrap: anywhere !important; }
   html body[data-page] #app main#main-content :is(.location-brand-card,.section-brand-card,.mosaic-brand)[data-mobile-brand] {
     position: absolute !important; inset: auto !important; top: 50% !important; left: 50% !important;
     transform: translate(-50%, -50%) !important; box-sizing: border-box !important;
