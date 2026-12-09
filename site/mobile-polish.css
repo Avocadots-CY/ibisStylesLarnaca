@@ -146,6 +146,7 @@
   html body #app .footer .footer-main .footer-lower { row-gap: 48px !important; column-gap: 24px !important; }
   html body #app .footer .footer-links { gap: 0 !important; }
   html body #app .footer .footer-links > .eyebrow { margin-bottom: 12px !important; }
+  html body #app .footer .footer-newsletter .newsletter-input-row { border-bottom: 0 !important; }
   html body #site-menu.menu-panel .menu-grid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 24px 16px !important; }
   html body #site-menu.menu-panel .menu-grid > section { min-width: 0 !important; }
   html body #site-menu.menu-panel .menu-grid > section > .eyebrow { font-size: 13px !important; line-height: 1.4 !important; white-space: normal !important; overflow-wrap: anywhere !important; max-width: 100% !important; }
