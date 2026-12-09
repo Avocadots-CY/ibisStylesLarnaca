@@ -52,12 +52,13 @@ with sync_playwright() as pw:
             cards = page.locator('[data-mobile-brand]').evaluate_all('''nodes => nodes.map(e => {
               const r=e.getBoundingClientRect(),t=e.querySelector('strong,.mobile-brand-title');
               const k=e.querySelector('.eyebrow,.mobile-brand-kicker');
-              return {width:r.width,height:r.height,font:getComputedStyle(t).fontSize,
+              return {width:r.width,height:r.height,square:e.classList.contains('mosaic-brand'),font:getComputedStyle(t).fontSize,
                 overflow:e.scrollHeight>e.clientHeight,
                 gap:k?t.getBoundingClientRect().top-k.getBoundingClientRect().bottom:null};
             })''')
             for card in cards:
-                assert card['height'] == 400 and abs(card['width'] - min(400, width - 64)) < 1 and card['font'] == '34px' and not card['overflow'], (width, route, card)
+                expected_height = min(400, width - 64) if card['square'] else 400
+                assert abs(card['height'] - expected_height) < 1 and abs(card['width'] - min(400, width - 64)) < 1 and card['font'] == '34px' and not card['overflow'], (width, route, card)
                 if card['gap'] is not None:
                     assert card['gap'] >= 30, (width, route, card)
             for title in page.locator('.unified-gallery .gallery-current-title').all():

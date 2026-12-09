@@ -3,6 +3,7 @@
   const main = document.querySelector('main');
   const footer = document.querySelector('.footer-bottom');
   const footerOrder = footer ? [...footer.children] : [];
+  const faqOrigins = new WeakMap();
   function sizeRoom(card) {
     if (!card.classList.contains('mobile-details-open')) { card.style.removeProperty('--mobile-room-height'); return; }
     const details = card.querySelector('.room-hover-content');
@@ -10,6 +11,28 @@
     card.style.setProperty('--mobile-room-height', Math.max(520, Math.ceil(148 + details.scrollHeight + front.offsetHeight + 64)) + 'px');
   }
   function enhance() {
+    main.querySelectorAll('h2 br:not(.mobile-heading-break)').forEach(br => {
+      if (br.closest('[data-mobile-brand]')) return;
+      const space = document.createElement('span'); space.className = 'mobile-heading-space'; space.textContent = ' ';
+      br.before(space); br.classList.add('mobile-heading-break');
+    });
+    main.querySelectorAll('.faq-layout').forEach(section => {
+      if (mobile.matches) {
+        section.querySelectorAll('.faq-heading a').forEach(link => {
+          if (!faqOrigins.has(link)) faqOrigins.set(link, {parent: link.parentElement, next: link.nextSibling});
+          link.classList.add('mobile-faq-action'); section.append(link);
+        });
+      } else {
+        section.querySelectorAll(':scope > .mobile-faq-action').forEach(link => {
+          const origin = faqOrigins.get(link);
+          if (origin?.parent.isConnected) origin.parent.insertBefore(link, origin.next?.parentElement === origin.parent ? origin.next : null);
+          link.classList.remove('mobile-faq-action');
+        });
+      }
+    });
+    document.querySelectorAll('.menu-end a').forEach(link => {
+      if (link.getAttribute('href')?.includes('/contact') || link.dataset.ibisHref === '#/contact') link.classList.add('mobile-menu-contact');
+    });
     main.querySelectorAll('.location-brand-card,.section-brand-card,.mosaic-brand').forEach(card => {
       card.dataset.mobileBrand = '';
       card.classList.add('mobile-brand-panel');

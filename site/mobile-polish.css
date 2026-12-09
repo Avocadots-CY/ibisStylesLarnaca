@@ -91,4 +91,66 @@
   html body #app main#main-content .home-room-cards .room-amenities li { font-size: 14px !important; line-height: 1.4 !important; }
   .mobile-room-toggle { position: absolute; z-index: 6; top: 16px; right: 16px; min-height: 44px; padding: 10px 14px; border: 0; background: var(--yellow); color: var(--purple); font-size: 12px; font-weight: 800; cursor: pointer; }
   .mobile-room-toggle:active { transform: scale(.97); }
+
+  /* Stacked sections use the complete content width, with natural text wrapping. */
+  html body[data-page] #app main#main-content,
+  html body[data-page] #app main#main-content > section { outline: none !important; }
+  html body[data-page] #app main#main-content :is(.design-mosaic,.round-two-mosaic) {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important;
+    height: auto !important; grid-template-rows: none !important; gap: 24px !important;
+  }
+  html body[data-page] #app main#main-content .geo-copy { display: block !important; width: 100% !important; max-width: none !important; min-width: 0 !important; }
+  html body[data-page] #app main#main-content .geo-copy > :is(h2,h3,p,ul,ol) { width: 100% !important; max-width: none !important; min-width: 0 !important; }
+  html body[data-page] #app main#main-content h2 { white-space: normal !important; }
+  html body[data-page] #app main#main-content h2 :is(em,span:not(.sr-only)) { display: inline !important; }
+  html body[data-page] #app main#main-content h2 br.mobile-heading-break { display: none !important; }
+  html body[data-page] #app main#main-content h2 .mobile-heading-space { display: inline !important; }
+  html body[data-page] #app main#main-content :is(.design-mosaic,.round-two-mosaic) > .mosaic-small { flex: none !important; width: 100% !important; min-width: 0 !important; }
+  html body[data-page] #app main#main-content :is(.design-mosaic,.round-two-mosaic) > .mosaic-main[data-mobile-brand-parent] {
+    flex: none !important; height: calc(var(--mobile-brand-width) + 80px) !important;
+    min-height: calc(var(--mobile-brand-width) + 80px) !important; max-height: none !important;
+  }
+  html body[data-page] #app main#main-content .mosaic-brand[data-mobile-brand].mobile-brand-panel {
+    height: var(--mobile-brand-width) !important; min-height: var(--mobile-brand-width) !important;
+    padding: 22px !important; gap: 20px !important;
+  }
+  html body[data-page] #app main#main-content .faq-layout {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important; gap: 24px !important;
+    text-align: left !important;
+  }
+  html body[data-page] #app main#main-content .faq-layout .faq-heading { display: block !important; width: 100% !important; text-align: left !important; }
+  html body[data-page] #app main#main-content .faq-layout .faq-heading > h2 { width: 100% !important; max-width: none !important; text-align: left !important; margin: 0 !important; }
+  html body[data-page] #app main#main-content .faq-layout .faq-section { align-self: stretch !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+  html body[data-page] #app main#main-content .faq-layout > .mobile-faq-action { align-self: flex-start !important; margin: 0 !important; }
+
+  html body[data-page] #app .comparison-labels,
+  html body[data-page] #app .comparison-line { grid-template-columns: repeat(3,minmax(0,1fr)) !important; height: auto !important; }
+  html body[data-page] #app .comparison-labels > *,
+  html body[data-page] #app .comparison-line > * { min-width: 0 !important; max-width: 100% !important; box-sizing: border-box !important; overflow-wrap: anywhere !important; }
+  html body[data-page] #app main#main-content .comparison-labels > h3 { font-size: 18px !important; line-height: 1.25 !important; padding: 12px 6px !important; }
+  html body[data-page] #app .comparison-line > .comparison-middle { grid-column: 1 !important; flex-direction: column !important; align-items: flex-start !important; gap: 8px !important; padding: 12px 8px !important; }
+  html body[data-page] #app .comparison-middle strong { max-width: 100% !important; min-width: 0 !important; font-size: 14px !important; line-height: 1.4 !important; }
+  html body[data-page] #app .comparison-middle .comparison-feature-icon { flex: none !important; width: 32px !important; height: 32px !important; }
+  html body[data-page] #app .comparison-line > p { padding: 12px 6px !important; align-items: flex-start !important; hyphens: auto; }
+  html body[data-page] #app .comparison-line > p:nth-child(2) { grid-column: 2 !important; }
+  html body[data-page] #app .comparison-line > p:nth-child(3) { grid-column: 3 !important; }
+
+  html body #app .footer-contact { height: auto !important; min-height: 0 !important; padding: 20px !important; gap: 6px !important; justify-content: flex-start !important; }
+  html body #app .footer .footer-main .footer-contact > :is(p,a,span,div) { margin-block: 0 !important; }
+  html body #app .footer .footer-main .footer-contact > .contact-icon { width: 32px !important; height: 32px !important; }
+  html body #site-menu.menu-panel .menu-grid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 24px 16px !important; }
+  html body #site-menu.menu-panel .menu-grid > section { min-width: 0 !important; }
+  html body #site-menu.menu-panel .menu-grid > section > .eyebrow { font-size: 13px !important; line-height: 1.4 !important; white-space: normal !important; overflow-wrap: anywhere !important; max-width: 100% !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end { display: grid !important; grid-template-columns: minmax(0,1fr) auto !important; gap: 10px 16px !important; width: 100% !important; min-width: 0 !important; max-width: 100% !important; position: static !important; box-sizing: border-box !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .eyebrow { grid-column: 1 / -1 !important; grid-row: 1 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="mailto:"] { grid-column: 1 !important; grid-row: 2 !important; font-size: 14px !important; min-width: 0 !important; overflow-wrap: anywhere !important; margin: 0 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .mobile-menu-contact { grid-column: 2 !important; grid-row: 2 !important; align-self: start !important; text-transform: uppercase !important; font-size: 14px !important; margin: 0 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="tel:"] { grid-column: 1 / -1 !important; grid-row: 3 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > p:not(.eyebrow) { grid-column: 1 / -1 !important; grid-row: 4 !important; }
+  html body #site-menu.menu-panel > .menu-socials { left: 5vw !important; right: auto !important; justify-content: flex-start !important; margin-left: 0 !important; }
 }
+@media (max-width: 360px) {
+  html body[data-page] #app main#main-content .mosaic-brand[data-mobile-brand].mobile-brand-panel { padding: 12px !important; gap: 12px !important; }
+  html body[data-page] #app main#main-content .mosaic-brand[data-mobile-brand].mobile-brand-panel > img { width: 32px !important; height: 32px !important; }
+}
+.mobile-heading-space { display: none; }
