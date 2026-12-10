@@ -33,7 +33,7 @@ async def run():
      const a=rect(content[i]),b=rect(content[j]);
      if(Math.min(a.right,b.right)-Math.max(a.left,b.left)>1&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>1)overlaps.push([content[i].textContent,content[j].textContent]);
     }
-    return {overlaps,headings:[...grid.querySelectorAll('section>.eyebrow')].map(e=>parseFloat(getComputedStyle(e).fontSize)),items:[...grid.querySelectorAll('section>a')].map(e=>parseFloat(getComputedStyle(e).fontSize)),flow:rect(social).top>=rect(grid).bottom+16&&rect(book).top>=rect(social).bottom+16,width:menu.scrollWidth<=menu.clientWidth+1,scroll:menu.scrollHeight>=menu.clientHeight};
+    return {overlaps,headings:[...grid.querySelectorAll('section>.eyebrow')].map(e=>parseFloat(getComputedStyle(e).fontSize)),items:[...grid.querySelectorAll('section>a')].map(e=>parseFloat(getComputedStyle(e).fontSize)),flow:rect(social).top>=rect(grid).bottom+8&&rect(book).top>=rect(grid).bottom+8&&Math.abs(rect(book).top+rect(book).height/2-rect(social).top-rect(social).height/2)<4,width:menu.scrollWidth<=menu.clientWidth+1,scroll:menu.scrollHeight>=menu.clientHeight};
    }""")
    assert not result['overlaps'],(width,result)
    assert min(result['headings'])>=max(result['items']),(width,result)

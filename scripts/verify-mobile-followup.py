@@ -12,7 +12,7 @@ async def run():
    await page.locator('[data-choice="essential"]').click()
    await page.locator('.menu-trigger').click()
    fonts=await page.locator('.menu-grid a,.menu-end p:not(.eyebrow)').evaluate_all("es=>es.map(e=>({text:e.textContent,size:getComputedStyle(e).fontSize}))")
-   assert all(e['size']=='16px' for e in fonts),fonts
+   assert len({e['size'] for e in fonts})==1,fonts
    await page.keyboard.press('Escape')
    await page.wait_for_timeout(350)
    cells=page.locator('.footer-main>.footer-contact')

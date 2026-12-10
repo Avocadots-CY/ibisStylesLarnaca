@@ -189,33 +189,90 @@
 }
 .mobile-dining-gallery { display: none; }
 
-/* Mobile navigation stays in document flow, including its bottom actions. */
+/* Keep the mobile menu within the viewport; the close control has its own space. */
 @media (max-width: 850px) {
-  html body #site-menu.menu-panel { height: 100dvh !important; min-height: 0 !important; overflow-y: auto !important; overflow-x: hidden !important; justify-content: flex-start !important; gap: 28px !important; padding: 80px 5vw max(28px,env(safe-area-inset-bottom)) !important; }
-  html body #site-menu.menu-panel .menu-grid { width: 100% !important; flex: none !important; min-height: 0 !important; grid-template-columns: repeat(2,minmax(0,1fr)) !important; align-content: start !important; }
-  html body #site-menu.menu-panel .menu-grid > :is(section,.menu-column,.menu-end) { min-width: 0 !important; height: auto !important; }
+  html body #site-menu.menu-panel {
+    --menu-edge: 25px; --compact-item: 16px; --compact-title: 16px;
+    height: 100dvh !important; min-height: 0 !important; box-sizing: border-box !important;
+    display: grid !important; grid-template-columns: minmax(0,1fr) auto !important;
+    grid-template-rows: minmax(0,1fr) auto !important; align-content: stretch !important;
+    padding: var(--menu-edge) 5vw max(var(--menu-edge),env(safe-area-inset-bottom)) !important;
+    gap: 16px !important; overflow-x: hidden !important; overflow-y: auto !important;
+  }
+  html body #site-menu.menu-panel > .close-menu {
+    position: absolute !important; top: var(--menu-edge) !important; right: 5vw !important;
+    width: 44px !important; height: 44px !important; margin: 0 !important; padding: 0 !important;
+    display: grid !important; place-items: center !important; z-index: 105 !important;
+  }
+  html body #site-menu.menu-panel .menu-grid {
+    grid-column: 1 / -1 !important; grid-row: 1 !important; width: 100% !important;
+    min-height: 0 !important; height: auto !important; flex: none !important;
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 18px 16px !important;
+    align-content: start !important; align-items: start !important;
+  }
+  html body #site-menu.menu-panel .menu-grid > :is(section,.menu-end) { min-width: 0 !important; height: auto !important; }
+  html body #site-menu.menu-panel .menu-grid > section:nth-child(2) { padding-top: 56px !important; }
   html body #site-menu.menu-panel .menu-grid section > .eyebrow,
-  html body #site-menu.menu-panel .menu-grid > .menu-end > .eyebrow { font-size: 17px !important; font-weight: 800 !important; line-height: 1.4 !important; margin-bottom: 16px !important; overflow-wrap: normal !important; }
-  html body #site-menu.menu-panel .menu-grid section > a { white-space: normal !important; overflow-wrap: normal !important; word-break: normal !important; }
-  html body #site-menu.menu-panel .menu-grid > .menu-end { border-top: 1px solid rgba(255,255,255,.35) !important; padding-top: 24px !important; gap: 14px 16px !important; }
-  html body #site-menu.menu-panel > .menu-socials { position: static !important; inset: auto !important; width: auto !important; height: auto !important; flex: none !important; align-self: flex-start !important; margin: 0 !important; }
-  html body #site-menu.menu-panel > .pinned-booking { position: static !important; inset: auto !important; transform: none !important; flex: none !important; align-self: flex-start !important; width: max-content !important; max-width: calc(100% - 6px) !important; margin: 0 6px 6px 0 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .eyebrow {
+    font-size: var(--compact-title) !important; font-weight: 800 !important; line-height: 1.3 !important;
+    margin: 0 0 8px !important; letter-spacing: 0 !important; overflow-wrap: normal !important;
+  }
+  html body #site-menu.menu-panel .menu-grid section > a,
+  html body #site-menu.menu-panel .menu-grid > .menu-end > :is(a[href],p:not(.eyebrow)),
+  html body #site-menu.menu-panel .menu-grid > .menu-end > p:not(.eyebrow) > a {
+    font-size: var(--compact-item) !important; line-height: 1.4 !important; letter-spacing: 0 !important;
+    white-space: normal !important; overflow-wrap: normal !important; word-break: normal !important;
+  }
+  html body #site-menu.menu-panel .menu-grid section > a { margin: 0 0 6px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end {
+    border-top: 1px solid rgba(255,255,255,.35) !important; padding-top: 14px !important;
+    gap: 8px 16px !important; grid-column: 1 / -1 !important;
+  }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="mailto:"] { overflow-wrap: anywhere !important; }
+  html body #site-menu.menu-panel > .menu-socials {
+    grid-column: 1 !important; grid-row: 2 !important; position: static !important; inset: auto !important;
+    display: flex !important; flex: none !important; align-self: center !important; justify-self: start !important;
+    width: auto !important; height: auto !important; margin: 0 !important; gap: 8px !important;
+  }
+  html body #site-menu.menu-panel > .pinned-booking {
+    grid-column: 2 !important; grid-row: 2 !important; position: static !important; inset: auto !important;
+    transform: none !important; align-self: center !important; justify-self: end !important;
+    width: max-content !important; max-width: 100% !important; min-height: 44px !important;
+    margin: 0 5px 5px 0 !important; padding: 12px 20px !important;
+  }
+}
+@media (max-width: 380px), (max-width: 850px) and (max-height: 740px) {
+  html body #site-menu.menu-panel { --compact-item: 14px; --compact-title: 14px; gap: 10px !important; }
+  html body #site-menu.menu-panel .menu-grid { gap: 12px 14px !important; }
+  html body #site-menu.menu-panel .menu-grid section > a { margin-bottom: 4px !important; line-height: 1.3 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end { padding-top: 10px !important; gap: 6px 14px !important; }
+}
+@media (max-width: 850px) and (max-height: 480px) and (min-width: 560px) {
+  html body #site-menu.menu-panel { --menu-edge: 16px; --compact-item: 14px; --compact-title: 14px; }
+  html body #site-menu.menu-panel .menu-grid { grid-template-columns: repeat(4,minmax(0,1fr)) !important; gap: 10px !important; }
+  html body #site-menu.menu-panel .menu-grid > section:nth-child(2) { padding-top: 0 !important; }
+  html body #site-menu.menu-panel .menu-grid > section:nth-child(4) { padding-top: 48px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end { grid-template-columns: repeat(4,minmax(0,1fr)) !important; gap: 4px 10px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .eyebrow { grid-column: 1 / -1 !important; grid-row: 1 !important; margin-bottom: 0 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="mailto:"] { grid-column: 1 !important; grid-row: 2 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > a[href^="tel:"] { grid-column: 2 !important; grid-row: 2 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > p:not(.eyebrow) { grid-column: 3 !important; grid-row: 2 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .mobile-menu-contact { grid-column: 4 !important; grid-row: 2 !important; }
 }
 
 @media (max-width: 850px) {
-  html body #site-menu.menu-panel { display: flex !important; flex-direction: column !important; row-gap: 28px !important; }
-  html body #site-menu.menu-panel .menu-grid > .menu-end > p:not(.eyebrow) { font-size: 16px !important; }
-  html body #site-menu.menu-panel .menu-grid section > .eyebrow { font-size: 18px !important; overflow-wrap: anywhere !important; }
+  html body #site-menu.menu-panel .menu-grid section > a[href] { font-size: var(--compact-item) !important; line-height: 1.3 !important; }
+  html body #app main#main-content .home-room-cards .room-card { transition: min-height .34s cubic-bezier(.22,1,.36,1) !important; }
 }
-@media (max-width: 380px) {
-  html body #site-menu.menu-panel .menu-grid section > .eyebrow { font-size: 16px !important; }
-}
-
-@media (max-width: 430px) {
-  html body #site-menu.menu-panel .menu-grid section > .eyebrow { font-size: 16px !important; letter-spacing: 0 !important; overflow-wrap: normal !important; }
-}
-@media (max-width: 380px) {
-  html body #site-menu.menu-panel .menu-grid { grid-template-columns: minmax(0,1fr) !important; }
+@media (prefers-reduced-motion: reduce) {
+  html body #app main#main-content .home-room-cards .room-card { transition: none !important; }
 }
 
-@media (max-width: 850px) { html body #site-menu.menu-panel > .menu-socials { gap: 8px !important; } }
+@media (max-width: 850px) {
+  html body #site-menu.menu-panel.open > .pinned-booking { visibility: visible !important; pointer-events: auto !important; }
+}
+@media (max-width: 850px) and (max-height: 480px) and (min-width: 560px) {
+  html body #site-menu.menu-panel .menu-grid > section:nth-child(3) { grid-column: 3 !important; grid-row: 1 !important; }
+  html body #site-menu.menu-panel .menu-grid > section:nth-child(4) { grid-column: 4 !important; grid-row: 1 !important; }
+  html body #site-menu.menu-panel .menu-grid section > a[href] { margin-bottom: 2px !important; line-height: 1.25 !important; }
+}
