@@ -20,11 +20,12 @@ async def run():
     }
     const clipped=rects.filter(({r})=>r.left<0||r.right>innerWidth+1||r.top<0||r.bottom>innerHeight+1).map(({e,r})=>({text:e.textContent,rect:r.toJSON()}));
     const title=grid.querySelector('section>.eyebrow').getBoundingClientRect();
-    return {collisions,clipped,scroll:menu.scrollHeight>menu.clientHeight+1,top:Math.abs(title.top-grid.querySelector('section:nth-child(2)>.eyebrow').getBoundingClientRect().top)<1,height:menu.getBoundingClientRect().height,viewport:innerHeight};
+    const remaining=grid.getBoundingClientRect().bottom-Math.max(...[...grid.children].map(c=>c.getBoundingClientRect().bottom));
+    return {remaining,collisions,clipped,scroll:menu.scrollHeight>menu.clientHeight+1,top:Math.abs(title.top-grid.querySelector('section:nth-child(2)>.eyebrow').getBoundingClientRect().top)<1,height:menu.getBoundingClientRect().height,viewport:innerHeight};
    }""")
    await page.screenshot(path=f'artifacts/menu-fit-{w}-{h}.png')
    print(w,h,result,flush=True)
-   assert not result['collisions'] and not result['clipped'] and not result['scroll'] and result['top'],(w,h,result)
+   assert not result['collisions'] and not result['clipped'] and not result['scroll'] and result['top'] and -4<=result['remaining']<=4,(w,h,result)
    await page.locator('.close-menu').click()
    await page.close()
   await browser.close()
