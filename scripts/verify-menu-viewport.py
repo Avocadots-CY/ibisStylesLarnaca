@@ -20,7 +20,7 @@ async def run():
     }
     const clipped=rects.filter(({r})=>r.left<0||r.right>innerWidth+1||r.top<0||r.bottom>innerHeight+1).map(({e,r})=>({text:e.textContent,rect:r.toJSON()}));
     const title=grid.querySelector('section>.eyebrow').getBoundingClientRect();
-    return {collisions,clipped,scroll:menu.scrollHeight>menu.clientHeight+1,top:Math.abs(title.top-close.getBoundingClientRect().top)<1,height:menu.getBoundingClientRect().height,viewport:innerHeight};
+    return {collisions,clipped,scroll:menu.scrollHeight>menu.clientHeight+1,top:Math.abs(title.top-grid.querySelector('section:nth-child(2)>.eyebrow').getBoundingClientRect().top)<1,height:menu.getBoundingClientRect().height,viewport:innerHeight};
    }""")
    await page.screenshot(path=f'artifacts/menu-fit-{w}-{h}.png')
    print(w,h,result,flush=True)
