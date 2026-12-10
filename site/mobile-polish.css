@@ -306,3 +306,28 @@
 @media (max-width: 850px) and (max-height: 480px) and (min-width: 560px) {
   html body #site-menu.menu-panel { --menu-link-space: 2px; --menu-contact-space: 4px; }
 }
+
+/* Never compress touch targets to force a short viewport fit. */
+@media (max-width: 850px) {
+  html body #site-menu.menu-panel {
+    grid-template-rows: minmax(min-content,1fr) auto !important;
+    overflow-y: auto !important; overscroll-behavior-y: contain;
+    padding-top: 80px !important;
+  }
+  html body #site-menu.menu-panel .menu-grid { row-gap: 12px !important; }
+  html body #site-menu.menu-panel .menu-grid > section { padding-top: 0 !important; }
+  html body #site-menu.menu-panel .menu-grid section > .eyebrow { margin-bottom: 4px !important; }
+  html body #site-menu.menu-panel .menu-grid section > a[href] {
+    display: flex !important; align-items: center !important; min-height: 44px !important;
+    margin-bottom: var(--menu-spread) !important; box-sizing: border-box !important;
+  }
+  html body #site-menu.menu-panel .menu-grid > .menu-end { row-gap: calc(4px + var(--menu-spread)) !important; padding-top: 8px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .eyebrow { margin-bottom: 4px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > :is(a[href],p:not(.eyebrow)),
+  html body #site-menu.menu-panel .menu-grid > .menu-end > p:not(.eyebrow) > a {
+    display: flex !important; align-items: center !important; min-height: 44px !important;
+  }
+  html body #site-menu.menu-panel > .menu-socials > a { min-width: 44px !important; min-height: 44px !important; }
+}
+
+@media (max-width: 850px) { html body #site-menu.menu-panel .menu-grid > section:nth-child(n) { padding-top: 0 !important; } }

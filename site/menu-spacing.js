@@ -7,6 +7,7 @@
     const grid = menu.querySelector('.menu-grid');
     const bottom = () => Math.max(...[...grid.children].map(node => node.getBoundingClientRect().bottom));
     menu.style.setProperty('--menu-spread', '0px');
+    if (menu.scrollHeight > menu.clientHeight + 1) return;
     const start = bottom();
     const available = grid.getBoundingClientRect().bottom - start - 2;
     if (available <= 0) return;
