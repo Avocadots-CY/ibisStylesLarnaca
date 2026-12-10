@@ -57,3 +57,6 @@ html body[data-page="location"] #app main#main-content .beyond-photo {
     background-position: 55% center;
   }
 }
+
+/* Let the photo layers stay fixed to the viewport while menu content scrolls. */
+html body #site-menu.menu-panel.open { transform: none !important; }
