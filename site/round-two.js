@@ -38,8 +38,13 @@
     const expand = document.createElement('button');
     expand.type = 'button'; expand.className = 'gallery-expand';
     expand.setAttribute('aria-label', 'View larger gallery image');
-    expand.innerHTML = '<span aria-hidden="true">↗</span>';
+    const zoom = document.createElement('button');
+    zoom.type = 'button'; zoom.className = 'gallery-zoom';
+    zoom.setAttribute('aria-label', 'Zoom in');
+    zoom.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7M10 6v8M6 10h8"/></svg>';
+    layout.querySelector('.gallery-stage-bottom').append(zoom);
     stage.append(expand);
+    zoom.addEventListener('click', () => expand.click());
     expand.addEventListener('click', () => {
       if (Date.now() < ignoreExpandUntil) return;
       window.ibisGalleryViewer.open(sources, current, expand, index => { if (root.isConnected) show(index, false); });
@@ -83,6 +88,12 @@
         button.classList.toggle('is-active', i === current);
         button.setAttribute('aria-pressed', String(i === current));
       });
+      if (animate && root.classList.contains('mobile-dining-gallery') && matchMedia('(max-width: 850px)').matches) {
+        const rect = stage.getBoundingClientRect();
+        const top = document.querySelector('.site-header').getBoundingClientRect().bottom + 12;
+        if (rect.top < top || rect.bottom > innerHeight) window.scrollBy({top: rect.top - top, behavior: 'instant'});
+      }
+
     }
     layout.querySelectorAll('[data-gallery-step]').forEach(button => button.addEventListener('click', () => show(current + Number(button.dataset.galleryStep))));
     let lastWheel = 0, pointerX;
@@ -99,6 +110,19 @@
   }
   function update() {
     const page = document.body.dataset.page;
+    main.querySelectorAll('.dining-selector:not(.dining-desktop-selector)').forEach(original => {
+      original.classList.add('dining-desktop-selector');
+      const sources = [...original.querySelectorAll('[data-dining-src]')].map(button => ({src: button.dataset.diningSrc, alt: button.dataset.diningAlt, title: button.textContent.trim()}));
+      const gallery = document.createElement('div');
+      gallery.className = 'mobile-dining-gallery';
+      gallery.setAttribute('aria-label', 'Local dining gallery');
+      original.before(gallery);
+      initializeGallery(gallery, sources);
+      gallery.querySelectorAll('.gallery-thumb').forEach((button, index) => {
+        const label = document.createElement('span'); label.className = 'dining-thumb-label'; label.textContent = sources[index].title; button.append(label);
+      });
+    });
+
     const sections = [...main.querySelectorAll(':scope>.geo-section')];
     if (page === 'about') {
       const story = sections.find(s=>s.querySelector('h2')?.textContent==='Our story');

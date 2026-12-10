@@ -71,3 +71,7 @@ The optional example uses `scripts/release.mjs`, `scripts/deployment-gate.mjs` a
 - https://dev.wix.com/docs/go-headless/authentication/admin/generate-an-api-key
 
 Gallery main images open a shared native dialog using gallery-viewer.js and gallery-viewer.css. The viewer uses full-size image sources, a blurred backdrop, keyboard arrows, touch navigation, Escape/close controls and focus restoration. Run scripts/verify-gallery-viewer.py against the local preview to check all gallery pages at desktop and phone widths, along with uppercase CONTACT and both address links.
+
+Mobile navigation records the history entry scroll position plus its section offset, and restores it on Back/Forward using navigation-state.js. The mobile menu uses normal vertical flow for contact details, socials and booking, with a scrollable viewport; headings stay at least as large as links and narrow phones use one navigation column. verify-mobile-navigation.py checks history return and menu collisions in portrait and landscape. verify-mobile-followup.py checks the compact named dining gallery, footer rhythm, square Location card and zoom button placement.
+
+Reconciled independent Wix edits on 10 December: retained the 8325 balcony hero/preload URL and dining keyboard orientation support. The independently added footer/menu/card/gallery mobile rules are implemented by the consolidated mobile changes in this release; the compact named-thumbnail dining gallery replaces the temporary horizontal name strip on phones.

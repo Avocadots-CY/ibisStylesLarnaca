@@ -24,16 +24,23 @@ SCAN = r'''() => {
     const range=document.createRange();range.selectNodeContents(node);
     const rects=[...range.getClientRects()].filter(r=>r.width>0&&r.height>0);
     if(!rects.length) continue;
-    if(rects.some(r=>r.left < -3 || r.right > innerWidth+3)) {
+    // Text inside an intentional horizontal carousel is reachable by scrolling;
+    // keep checking its own card and vertical clipping below.
+    let horizontalScroller = false;
+    for (let p = el; p && p !== root; p = p.parentElement) {
+      if (['auto','scroll'].includes(getComputedStyle(p).overflowX) && p.scrollWidth > p.clientWidth + 1) { horizontalScroller = true; break; }
+    }
+    if(!horizontalScroller && rects.some(r=>r.left < -3 || r.right > innerWidth+3)) {
       issues.push({text:node.textContent.trim().slice(0,90),element:describe(el),container:'viewport',xOverflow:true,yOverflow:false});
       continue;
     }
     if(el.closest('p:not(.eyebrow):not(.hero-panel-kicker)'))bodySizes.add(getComputedStyle(el).fontSize);
-    let found=false;
+    let found=false, reachedScroller=false;
     for(let p=el;p&&p!==document.body&&!found;p=p.parentElement) {
       const s=getComputedStyle(p),b=p.getBoundingClientRect();
       const box=p.matches('.inner-hero-panel,.hero-purple-panel,[data-mobile-brand],.bottom-cta-content,.guide-card-copy');
-      const x=box||['hidden','clip'].includes(s.overflowX);
+      if (['auto','scroll'].includes(s.overflowX) && p.scrollWidth > p.clientWidth + 1) reachedScroller=true;
+      const x=!reachedScroller&&(box||['hidden','clip'].includes(s.overflowX));
       const y=box||['hidden','clip'].includes(s.overflowY);
       if(!x&&!y)continue;
       for(const r of rects)if((x&&(r.left<b.left-3||r.right>b.right+3))||(y&&(r.top<b.top-3||r.bottom>b.bottom+3))) {

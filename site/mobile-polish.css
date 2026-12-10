@@ -169,3 +169,53 @@
   html body[data-page] #app main#main-content .mosaic-brand[data-mobile-brand].mobile-brand-panel > img { width: 32px !important; height: 32px !important; }
 }
 .mobile-heading-space { display: none; }
+
+@media (max-width: 850px) {
+  html body #app .footer .footer-main .footer-contact > :nth-child(3) { margin-top: 12px !important; }
+  html body #app .footer .footer-social-contact .social-links { display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 0 !important; }
+  html body #app .footer .footer-social-contact .social-links > a { display: flex !important; align-items: center !important; gap: 8px !important; min-height: 24px !important; margin: 0 !important; padding: 0 !important; font-size: 16px !important; line-height: 24px !important; }
+  html body #site-menu.menu-panel .menu-grid :is(a,p:not(.eyebrow)) { font-size: 16px !important; line-height: 1.5 !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > :is(a[href],.mobile-menu-contact) { font-size: 16px !important; letter-spacing: normal !important; }
+  html body[data-page="location"] #app main#main-content .section-brand-card[data-mobile-brand] { height: var(--mobile-brand-width) !important; min-height: var(--mobile-brand-width) !important; }
+  html body[data-page="location"] #app main#main-content .section-brand-art[data-mobile-brand-parent] { height: calc(var(--mobile-brand-width) + 80px) !important; min-height: calc(var(--mobile-brand-width) + 80px) !important; }
+  html body #app main#main-content .dining-desktop-selector { display: none !important; }
+  html body #app main#main-content .mobile-dining-gallery.unified-gallery { display: block !important; width: 100% !important; padding: 24px 0 0 !important; }
+  html body #app main#main-content .mobile-dining-gallery .gallery-layout { grid-template-columns: minmax(0,1fr) !important; gap: 12px !important; }
+  html body #app main#main-content .mobile-dining-gallery .gallery-stage { height: clamp(180px,34svh,340px) !important; }
+  html body #app main#main-content .mobile-dining-gallery .gallery-thumbnails { flex-direction: row !important; height: auto !important; overflow-x: auto !important; overflow-y: hidden !important; padding-bottom: 8px !important; }
+  html body #app main#main-content .mobile-dining-gallery .gallery-thumb { flex: 0 0 120px !important; display: flex !important; flex-direction: column !important; height: auto !important; background: var(--emerald) !important; color: white !important; }
+  html body #app main#main-content .mobile-dining-gallery .gallery-thumb img { height: 64px !important; width: 100% !important; flex: none !important; }
+  .dining-thumb-label { padding: 8px; font-size: 13px; line-height: 1.4; text-align: left; white-space: normal; }
+}
+.mobile-dining-gallery { display: none; }
+
+/* Mobile navigation stays in document flow, including its bottom actions. */
+@media (max-width: 850px) {
+  html body #site-menu.menu-panel { height: 100dvh !important; min-height: 0 !important; overflow-y: auto !important; overflow-x: hidden !important; justify-content: flex-start !important; gap: 28px !important; padding: 80px 5vw max(28px,env(safe-area-inset-bottom)) !important; }
+  html body #site-menu.menu-panel .menu-grid { width: 100% !important; flex: none !important; min-height: 0 !important; grid-template-columns: repeat(2,minmax(0,1fr)) !important; align-content: start !important; }
+  html body #site-menu.menu-panel .menu-grid > :is(section,.menu-column,.menu-end) { min-width: 0 !important; height: auto !important; }
+  html body #site-menu.menu-panel .menu-grid section > .eyebrow,
+  html body #site-menu.menu-panel .menu-grid > .menu-end > .eyebrow { font-size: 17px !important; font-weight: 800 !important; line-height: 1.4 !important; margin-bottom: 16px !important; overflow-wrap: normal !important; }
+  html body #site-menu.menu-panel .menu-grid section > a { white-space: normal !important; overflow-wrap: normal !important; word-break: normal !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end { border-top: 1px solid rgba(255,255,255,.35) !important; padding-top: 24px !important; gap: 14px 16px !important; }
+  html body #site-menu.menu-panel > .menu-socials { position: static !important; inset: auto !important; width: auto !important; height: auto !important; flex: none !important; align-self: flex-start !important; margin: 0 !important; }
+  html body #site-menu.menu-panel > .pinned-booking { position: static !important; inset: auto !important; transform: none !important; flex: none !important; align-self: flex-start !important; width: max-content !important; max-width: calc(100% - 6px) !important; margin: 0 6px 6px 0 !important; }
+}
+
+@media (max-width: 850px) {
+  html body #site-menu.menu-panel { display: flex !important; flex-direction: column !important; row-gap: 28px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end > p:not(.eyebrow) { font-size: 16px !important; }
+  html body #site-menu.menu-panel .menu-grid section > .eyebrow { font-size: 18px !important; overflow-wrap: anywhere !important; }
+}
+@media (max-width: 380px) {
+  html body #site-menu.menu-panel .menu-grid section > .eyebrow { font-size: 16px !important; }
+}
+
+@media (max-width: 430px) {
+  html body #site-menu.menu-panel .menu-grid section > .eyebrow { font-size: 16px !important; letter-spacing: 0 !important; overflow-wrap: normal !important; }
+}
+@media (max-width: 380px) {
+  html body #site-menu.menu-panel .menu-grid { grid-template-columns: minmax(0,1fr) !important; }
+}
+
+@media (max-width: 850px) { html body #site-menu.menu-panel > .menu-socials { gap: 8px !important; } }
