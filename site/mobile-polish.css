@@ -331,3 +331,10 @@
 }
 
 @media (max-width: 850px) { html body #site-menu.menu-panel .menu-grid > section:nth-child(n) { padding-top: 0 !important; } }
+
+@media (max-width: 850px) {
+  html body #site-menu.menu-panel { padding-inline: 32px !important; }
+  html body #site-menu.menu-panel .menu-grid { column-gap: 48px !important; }
+  html body #site-menu.menu-panel .menu-grid section > a[href] { margin-bottom: 8px !important; }
+  html body #site-menu.menu-panel .menu-grid > .menu-end { padding-top: 20px !important; row-gap: 8px !important; }
+}

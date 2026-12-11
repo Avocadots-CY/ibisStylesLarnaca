@@ -91,7 +91,7 @@
     });
     document.querySelectorAll('.room-photo-gallery:not([data-shared-gallery])').forEach(section => {
       const sources = [...section.querySelectorAll('.room-gallery-thumbs img')].map(image => ({ src: image.getAttribute('src'), alt: image.alt }));
-      makeGallery(section, sources, document.body.dataset.page?.includes('premium') ? 'Premium Room' : 'Standard Room');
+      makeGallery(section, sources, document.body.dataset.page?.includes('premium') ? 'Superior Room' : 'Standard Room');
     });
     document.querySelectorAll('.event-photo-gallery:not([data-shared-gallery])').forEach(section => {
       const kind = document.body.dataset.page?.split('/').pop();

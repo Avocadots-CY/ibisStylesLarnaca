@@ -19,16 +19,16 @@
       const cards = main.querySelectorAll('.section-booking-actions .bottom-cta-card');
       cards.forEach((card, index) => {
         if (card.dataset.roomTypeCta) return;
-        const type = index === 0 ? 'Standard' : 'Premium';
+        const type = index === 0 ? 'Standard' : 'Superior';
         const source = main.querySelectorAll('.category-design-photo img')[index];
-        card.dataset.roomTypeCta = type.toLowerCase();
+        card.dataset.roomTypeCta = index === 0 ? 'standard' : 'premium';
         card.querySelector('h2').textContent = type + ' Rooms';
         card.querySelector('p').textContent = index === 0
           ? 'Find your comfortable base for a city and beach break in Larnaca.'
           : 'Explore a more spacious stay with a sea view and a private balcony.';
         const action = card.querySelector('a');
         action.textContent = 'EXPLORE ' + type.toUpperCase() + ' ROOMS';
-        action.href = '#/accommodation/' + type.toLowerCase();
+        action.href = '#/accommodation/' + (index === 0 ? 'standard' : 'premium');
         action.removeAttribute('target');
         if (source) { card.querySelector('img').src = source.src; card.querySelector('img').alt = type + ' Room at ibis Styles Larnaca'; }
       });
@@ -41,7 +41,7 @@
         section.querySelector('.section-brand-art')?.remove();
         const eyebrow = document.createElement('p');
         eyebrow.className = 'eyebrow room-details-eyebrow';
-        eyebrow.textContent = 'YOUR STAY / ' + (page.endsWith('premium') ? 'PREMIUM ROOM' : 'STANDARD ROOM');
+        eyebrow.textContent = 'YOUR STAY / ' + (page.endsWith('premium') ? 'SUPERIOR ROOM' : 'STANDARD ROOM');
         copy.prepend(eyebrow);
         section.querySelectorAll('.supplied-amenity-icon').forEach(image => {
           const icon = document.createElement('span');

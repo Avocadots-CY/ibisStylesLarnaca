@@ -60,3 +60,14 @@ html body[data-page="location"] #app main#main-content .beyond-photo {
 
 /* Let the photo layers stay fixed to the viewport while menu content scrolls. */
 html body #site-menu.menu-panel.open { transform: none !important; }
+
+/* Room images fill a definite photo frame without intrinsic grid-row sizing. */
+html body #app .category-design-card .category-design-photo {
+  display: block !important; position: relative !important; flex-shrink: 0 !important; overflow: hidden !important;
+}
+html body #app .category-design-card .category-design-photo > img,
+html body #app .home-room-cards .room-card > img {
+  position: absolute !important; inset: 0 !important; display: block !important;
+  width: 100% !important; height: 100% !important; min-height: 0 !important; max-height: none !important;
+  object-fit: cover !important;
+}
