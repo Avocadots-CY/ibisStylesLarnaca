@@ -71,3 +71,13 @@ html body #app .home-room-cards .room-card > img {
   width: 100% !important; height: 100% !important; min-height: 0 !important; max-height: none !important;
   object-fit: cover !important;
 }
+
+/* Each accommodation photo is at least as tall as the details beneath it. */
+html body[data-page="accommodation"] #app .category-design-card {
+  display: grid !important;
+  grid-template-rows: repeat(2, minmax(240px, 1fr)) !important;
+}
+html body[data-page="accommodation"] #app .category-design-card .category-design-photo {
+  height: auto !important;
+  min-height: 240px !important;
+}

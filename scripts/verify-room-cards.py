@@ -21,10 +21,12 @@ async def audit():
      await photo.evaluate('e=>e.decode()')
     result=await photos.evaluate_all("""es=>es.map(img=>{
      const r=img.getBoundingClientRect(),p=img.parentElement.getBoundingClientRect();
-     return {loaded:img.naturalWidth>0,photoHeight:r.height,frameHeight:p.height,covers:r.left<=p.left+.5&&r.right>=p.right-.5&&r.top<=p.top+.5&&r.bottom>=p.bottom-.5,fit:getComputedStyle(img).objectFit};
+     const details=img.parentElement.nextElementSibling;
+     return {detailsHeight:details?.classList.contains('category-design-copy')?details.getBoundingClientRect().height:0,loaded:img.naturalWidth>0,photoHeight:r.height,frameHeight:p.height,covers:r.left<=p.left+.5&&r.right>=p.right-.5&&r.top<=p.top+.5&&r.bottom>=p.bottom-.5,fit:getComputedStyle(img).objectFit};
     })""")
     assert all(r['loaded'] and r['covers'] and r['photoHeight']>=180 and r['fit']=='cover' for r in result),(width,route,result)
-    assert abs(result[0]['frameHeight']-result[1]['frameHeight'])<1,(width,route,result)
+    assert all(r['photoHeight']>=r['detailsHeight']-.5 for r in result),(width,route,result)
+    if width>850 or route=='/':assert abs(result[0]['frameHeight']-result[1]['frameHeight'])<1,(width,route,result)
     assert not await page.locator('body').evaluate("e=>/premium/i.test(e.innerText)"),(width,route)
     if width in [390,1280,1920]:await gallery.screenshot(path=f'artifacts/room-cards-{width}-'+('home' if route=='/' else 'accommodation')+'.png')
     if width<=850 and route=='/':
